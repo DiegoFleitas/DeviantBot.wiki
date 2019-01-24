@@ -21,7 +21,7 @@ Then in Settings > Advanced
 Save your changes.
 
 App Review > Permissions and Features
-Request the publish_pages and manage_pages scopes
+* Request the publish_pages and manage_pages scopes
 
 Then go to the [Graph Api Explorer](https://developers.facebook.com/tools/explorer/)
 1. Select your new app on the Application selector
