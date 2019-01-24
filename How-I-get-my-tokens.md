@@ -5,7 +5,7 @@ First [create your new page](https://www.facebook.com/pages/creation/?ref_type=p
 Now go to [Facebook for Developers Homepage](https://developers.facebook.com/)
 
 My Apps > Add a new App
-fill Display Name and Contact Email and click Create app ID
+* fill Display Name and Contact Email and click Create app ID
 
 You will be redirected to your new App dashboard.
 Before posting we need some permissions and to request them your app must be eligible for submission.
