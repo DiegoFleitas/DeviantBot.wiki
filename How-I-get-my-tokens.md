@@ -17,7 +17,7 @@ This means you must:
 And save your changes.
 
 Then in Settings > Advanced 
-Link your Page with your app. Select an existing page > Page Name you choose
+* Link your Page with your app. Select an existing page > Page Name you choose
 Save your changes.
 
 App Review > Permissions and Features
