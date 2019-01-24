@@ -7,8 +7,8 @@ Now go to [Facebook for Developers Homepage](https://developers.facebook.com/)
 My Apps > Add a new App
 fill Display Name and Contact Email and click Create app ID
 
-You will be redirected to your new App dashboard
-Before posting we need some permissions and to request them your app must be eligible for submission
+You will be redirected to your new App dashboard.
+Before posting we need some permissions and to request them your app must be eligible for submission.
 This means you must:
 * Upload an App Icon (with the right resolution)
 * Fill your privacy policy (Ex: [ Creative Commons Privacy Policy (pre 2018-09-13)](https://creativecommons.org/privacy/privacy-policy-pre-2018-09-13/))
