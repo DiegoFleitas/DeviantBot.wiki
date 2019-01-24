@@ -1,6 +1,6 @@
 First [create your new page](https://www.facebook.com/pages/creation/?ref_type=pages_you_admin).
-1. Choose your page category as Business page.
-2. Fill Page Name and Select App Page as the Category.
+1. Choose your page category as Business page. 
+2. Fill Page Name and Select App Page as the Category. 
 
 Now go to [Facebook for Developers Homepage](https://developers.facebook.com/)
 
@@ -17,7 +17,7 @@ This means you must:
 And save your changes.
 
 Then in Settings > Advanced 
-* Link your Page with your app. Select an existing page > Page Name you choose
+* Link your Page with your app. Select an existing page > Page Name you choose. 
 Save your changes.
 
 App Review > Permissions and Features
