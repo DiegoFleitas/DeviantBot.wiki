@@ -1,6 +1,6 @@
-First [create your new page](https://www.facebook.com/pages/creation/?ref_type=pages_you_admin)
-Choose your page category as Business page
-Fill Page Name and Select App Page as the Category
+First [create your new page].(https://www.facebook.com/pages/creation/?ref_type=pages_you_admin)
+Choose your page category as Business page.
+Fill Page Name and Select App Page as the Category.
 
 Now go to [Facebook for Developers Homepage](https://developers.facebook.com/)
 
