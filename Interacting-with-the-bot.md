@@ -9,7 +9,7 @@
 
 ## Commands
 
-Commands are (**NOT YET**) recognized by the bot when commented on the page posts.
+Commands are (**NOT YET**) recognized by the bot when commented on the page posts. 
 Every time the bot runs checks the last post for commands and uses the first valid comment it finds.
 
 ##### keyword
