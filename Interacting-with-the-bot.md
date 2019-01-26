@@ -1,38 +1,40 @@
 * [Commands](#commands)
 <table>
     <tr>
-        <td><a href="#appendstring-string">append</a></td>
-        <td><a href="#atint-index">at</a></td>
-        <td><a href="#betweenstring-start-string-end--int-offset">between</a></td>
+        <td><a href="#transform">transform</a></td>
+        <td><a href="#keywords">keywords</a></td>
+        <td><a href="#tags">tags</a></td>
     </tr>
 </table>
 
 ## Commands
 
-About commands
+Commands are (**NOT YET**) recognized by the bot when commented on the page posts.
 
-##### append(string $string)
+##### transform
 
-Returns a new string with $string appended.
+Transforms the DeviantArt link given
 
-```php
-s('fòô')->append('bàř'); // 'fòôbàř'
+```
+transform <link>
 ```
 
-##### at(int $index)
+##### keywords
 
-Returns the character at $index, with indexes starting at 0.
+The bot will use the keywords given in his next search.
+Keywords must be separated by spaces.
+Max 3 keywords.
 
-```php
-s('fòôbàř')->at(3); // 'b'
+```
+keywords <k1> <k2> <k3>
 ```
 
-##### between(string $start, string $end [, int $offset])
+##### tags
 
-Returns the substring between $start and $end, if found, or an empty
-string. An optional offset may be supplied from which to begin the
-search for the start string.
+The bot will use the tags given in his next search.
+Tags must be separated by spaces.
+Max 2 tags.
 
-```php
-s('{foo} and {bar}')->between('{', '}'); // 'foo'
+```
+keywords <t1> <t2>
 ```
