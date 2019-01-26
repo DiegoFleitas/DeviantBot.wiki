@@ -27,7 +27,7 @@ keyword <k1> <k2> <k3>
 
 The bot will use the tags given in his next search.
 * Tags must be separated by spaces.
-* Max 2 tags.
+* Max 3 tags.
 * Max tag length 10 chars.
 
 ```
