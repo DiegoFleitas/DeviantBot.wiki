@@ -1,4 +1,4 @@
-* [Instance methods](#instance-methods)
+* [Commands](#commands)
 <table>
     <tr>
         <td><a href="#appendstring-string">append</a></td>
@@ -7,13 +7,9 @@
     </tr>
 </table>
 
-## Instance Methods
+## Commands
 
-Stringy objects are immutable. All examples below make use of PHP 5.6
-function importing, and PHP 5.4 short array syntax. They also assume the
-encoding returned by mb_internal_encoding() is UTF-8. For further details,
-see the documentation for the create method above, as well as the notes
-on PHP 5.6 creation.
+About commands
 
 ##### append(string $string)
 
