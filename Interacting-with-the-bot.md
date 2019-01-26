@@ -1,23 +1,15 @@
 * [Commands](#commands)
 <table>
     <tr>
-        <td><a href="#transform">transform</a></td>
         <td><a href="#keywords">keywords</a></td>
         <td><a href="#tags">tags</a></td>
+        <td><a href="#transform-link">transform</a></td>
     </tr>
 </table>
 
 ## Commands
 
 Commands are (**NOT YET**) recognized by the bot when commented on the page posts.
-
-##### transform
-
-Transforms the DeviantArt link given
-
-```
-transform <link>
-```
 
 ##### keywords
 
@@ -38,3 +30,13 @@ Max 2 tags.
 ```
 keywords <t1> <t2>
 ```
+
+##### transform-link
+
+Transforms the DeviantArt link given
+
+```
+transform-link <link>
+```
+
+
