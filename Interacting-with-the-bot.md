@@ -3,8 +3,8 @@
     <tr>
         <td><a href="#keyword">keyword</a></td>
         <td><a href="#tag">tag</a></td>
-        <td><a href="#title-not-implemented-yet">title (**not implemented yet**)</a></td>
-        <td><a href="#transformlink-not-implemented-yet">transformlink (**not implemented yet**)</a></td>
+        <td><a href="#title-not-implemented-yet">title (not implemented)</a></td>
+        <td><a href="#transformlink-not-implemented-yet">transformlink (not implemented)</a></td>
     </tr>
 </table>
 
@@ -40,7 +40,7 @@ tag <t1> <t2>
 The bot will use the title given in his next search.
 
 ```
-transform-link <link>
+title <t>
 ```
 
 ##### transform-link (**not implemented yet**)
