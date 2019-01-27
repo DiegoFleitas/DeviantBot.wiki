@@ -11,7 +11,7 @@
 ## Commands
 
 Commands are recognized by the bot when commented on the page posts. 
-Every time the bot runs checks the last post for commands and uses the first valid comment it finds.
+Every time the bot runs checks the last post for commands and uses the first valid comment it finds (starts searching by most recent).
 
 ##### keyword
 
