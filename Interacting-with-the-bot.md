@@ -20,6 +20,8 @@ The bot will use the keywords given in his next search.
 * Min 1 keyword, Max 3 keywords.
 * Max keyword length 10 chars.
 
+Note keyword search with multiple keywords might be vague since returns results that have the keywords in the their title, description, or keywords for deviation search, name, group tagline, description, custom tag for group search, etc.
+
 ```
 keyword <k1> <k2> <k3>
 ```
