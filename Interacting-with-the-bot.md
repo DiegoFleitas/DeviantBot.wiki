@@ -3,7 +3,8 @@
     <tr>
         <td><a href="#keyword">keyword</a></td>
         <td><a href="#tag">tag</a></td>
-        <td><a href="#transform-link">transform-link</a></td>
+        <td><a href="#title-not-implemented-yet">title (**not implemented yet**)</a></td>
+        <td><a href="#transformlink-not-implemented-yet">transformlink (**not implemented yet**)</a></td>
     </tr>
 </table>
 
@@ -34,7 +35,15 @@ The bot will use the tags given in his next search.
 tag <t1> <t2>
 ```
 
-##### transform-link
+##### title (**not implemented yet**)
+
+The bot will use the title given in his next search.
+
+```
+transform-link <link>
+```
+
+##### transform-link (**not implemented yet**)
 
 Transforms the DeviantArt link given
 
