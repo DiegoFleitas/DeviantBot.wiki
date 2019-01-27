@@ -17,7 +17,7 @@ Every time the bot runs checks the last post for commands and uses the first val
 
 The bot will use the keywords given in his next search.
 * Keywords must be separated by spaces.
-* Max 3 keywords.
+* Min 1 keyword, Max 3 keywords.
 * Max keyword length 10 chars.
 
 ```
@@ -28,11 +28,11 @@ keyword <k1> <k2> <k3>
 
 The bot will use the tags given in his next search.
 * Tags must be separated by spaces.
-* Max 3 tags.
+* Min 1 tag, max 3 tags.
 * Max tag length 10 chars.
 
 ```
-tag <t1> <t2>
+tag <t1> <t2> <t3>
 ```
 
 ##### title (**not implemented yet**)
