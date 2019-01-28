@@ -41,3 +41,8 @@ I suggest you **extend your token so it won't expire in 1 hour** like regular to
 1. Paste the token and debug.
 2. click Extend Access Token and fill your password.
 3. Save your new long lived token that will expire in 2 months.
+
+Then you can create a **never expire** access token:
+1. Go back to the Graph API explorer
+2. Make a GET request to "me/?fields=access_token"
+3. The access token returned is a never expire token
