@@ -40,4 +40,4 @@ If the scopes list manage_pages and publish_pages you are done.
 I suggest you **extend your token so it won't expire in 1 hour** like regular tokens, this is done also in the Access token debugger.
 1. Paste the token and debug.
 2. click Extend Access Token and fill your password.
-3. Save your new long lived token that **never expires**.
+3. Save your new long lived token that will expire in 2 months.
