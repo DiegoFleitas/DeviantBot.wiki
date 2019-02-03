@@ -28,7 +28,7 @@ App Review > Permissions and Features
 Then go to the [Graph Api Explorer](https://developers.facebook.com/tools/explorer/)
 1. Select your new app on the Application selector.
 2. Click Get Token to display the other options.
-3. Select Get Page Access Token.
+3. Select Get Page Access Token. Your page **MUST** be in development mode at this point.
 4. A new window will pop up, continue and grant you app access to manage your pages.
 5. Now when you click Get Token the options displayed will be different.
 6. Select Page Name under the Page Access Token submenu.
