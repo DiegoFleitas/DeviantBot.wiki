@@ -7,1437 +7,2621 @@ echo json_decode('"\uD83D\uDE00"');
 
 | Emoji | Name(s) | Tags | Escaped Unicode |
 | ----- | ------- | ---- | --------------- |
-| 😀 | grinning | smile; happy | \\ud83d\\ude00 |
-| 😃 | smiley | happy; joy; haha | \\ud83d\\ude03 |
-| 😄 | smile | happy; joy; laugh; pleased | \\ud83d\\ude04 |
-| 😁 | grin |  | \\ud83d\\ude01 |
-| 😆 | laughing; satisfied | happy; haha | \\ud83d\\ude06 |
-| 😅 | sweat_smile | hot | \\ud83d\\ude05 |
-| 😂 | joy | tears | \\ud83d\\ude02 |
-| 🤣 | rofl | lol; laughing | \\ud83e\\udd23 |
-| ☺️ | relaxed | blush; pleased | \\u263a\\ufe0f |
-| 😊 | blush | proud | \\ud83d\\ude0a |
-| 😇 | innocent | angel | \\ud83d\\ude07 |
-| 🙂 | slightly_smiling_face |  | \\ud83d\\ude42 |
-| 🙃 | upside_down_face |  | \\ud83d\\ude43 |
-| 😉 | wink | flirt | \\ud83d\\ude09 |
-| 😌 | relieved | whew | \\ud83d\\ude0c |
-| 😍 | heart_eyes | love; crush | \\ud83d\\ude0d |
-| 😘 | kissing_heart | flirt | \\ud83d\\ude18 |
-| 😗 | kissing |  | \\ud83d\\ude17 |
-| 😙 | kissing_smiling_eyes |  | \\ud83d\\ude19 |
-| 😚 | kissing_closed_eyes |  | \\ud83d\\ude1a |
-| 😋 | yum | tongue; lick | \\ud83d\\ude0b |
-| 😜 | stuck_out_tongue_winking_eye | prank; silly | \\ud83d\\ude1c |
-| 😝 | stuck_out_tongue_closed_eyes | prank | \\ud83d\\ude1d |
-| 😛 | stuck_out_tongue |  | \\ud83d\\ude1b |
-| 🤑 | money_mouth_face | rich | \\ud83e\\udd11 |
-| 🤗 | hugs |  | \\ud83e\\udd17 |
-| 🤓 | nerd_face | geek; glasses | \\ud83e\\udd13 |
-| 😎 | sunglasses | cool | \\ud83d\\ude0e |
-| 🤡 | clown_face |  | \\ud83e\\udd21 |
-| 🤠 | cowboy_hat_face |  | \\ud83e\\udd20 |
-| 😏 | smirk | smug | \\ud83d\\ude0f |
-| 😒 | unamused | meh | \\ud83d\\ude12 |
-| 😞 | disappointed | sad | \\ud83d\\ude1e |
-| 😔 | pensive |  | \\ud83d\\ude14 |
-| 😟 | worried | nervous | \\ud83d\\ude1f |
-| 😕 | confused |  | \\ud83d\\ude15 |
-| 🙁 | slightly_frowning_face |  | \\ud83d\\ude41 |
-| ☹️ | frowning_face |  | \\u2639\\ufe0f |
-| 😣 | persevere | struggling | \\ud83d\\ude23 |
-| 😖 | confounded |  | \\ud83d\\ude16 |
-| 😫 | tired_face | upset; whine | \\ud83d\\ude2b |
-| 😩 | weary | tired | \\ud83d\\ude29 |
-| 😤 | triumph | smug | \\ud83d\\ude24 |
-| 😠 | angry | mad; annoyed | \\ud83d\\ude20 |
-| 😡 | rage; pout | angry | \\ud83d\\ude21 |
-| 😶 | no_mouth | mute; silence | \\ud83d\\ude36 |
-| 😐 | neutral_face | meh | \\ud83d\\ude10 |
-| 😑 | expressionless |  | \\ud83d\\ude11 |
-| 😯 | hushed | silence; speechless | \\ud83d\\ude2f |
-| 😦 | frowning |  | \\ud83d\\ude26 |
-| 😧 | anguished | stunned | \\ud83d\\ude27 |
-| 😮 | open_mouth | surprise; impressed; wow | \\ud83d\\ude2e |
-| 😲 | astonished | amazed; gasp | \\ud83d\\ude32 |
-| 😵 | dizzy_face |  | \\ud83d\\ude35 |
-| 😳 | flushed |  | \\ud83d\\ude33 |
-| 😱 | scream | horror; shocked | \\ud83d\\ude31 |
-| 😨 | fearful | scared; shocked; oops | \\ud83d\\ude28 |
-| 😰 | cold_sweat | nervous | \\ud83d\\ude30 |
-| 😢 | cry | sad; tear | \\ud83d\\ude22 |
-| 😥 | disappointed_relieved | phew; sweat; nervous | \\ud83d\\ude25 |
-| 🤤 | drooling_face |  | \\ud83e\\udd24 |
-| 😭 | sob | sad; cry; bawling | \\ud83d\\ude2d |
-| 😓 | sweat |  | \\ud83d\\ude13 |
-| 😪 | sleepy | tired | \\ud83d\\ude2a |
-| 😴 | sleeping | zzz | \\ud83d\\ude34 |
-| 🙄 | roll_eyes |  | \\ud83d\\ude44 |
-| 🤔 | thinking |  | \\ud83e\\udd14 |
-| 🤥 | lying_face | liar | \\ud83e\\udd25 |
-| 😬 | grimacing |  | \\ud83d\\ude2c |
-| 🤐 | zipper_mouth_face | silence; hush | \\ud83e\\udd10 |
-| 🤢 | nauseated_face | sick; barf; disgusted | \\ud83e\\udd22 |
-| 🤧 | sneezing_face | achoo; sick | \\ud83e\\udd27 |
-| 😷 | mask | sick; ill | \\ud83d\\ude37 |
-| 🤒 | face_with_thermometer | sick | \\ud83e\\udd12 |
-| 🤕 | face_with_head_bandage | hurt | \\ud83e\\udd15 |
-| 😈 | smiling_imp | devil; evil; horns | \\ud83d\\ude08 |
-| 👿 | imp | angry; devil; evil; horns | \\ud83d\\udc7f |
-| 👹 | japanese_ogre | monster | \\ud83d\\udc79 |
-| 👺 | japanese_goblin |  | \\ud83d\\udc7a |
-| 💩 | hankey; poop; shit | crap | \\ud83d\\udca9 |
-| 👻 | ghost | halloween | \\ud83d\\udc7b |
-| 💀 | skull | dead; danger; poison | \\ud83d\\udc80 |
-| ☠️ | skull_and_crossbones | danger; pirate | \\u2620\\ufe0f |
-| 👽 | alien | ufo | \\ud83d\\udc7d |
-| 👾 | space_invader | game; retro | \\ud83d\\udc7e |
-| 🤖 | robot |  | \\ud83e\\udd16 |
-| 🎃 | jack_o_lantern | halloween | \\ud83c\\udf83 |
-| 😺 | smiley_cat |  | \\ud83d\\ude3a |
-| 😸 | smile_cat |  | \\ud83d\\ude38 |
-| 😹 | joy_cat |  | \\ud83d\\ude39 |
-| 😻 | heart_eyes_cat |  | \\ud83d\\ude3b |
-| 😼 | smirk_cat |  | \\ud83d\\ude3c |
-| 😽 | kissing_cat |  | \\ud83d\\ude3d |
-| 🙀 | scream_cat | horror | \\ud83d\\ude40 |
-| 😿 | crying_cat_face | sad; tear | \\ud83d\\ude3f |
-| 😾 | pouting_cat |  | \\ud83d\\ude3e |
-| 👐 | open_hands |  | \\ud83d\\udc50 |
-| 🙌 | raised_hands | hooray | \\ud83d\\ude4c |
-| 👏 | clap | praise; applause | \\ud83d\\udc4f |
-| 🙏 | pray | please; hope; wish | \\ud83d\\ude4f |
-| 🤝 | handshake | deal | \\ud83e\\udd1d |
-| 👍 | +1; thumbsup | approve; ok | \\ud83d\\udc4d |
-| 👎 | -1; thumbsdown | disapprove; bury | \\ud83d\\udc4e |
-| 👊 | fist_oncoming; facepunch; punch | attack | \\ud83d\\udc4a |
-| ✊ | fist_raised; fist | power | \\u270a |
-| 🤛 | fist_left |  | \\ud83e\\udd1b |
-| 🤜 | fist_right |  | \\ud83e\\udd1c |
-| 🤞 | crossed_fingers | luck; hopeful | \\ud83e\\udd1e |
-| ✌️ | v | victory; peace | \\u270c\\ufe0f |
-| 🤘 | metal |  | \\ud83e\\udd18 |
-| 👌 | ok_hand |  | \\ud83d\\udc4c |
-| 👈 | point_left |  | \\ud83d\\udc48 |
-| 👉 | point_right |  | \\ud83d\\udc49 |
-| 👆 | point_up_2 |  | \\ud83d\\udc46 |
-| 👇 | point_down |  | \\ud83d\\udc47 |
-| ☝️ | point_up |  | \\u261d\\ufe0f |
-| ✋ | hand; raised_hand | highfive; stop | \\u270b |
-| 🤚 | raised_back_of_hand |  | \\ud83e\\udd1a |
-| 🖐 | raised_hand_with_fingers_splayed |  | \\ud83d\\udd90 |
-| 🖖 | vulcan_salute | prosper; spock | \\ud83d\\udd96 |
-| 👋 | wave | goodbye | \\ud83d\\udc4b |
-| 🤙 | call_me_hand |  | \\ud83e\\udd19 |
-| 💪 | muscle | flex; bicep; strong; workout | \\ud83d\\udcaa |
-| 🖕 | middle_finger; fu |  | \\ud83d\\udd95 |
-| ✍️ | writing_hand |  | \\u270d\\ufe0f |
-| 🤳 | selfie |  | \\ud83e\\udd33 |
-| 💅 | nail_care | beauty; manicure | \\ud83d\\udc85 |
-| 💍 | ring | wedding; marriage; engaged | \\ud83d\\udc8d |
-| 💄 | lipstick | makeup | \\ud83d\\udc84 |
-| 💋 | kiss | lipstick | \\ud83d\\udc8b |
-| 👄 | lips | kiss | \\ud83d\\udc44 |
-| 👅 | tongue | taste | \\ud83d\\udc45 |
-| 👂 | ear | hear; sound; listen | \\ud83d\\udc42 |
-| 👃 | nose | smell | \\ud83d\\udc43 |
-| 👣 | footprints | feet; tracks | \\ud83d\\udc63 |
-| 👁 | eye |  | \\ud83d\\udc41 |
-| 👀 | eyes | look; see; watch | \\ud83d\\udc40 |
-| 🗣 | speaking_head |  | \\ud83d\\udde3 |
-| 👤 | bust_in_silhouette | user | \\ud83d\\udc64 |
-| 👥 | busts_in_silhouette | users; group; team | \\ud83d\\udc65 |
-| 👶 | baby | child; newborn | \\ud83d\\udc76 |
-| 👦 | boy | child | \\ud83d\\udc66 |
-| 👧 | girl | child | \\ud83d\\udc67 |
-| 👨 | man | mustache; father; dad | \\ud83d\\udc68 |
-| 👩 | woman | girls | \\ud83d\\udc69 |
-| 👱‍♀ | blonde_woman |  | \\ud83d\\udc71\\u200d\\u2640 |
-| 👱 | blonde_man; person_with_blond_hair | boy | \\ud83d\\udc71 |
-| 👴 | older_man |  | \\ud83d\\udc74 |
-| 👵 | older_woman |  | \\ud83d\\udc75 |
-| 👲 | man_with_gua_pi_mao |  | \\ud83d\\udc72 |
-| 👳‍♀ | woman_with_turban |  | \\ud83d\\udc73\\u200d\\u2640 |
-| 👳 | man_with_turban |  | \\ud83d\\udc73 |
-| 👮‍♀ | policewoman |  | \\ud83d\\udc6e\\u200d\\u2640 |
-| 👮 | policeman; cop | police; law | \\ud83d\\udc6e |
-| 👷‍♀ | construction_worker_woman |  | \\ud83d\\udc77\\u200d\\u2640 |
-| 👷 | construction_worker_man; construction_worker | helmet | \\ud83d\\udc77 |
-| 💂‍♀ | guardswoman |  | \\ud83d\\udc82\\u200d\\u2640 |
-| 💂 | guardsman |  | \\ud83d\\udc82 |
-| 🕵️‍♀️ | female_detective | sleuth | \\ud83d\\udd75\\ufe0f\\u200d\\u2640\\ufe0f |
-| 🕵 | male_detective; detective | sleuth | \\ud83d\\udd75 |
-| 👩‍⚕ | woman_health_worker | doctor; nurse | \\ud83d\\udc69\\u200d\\u2695 |
-| 👨‍⚕ | man_health_worker | doctor; nurse | \\ud83d\\udc68\\u200d\\u2695 |
-| 👩‍🌾 | woman_farmer |  | \\ud83d\\udc69\\u200d\\ud83c\\udf3e |
-| 👨‍🌾 | man_farmer |  | \\ud83d\\udc68\\u200d\\ud83c\\udf3e |
-| 👩‍🍳 | woman_cook | chef | \\ud83d\\udc69\\u200d\\ud83c\\udf73 |
-| 👨‍🍳 | man_cook | chef | \\ud83d\\udc68\\u200d\\ud83c\\udf73 |
-| 👩‍🎓 | woman_student | graduation | \\ud83d\\udc69\\u200d\\ud83c\\udf93 |
-| 👨‍🎓 | man_student | graduation | \\ud83d\\udc68\\u200d\\ud83c\\udf93 |
-| 👩‍🎤 | woman_singer | rockstar | \\ud83d\\udc69\\u200d\\ud83c\\udfa4 |
-| 👨‍🎤 | man_singer | rockstar | \\ud83d\\udc68\\u200d\\ud83c\\udfa4 |
-| 👩‍🏫 | woman_teacher | school; professor | \\ud83d\\udc69\\u200d\\ud83c\\udfeb |
-| 👨‍🏫 | man_teacher | school; professor | \\ud83d\\udc68\\u200d\\ud83c\\udfeb |
-| 👩‍🏭 | woman_factory_worker |  | \\ud83d\\udc69\\u200d\\ud83c\\udfed |
-| 👨‍🏭 | man_factory_worker |  | \\ud83d\\udc68\\u200d\\ud83c\\udfed |
-| 👩‍💻 | woman_technologist | coder | \\ud83d\\udc69\\u200d\\ud83d\\udcbb |
-| 👨‍💻 | man_technologist | coder | \\ud83d\\udc68\\u200d\\ud83d\\udcbb |
-| 👩‍💼 | woman_office_worker | business | \\ud83d\\udc69\\u200d\\ud83d\\udcbc |
-| 👨‍💼 | man_office_worker | business | \\ud83d\\udc68\\u200d\\ud83d\\udcbc |
-| 👩‍🔧 | woman_mechanic |  | \\ud83d\\udc69\\u200d\\ud83d\\udd27 |
-| 👨‍🔧 | man_mechanic |  | \\ud83d\\udc68\\u200d\\ud83d\\udd27 |
-| 👩‍🔬 | woman_scientist | research | \\ud83d\\udc69\\u200d\\ud83d\\udd2c |
-| 👨‍🔬 | man_scientist | research | \\ud83d\\udc68\\u200d\\ud83d\\udd2c |
-| 👩‍🎨 | woman_artist | painter | \\ud83d\\udc69\\u200d\\ud83c\\udfa8 |
-| 👨‍🎨 | man_artist | painter | \\ud83d\\udc68\\u200d\\ud83c\\udfa8 |
-| 👩‍🚒 | woman_firefighter |  | \\ud83d\\udc69\\u200d\\ud83d\\ude92 |
-| 👨‍🚒 | man_firefighter |  | \\ud83d\\udc68\\u200d\\ud83d\\ude92 |
-| 👩‍✈ | woman_pilot |  | \\ud83d\\udc69\\u200d\\u2708 |
-| 👨‍✈ | man_pilot |  | \\ud83d\\udc68\\u200d\\u2708 |
-| 👩‍🚀 | woman_astronaut | space | \\ud83d\\udc69\\u200d\\ud83d\\ude80 |
-| 👨‍🚀 | man_astronaut | space | \\ud83d\\udc68\\u200d\\ud83d\\ude80 |
-| 👩‍⚖ | woman_judge | justice | \\ud83d\\udc69\\u200d\\u2696 |
-| 👨‍⚖ | man_judge | justice | \\ud83d\\udc68\\u200d\\u2696 |
-| 🤶 | mrs_claus | santa | \\ud83e\\udd36 |
-| 🎅 | santa | christmas | \\ud83c\\udf85 |
-| 👸 | princess | blonde; crown; royal | \\ud83d\\udc78 |
-| 🤴 | prince | crown; royal | \\ud83e\\udd34 |
-| 👰 | bride_with_veil | marriage; wedding | \\ud83d\\udc70 |
-| 🤵 | man_in_tuxedo | groom; marriage; wedding | \\ud83e\\udd35 |
-| 👼 | angel |  | \\ud83d\\udc7c |
-| 🤰 | pregnant_woman |  | \\ud83e\\udd30 |
-| 🙇‍♀ | bowing_woman | respect; thanks | \\ud83d\\ude47\\u200d\\u2640 |
-| 🙇 | bowing_man; bow | respect; thanks | \\ud83d\\ude47 |
-| 💁 | tipping_hand_woman; information_desk_person; sassy_woman |  | \\ud83d\\udc81 |
-| 💁‍♂ | tipping_hand_man; sassy_man | information | \\ud83d\\udc81\\u200d\\u2642 |
-| 🙅 | no_good_woman; no_good; ng_woman | stop; halt | \\ud83d\\ude45 |
-| 🙅‍♂ | no_good_man; ng_man | stop; halt | \\ud83d\\ude45\\u200d\\u2642 |
-| 🙆 | ok_woman |  | \\ud83d\\ude46 |
-| 🙆‍♂ | ok_man |  | \\ud83d\\ude46\\u200d\\u2642 |
-| 🙋 | raising_hand_woman; raising_hand |  | \\ud83d\\ude4b |
-| 🙋‍♂ | raising_hand_man |  | \\ud83d\\ude4b\\u200d\\u2642 |
-| 🤦‍♀ | woman_facepalming |  | \\ud83e\\udd26\\u200d\\u2640 |
-| 🤦‍♂ | man_facepalming |  | \\ud83e\\udd26\\u200d\\u2642 |
-| 🤷‍♀ | woman_shrugging |  | \\ud83e\\udd37\\u200d\\u2640 |
-| 🤷‍♂ | man_shrugging |  | \\ud83e\\udd37\\u200d\\u2642 |
-| 🙎 | pouting_woman; person_with_pouting_face |  | \\ud83d\\ude4e |
-| 🙎‍♂ | pouting_man |  | \\ud83d\\ude4e\\u200d\\u2642 |
-| 🙍 | frowning_woman; person_frowning | sad | \\ud83d\\ude4d |
-| 🙍‍♂ | frowning_man |  | \\ud83d\\ude4d\\u200d\\u2642 |
-| 💇 | haircut_woman; haircut | beauty | \\ud83d\\udc87 |
-| 💇‍♂ | haircut_man |  | \\ud83d\\udc87\\u200d\\u2642 |
-| 💆 | massage_woman; massage | spa | \\ud83d\\udc86 |
-| 💆‍♂ | massage_man | spa | \\ud83d\\udc86\\u200d\\u2642 |
-| 🕴 | business_suit_levitating |  | \\ud83d\\udd74 |
-| 💃 | dancer | dress | \\ud83d\\udc83 |
-| 🕺 | man_dancing | dancer | \\ud83d\\udd7a |
-| 👯 | dancing_women; dancers | bunny | \\ud83d\\udc6f |
-| 👯‍♂ | dancing_men | bunny | \\ud83d\\udc6f\\u200d\\u2642 |
-| 🚶‍♀ | walking_woman |  | \\ud83d\\udeb6\\u200d\\u2640 |
-| 🚶 | walking_man; walking |  | \\ud83d\\udeb6 |
-| 🏃‍♀ | running_woman | exercise; workout; marathon | \\ud83c\\udfc3\\u200d\\u2640 |
-| 🏃 | running_man; runner; running | exercise; workout; marathon | \\ud83c\\udfc3 |
-| 👫 | couple | date | \\ud83d\\udc6b |
-| 👭 | two_women_holding_hands | couple; date | \\ud83d\\udc6d |
-| 👬 | two_men_holding_hands | couple; date | \\ud83d\\udc6c |
-| 💑 | couple_with_heart_woman_man; couple_with_heart |  | \\ud83d\\udc91 |
-| 👩‍❤️‍👩 | couple_with_heart_woman_woman |  | \\ud83d\\udc69\\u200d\\u2764\\ufe0f\\u200d\\ud83d\\udc69 |
-| 👨‍❤️‍👨 | couple_with_heart_man_man |  | \\ud83d\\udc68\\u200d\\u2764\\ufe0f\\u200d\\ud83d\\udc68 |
-| 💏 | couplekiss_man_woman |  | \\ud83d\\udc8f |
-| 👩‍❤️‍💋‍👩 | couplekiss_woman_woman |  | \\ud83d\\udc69\\u200d\\u2764\\ufe0f\\u200d\\ud83d\\udc8b\\u200d\\ud83d\\udc69 |
-| 👨‍❤️‍💋‍👨 | couplekiss_man_man |  | \\ud83d\\udc68\\u200d\\u2764\\ufe0f\\u200d\\ud83d\\udc8b\\u200d\\ud83d\\udc68 |
-| 👪 | family_man_woman_boy; family | home; parents; child | \\ud83d\\udc6a |
-| 👨‍👩‍👧 | family_man_woman_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67 |
-| 👨‍👩‍👧‍👦 | family_man_woman_girl_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc66 |
-| 👨‍👩‍👦‍👦 | family_man_woman_boy_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc66\\u200d\\ud83d\\udc66 |
-| 👨‍👩‍👧‍👧 | family_man_woman_girl_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc67 |
-| 👩‍👩‍👦 | family_woman_woman_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc66 |
-| 👩‍👩‍👧 | family_woman_woman_girl |  | \\ud83d\\udc69\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67 |
-| 👩‍👩‍👧‍👦 | family_woman_woman_girl_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc66 |
-| 👩‍👩‍👦‍👦 | family_woman_woman_boy_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc66\\u200d\\ud83d\\udc66 |
-| 👩‍👩‍👧‍👧 | family_woman_woman_girl_girl |  | \\ud83d\\udc69\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc67 |
-| 👨‍👨‍👦 | family_man_man_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc68\\u200d\\ud83d\\udc66 |
-| 👨‍👨‍👧 | family_man_man_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc68\\u200d\\ud83d\\udc67 |
-| 👨‍👨‍👧‍👦 | family_man_man_girl_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc68\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc66 |
-| 👨‍👨‍👦‍👦 | family_man_man_boy_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc68\\u200d\\ud83d\\udc66\\u200d\\ud83d\\udc66 |
-| 👨‍👨‍👧‍👧 | family_man_man_girl_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc68\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc67 |
-| 👩‍👦 | family_woman_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc66 |
-| 👩‍👧 | family_woman_girl |  | \\ud83d\\udc69\\u200d\\ud83d\\udc67 |
-| 👩‍👧‍👦 | family_woman_girl_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc66 |
-| 👩‍👦‍👦 | family_woman_boy_boy |  | \\ud83d\\udc69\\u200d\\ud83d\\udc66\\u200d\\ud83d\\udc66 |
-| 👩‍👧‍👧 | family_woman_girl_girl |  | \\ud83d\\udc69\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc67 |
-| 👨‍👦 | family_man_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc66 |
-| 👨‍👧 | family_man_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc67 |
-| 👨‍👧‍👦 | family_man_girl_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc66 |
-| 👨‍👦‍👦 | family_man_boy_boy |  | \\ud83d\\udc68\\u200d\\ud83d\\udc66\\u200d\\ud83d\\udc66 |
-| 👨‍👧‍👧 | family_man_girl_girl |  | \\ud83d\\udc68\\u200d\\ud83d\\udc67\\u200d\\ud83d\\udc67 |
-| 👚 | womans_clothes |  | \\ud83d\\udc5a |
-| 👕 | shirt; tshirt |  | \\ud83d\\udc55 |
-| 👖 | jeans | pants | \\ud83d\\udc56 |
-| 👔 | necktie | shirt; formal | \\ud83d\\udc54 |
-| 👗 | dress |  | \\ud83d\\udc57 |
-| 👙 | bikini | beach | \\ud83d\\udc59 |
-| 👘 | kimono |  | \\ud83d\\udc58 |
-| 👠 | high_heel | shoe | \\ud83d\\udc60 |
-| 👡 | sandal | shoe | \\ud83d\\udc61 |
-| 👢 | boot |  | \\ud83d\\udc62 |
-| 👞 | mans_shoe; shoe |  | \\ud83d\\udc5e |
-| 👟 | athletic_shoe | sneaker; sport; running | \\ud83d\\udc5f |
-| 👒 | womans_hat |  | \\ud83d\\udc52 |
-| 🎩 | tophat | hat; classy | \\ud83c\\udfa9 |
-| 🎓 | mortar_board | education; college; university; graduation | \\ud83c\\udf93 |
-| 👑 | crown | king; queen; royal | \\ud83d\\udc51 |
-| ⛑ | rescue_worker_helmet |  | \\u26d1 |
-| 🎒 | school_satchel |  | \\ud83c\\udf92 |
-| 👝 | pouch | bag | \\ud83d\\udc5d |
-| 👛 | purse |  | \\ud83d\\udc5b |
-| 👜 | handbag | bag | \\ud83d\\udc5c |
-| 💼 | briefcase | business | \\ud83d\\udcbc |
-| 👓 | eyeglasses | glasses | \\ud83d\\udc53 |
-| 🕶 | dark_sunglasses |  | \\ud83d\\udd76 |
-| 🌂 | closed_umbrella | weather; rain | \\ud83c\\udf02 |
-| ☂️ | open_umbrella |  | \\u2602\\ufe0f |
-| 🐶 | dog | pet | \\ud83d\\udc36 |
-| 🐱 | cat | pet | \\ud83d\\udc31 |
-| 🐭 | mouse |  | \\ud83d\\udc2d |
-| 🐹 | hamster | pet | \\ud83d\\udc39 |
-| 🐰 | rabbit | bunny | \\ud83d\\udc30 |
-| 🦊 | fox_face |  | \\ud83e\\udd8a |
-| 🐻 | bear |  | \\ud83d\\udc3b |
-| 🐼 | panda_face |  | \\ud83d\\udc3c |
-| 🐨 | koala |  | \\ud83d\\udc28 |
-| 🐯 | tiger |  | \\ud83d\\udc2f |
-| 🦁 | lion |  | \\ud83e\\udd81 |
-| 🐮 | cow |  | \\ud83d\\udc2e |
-| 🐷 | pig |  | \\ud83d\\udc37 |
-| 🐽 | pig_nose |  | \\ud83d\\udc3d |
-| 🐸 | frog |  | \\ud83d\\udc38 |
-| 🐵 | monkey_face |  | \\ud83d\\udc35 |
-| 🙈 | see_no_evil | monkey; blind; ignore | \\ud83d\\ude48 |
-| 🙉 | hear_no_evil | monkey; deaf | \\ud83d\\ude49 |
-| 🙊 | speak_no_evil | monkey; mute; hush | \\ud83d\\ude4a |
-| 🐒 | monkey |  | \\ud83d\\udc12 |
-| 🐔 | chicken |  | \\ud83d\\udc14 |
-| 🐧 | penguin |  | \\ud83d\\udc27 |
-| 🐦 | bird |  | \\ud83d\\udc26 |
-| 🐤 | baby_chick |  | \\ud83d\\udc24 |
-| 🐣 | hatching_chick |  | \\ud83d\\udc23 |
-| 🐥 | hatched_chick |  | \\ud83d\\udc25 |
-| 🦆 | duck |  | \\ud83e\\udd86 |
-| 🦅 | eagle |  | \\ud83e\\udd85 |
-| 🦉 | owl |  | \\ud83e\\udd89 |
-| 🦇 | bat |  | \\ud83e\\udd87 |
-| 🐺 | wolf |  | \\ud83d\\udc3a |
-| 🐗 | boar |  | \\ud83d\\udc17 |
-| 🐴 | horse |  | \\ud83d\\udc34 |
-| 🦄 | unicorn |  | \\ud83e\\udd84 |
-| 🐝 | bee; honeybee |  | \\ud83d\\udc1d |
-| 🐛 | bug |  | \\ud83d\\udc1b |
-| 🦋 | butterfly |  | \\ud83e\\udd8b |
-| 🐌 | snail | slow | \\ud83d\\udc0c |
-| 🐚 | shell | sea; beach | \\ud83d\\udc1a |
-| 🐞 | beetle | bug | \\ud83d\\udc1e |
-| 🐜 | ant |  | \\ud83d\\udc1c |
-| 🕷 | spider |  | \\ud83d\\udd77 |
-| 🕸 | spider_web |  | \\ud83d\\udd78 |
-| 🐢 | turtle | slow | \\ud83d\\udc22 |
-| 🐍 | snake |  | \\ud83d\\udc0d |
-| 🦎 | lizard |  | \\ud83e\\udd8e |
-| 🦂 | scorpion |  | \\ud83e\\udd82 |
-| 🦀 | crab |  | \\ud83e\\udd80 |
-| 🦑 | squid |  | \\ud83e\\udd91 |
-| 🐙 | octopus |  | \\ud83d\\udc19 |
-| 🦐 | shrimp |  | \\ud83e\\udd90 |
-| 🐠 | tropical_fish |  | \\ud83d\\udc20 |
-| 🐟 | fish |  | \\ud83d\\udc1f |
-| 🐡 | blowfish |  | \\ud83d\\udc21 |
-| 🐬 | dolphin; flipper |  | \\ud83d\\udc2c |
-| 🦈 | shark |  | \\ud83e\\udd88 |
-| 🐳 | whale | sea | \\ud83d\\udc33 |
-| 🐋 | whale2 |  | \\ud83d\\udc0b |
-| 🐊 | crocodile |  | \\ud83d\\udc0a |
-| 🐆 | leopard |  | \\ud83d\\udc06 |
-| 🐅 | tiger2 |  | \\ud83d\\udc05 |
-| 🐃 | water_buffalo |  | \\ud83d\\udc03 |
-| 🐂 | ox |  | \\ud83d\\udc02 |
-| 🐄 | cow2 |  | \\ud83d\\udc04 |
-| 🦌 | deer |  | \\ud83e\\udd8c |
-| 🐪 | dromedary_camel | desert | \\ud83d\\udc2a |
-| 🐫 | camel |  | \\ud83d\\udc2b |
-| 🐘 | elephant |  | \\ud83d\\udc18 |
-| 🦏 | rhinoceros |  | \\ud83e\\udd8f |
-| 🦍 | gorilla |  | \\ud83e\\udd8d |
-| 🐎 | racehorse | speed | \\ud83d\\udc0e |
-| 🐖 | pig2 |  | \\ud83d\\udc16 |
-| 🐐 | goat |  | \\ud83d\\udc10 |
-| 🐏 | ram |  | \\ud83d\\udc0f |
-| 🐑 | sheep |  | \\ud83d\\udc11 |
-| 🐕 | dog2 |  | \\ud83d\\udc15 |
-| 🐩 | poodle | dog | \\ud83d\\udc29 |
-| 🐈 | cat2 |  | \\ud83d\\udc08 |
-| 🐓 | rooster |  | \\ud83d\\udc13 |
-| 🦃 | turkey | thanksgiving | \\ud83e\\udd83 |
-| 🕊 | dove | peace | \\ud83d\\udd4a |
-| 🐇 | rabbit2 |  | \\ud83d\\udc07 |
-| 🐁 | mouse2 |  | \\ud83d\\udc01 |
-| 🐀 | rat |  | \\ud83d\\udc00 |
-| 🐿 | chipmunk |  | \\ud83d\\udc3f |
-| 🐾 | feet; paw_prints |  | \\ud83d\\udc3e |
-| 🐉 | dragon |  | \\ud83d\\udc09 |
-| 🐲 | dragon_face |  | \\ud83d\\udc32 |
-| 🌵 | cactus |  | \\ud83c\\udf35 |
-| 🎄 | christmas_tree |  | \\ud83c\\udf84 |
-| 🌲 | evergreen_tree | wood | \\ud83c\\udf32 |
-| 🌳 | deciduous_tree | wood | \\ud83c\\udf33 |
-| 🌴 | palm_tree |  | \\ud83c\\udf34 |
-| 🌱 | seedling | plant | \\ud83c\\udf31 |
-| 🌿 | herb |  | \\ud83c\\udf3f |
-| ☘️ | shamrock |  | \\u2618\\ufe0f |
-| 🍀 | four_leaf_clover | luck | \\ud83c\\udf40 |
-| 🎍 | bamboo |  | \\ud83c\\udf8d |
-| 🎋 | tanabata_tree |  | \\ud83c\\udf8b |
-| 🍃 | leaves | leaf | \\ud83c\\udf43 |
-| 🍂 | fallen_leaf | autumn | \\ud83c\\udf42 |
-| 🍁 | maple_leaf | canada | \\ud83c\\udf41 |
-| 🍄 | mushroom |  | \\ud83c\\udf44 |
-| 🌾 | ear_of_rice |  | \\ud83c\\udf3e |
-| 💐 | bouquet | flowers | \\ud83d\\udc90 |
-| 🌷 | tulip | flower | \\ud83c\\udf37 |
-| 🌹 | rose | flower | \\ud83c\\udf39 |
-| 🥀 | wilted_flower |  | \\ud83e\\udd40 |
-| 🌻 | sunflower |  | \\ud83c\\udf3b |
-| 🌼 | blossom |  | \\ud83c\\udf3c |
-| 🌸 | cherry_blossom | flower; spring | \\ud83c\\udf38 |
-| 🌺 | hibiscus |  | \\ud83c\\udf3a |
-| 🌎 | earth_americas | globe; world; international | \\ud83c\\udf0e |
-| 🌍 | earth_africa | globe; world; international | \\ud83c\\udf0d |
-| 🌏 | earth_asia | globe; world; international | \\ud83c\\udf0f |
-| 🌕 | full_moon |  | \\ud83c\\udf15 |
-| 🌖 | waning_gibbous_moon |  | \\ud83c\\udf16 |
-| 🌗 | last_quarter_moon |  | \\ud83c\\udf17 |
-| 🌘 | waning_crescent_moon |  | \\ud83c\\udf18 |
-| 🌑 | new_moon |  | \\ud83c\\udf11 |
-| 🌒 | waxing_crescent_moon |  | \\ud83c\\udf12 |
-| 🌓 | first_quarter_moon |  | \\ud83c\\udf13 |
-| 🌔 | moon; waxing_gibbous_moon |  | \\ud83c\\udf14 |
-| 🌚 | new_moon_with_face |  | \\ud83c\\udf1a |
-| 🌝 | full_moon_with_face |  | \\ud83c\\udf1d |
-| 🌞 | sun_with_face | summer | \\ud83c\\udf1e |
-| 🌛 | first_quarter_moon_with_face |  | \\ud83c\\udf1b |
-| 🌜 | last_quarter_moon_with_face |  | \\ud83c\\udf1c |
-| 🌙 | crescent_moon | night | \\ud83c\\udf19 |
-| 💫 | dizzy | star | \\ud83d\\udcab |
-| ⭐️ | star |  | \\u2b50\\ufe0f |
-| 🌟 | star2 |  | \\ud83c\\udf1f |
-| ✨ | sparkles | shiny | \\u2728 |
-| ⚡️ | zap | lightning; thunder | \\u26a1\\ufe0f |
-| 🔥 | fire | burn | \\ud83d\\udd25 |
-| 💥 | boom; collision | explode | \\ud83d\\udca5 |
-| ☄ | comet |  | \\u2604 |
-| ☀️ | sunny | weather | \\u2600\\ufe0f |
-| 🌤 | sun_behind_small_cloud |  | \\ud83c\\udf24 |
-| ⛅️ | partly_sunny | weather; cloud | \\u26c5\\ufe0f |
-| 🌥 | sun_behind_large_cloud |  | \\ud83c\\udf25 |
-| 🌦 | sun_behind_rain_cloud |  | \\ud83c\\udf26 |
-| 🌈 | rainbow |  | \\ud83c\\udf08 |
-| ☁️ | cloud |  | \\u2601\\ufe0f |
-| 🌧 | cloud_with_rain |  | \\ud83c\\udf27 |
-| ⛈ | cloud_with_lightning_and_rain |  | \\u26c8 |
-| 🌩 | cloud_with_lightning |  | \\ud83c\\udf29 |
-| 🌨 | cloud_with_snow |  | \\ud83c\\udf28 |
-| ☃️ | snowman_with_snow | winter; christmas | \\u2603\\ufe0f |
-| ⛄️ | snowman | winter | \\u26c4\\ufe0f |
-| ❄️ | snowflake | winter; cold; weather | \\u2744\\ufe0f |
-| 🌬 | wind_face |  | \\ud83c\\udf2c |
-| 💨 | dash | wind; blow; fast | \\ud83d\\udca8 |
-| 🌪 | tornado |  | \\ud83c\\udf2a |
-| 🌫 | fog |  | \\ud83c\\udf2b |
-| 🌊 | ocean | sea | \\ud83c\\udf0a |
-| 💧 | droplet | water | \\ud83d\\udca7 |
-| 💦 | sweat_drops | water; workout | \\ud83d\\udca6 |
-| ☔️ | umbrella | rain; weather | \\u2614\\ufe0f |
-| 🍏 | green_apple | fruit | \\ud83c\\udf4f |
-| 🍎 | apple |  | \\ud83c\\udf4e |
-| 🍐 | pear |  | \\ud83c\\udf50 |
-| 🍊 | tangerine; orange; mandarin |  | \\ud83c\\udf4a |
-| 🍋 | lemon |  | \\ud83c\\udf4b |
-| 🍌 | banana | fruit | \\ud83c\\udf4c |
-| 🍉 | watermelon |  | \\ud83c\\udf49 |
-| 🍇 | grapes |  | \\ud83c\\udf47 |
-| 🍓 | strawberry | fruit | \\ud83c\\udf53 |
-| 🍈 | melon |  | \\ud83c\\udf48 |
-| 🍒 | cherries | fruit | \\ud83c\\udf52 |
-| 🍑 | peach |  | \\ud83c\\udf51 |
-| 🍍 | pineapple |  | \\ud83c\\udf4d |
-| 🥝 | kiwi_fruit |  | \\ud83e\\udd5d |
-| 🥑 | avocado |  | \\ud83e\\udd51 |
-| 🍅 | tomato |  | \\ud83c\\udf45 |
-| 🍆 | eggplant | aubergine | \\ud83c\\udf46 |
-| 🥒 | cucumber |  | \\ud83e\\udd52 |
-| 🥕 | carrot |  | \\ud83e\\udd55 |
-| 🌽 | corn |  | \\ud83c\\udf3d |
-| 🌶 | hot_pepper | spicy | \\ud83c\\udf36 |
-| 🥔 | potato |  | \\ud83e\\udd54 |
-| 🍠 | sweet_potato |  | \\ud83c\\udf60 |
-| 🌰 | chestnut |  | \\ud83c\\udf30 |
-| 🥜 | peanuts |  | \\ud83e\\udd5c |
-| 🍯 | honey_pot |  | \\ud83c\\udf6f |
-| 🥐 | croissant |  | \\ud83e\\udd50 |
-| 🍞 | bread | toast | \\ud83c\\udf5e |
-| 🥖 | baguette_bread |  | \\ud83e\\udd56 |
-| 🧀 | cheese |  | \\ud83e\\uddc0 |
-| 🥚 | egg |  | \\ud83e\\udd5a |
-| 🍳 | fried_egg | breakfast | \\ud83c\\udf73 |
-| 🥓 | bacon |  | \\ud83e\\udd53 |
-| 🥞 | pancakes |  | \\ud83e\\udd5e |
-| 🍤 | fried_shrimp | tempura | \\ud83c\\udf64 |
-| 🍗 | poultry_leg | meat; chicken | \\ud83c\\udf57 |
-| 🍖 | meat_on_bone |  | \\ud83c\\udf56 |
-| 🍕 | pizza |  | \\ud83c\\udf55 |
-| 🌭 | hotdog |  | \\ud83c\\udf2d |
-| 🍔 | hamburger | burger | \\ud83c\\udf54 |
-| 🍟 | fries |  | \\ud83c\\udf5f |
-| 🥙 | stuffed_flatbread |  | \\ud83e\\udd59 |
-| 🌮 | taco |  | \\ud83c\\udf2e |
-| 🌯 | burrito |  | \\ud83c\\udf2f |
-| 🥗 | green_salad |  | \\ud83e\\udd57 |
-| 🥘 | shallow_pan_of_food | paella; curry | \\ud83e\\udd58 |
-| 🍝 | spaghetti | pasta | \\ud83c\\udf5d |
-| 🍜 | ramen | noodle | \\ud83c\\udf5c |
-| 🍲 | stew |  | \\ud83c\\udf72 |
-| 🍥 | fish_cake |  | \\ud83c\\udf65 |
-| 🍣 | sushi |  | \\ud83c\\udf63 |
-| 🍱 | bento |  | \\ud83c\\udf71 |
-| 🍛 | curry |  | \\ud83c\\udf5b |
-| 🍚 | rice |  | \\ud83c\\udf5a |
-| 🍙 | rice_ball |  | \\ud83c\\udf59 |
-| 🍘 | rice_cracker |  | \\ud83c\\udf58 |
-| 🍢 | oden |  | \\ud83c\\udf62 |
-| 🍡 | dango |  | \\ud83c\\udf61 |
-| 🍧 | shaved_ice |  | \\ud83c\\udf67 |
-| 🍨 | ice_cream |  | \\ud83c\\udf68 |
-| 🍦 | icecream |  | \\ud83c\\udf66 |
-| 🍰 | cake | dessert | \\ud83c\\udf70 |
-| 🎂 | birthday | party | \\ud83c\\udf82 |
-| 🍮 | custard |  | \\ud83c\\udf6e |
-| 🍭 | lollipop |  | \\ud83c\\udf6d |
-| 🍬 | candy | sweet | \\ud83c\\udf6c |
-| 🍫 | chocolate_bar |  | \\ud83c\\udf6b |
-| 🍿 | popcorn |  | \\ud83c\\udf7f |
-| 🍩 | doughnut |  | \\ud83c\\udf69 |
-| 🍪 | cookie |  | \\ud83c\\udf6a |
-| 🥛 | milk_glass |  | \\ud83e\\udd5b |
-| 🍼 | baby_bottle | milk | \\ud83c\\udf7c |
-| ☕️ | coffee | cafe; espresso | \\u2615\\ufe0f |
-| 🍵 | tea | green; breakfast | \\ud83c\\udf75 |
-| 🍶 | sake |  | \\ud83c\\udf76 |
-| 🍺 | beer | drink | \\ud83c\\udf7a |
-| 🍻 | beers | drinks | \\ud83c\\udf7b |
-| 🥂 | clinking_glasses | cheers; toast | \\ud83e\\udd42 |
-| 🍷 | wine_glass |  | \\ud83c\\udf77 |
-| 🥃 | tumbler_glass | whisky | \\ud83e\\udd43 |
-| 🍸 | cocktail | drink | \\ud83c\\udf78 |
-| 🍹 | tropical_drink | summer; vacation | \\ud83c\\udf79 |
-| 🍾 | champagne | bottle; bubbly; celebration | \\ud83c\\udf7e |
-| 🥄 | spoon |  | \\ud83e\\udd44 |
-| 🍴 | fork_and_knife | cutlery | \\ud83c\\udf74 |
-| 🍽 | plate_with_cutlery | dining; dinner | \\ud83c\\udf7d |
-| ⚽️ | soccer | sports | \\u26bd\\ufe0f |
-| 🏀 | basketball | sports | \\ud83c\\udfc0 |
-| 🏈 | football | sports | \\ud83c\\udfc8 |
-| ⚾️ | baseball | sports | \\u26be\\ufe0f |
-| 🎾 | tennis | sports | \\ud83c\\udfbe |
-| 🏐 | volleyball |  | \\ud83c\\udfd0 |
-| 🏉 | rugby_football |  | \\ud83c\\udfc9 |
-| 🎱 | 8ball | pool; billiards | \\ud83c\\udfb1 |
-| 🏓 | ping_pong |  | \\ud83c\\udfd3 |
-| 🏸 | badminton |  | \\ud83c\\udff8 |
-| 🥅 | goal_net |  | \\ud83e\\udd45 |
-| 🏒 | ice_hockey |  | \\ud83c\\udfd2 |
-| 🏑 | field_hockey |  | \\ud83c\\udfd1 |
-| 🏏 | cricket |  | \\ud83c\\udfcf |
-| ⛳️ | golf |  | \\u26f3\\ufe0f |
-| 🏹 | bow_and_arrow | archery | \\ud83c\\udff9 |
-| 🎣 | fishing_pole_and_fish |  | \\ud83c\\udfa3 |
-| 🥊 | boxing_glove |  | \\ud83e\\udd4a |
-| 🥋 | martial_arts_uniform |  | \\ud83e\\udd4b |
-| ⛸ | ice_skate | skating | \\u26f8 |
-| 🎿 | ski |  | \\ud83c\\udfbf |
-| ⛷ | skier |  | \\u26f7 |
-| 🏂 | snowboarder |  | \\ud83c\\udfc2 |
-| 🏋️‍♀️ | weight_lifting_woman | gym; workout | \\ud83c\\udfcb\\ufe0f\\u200d\\u2640\\ufe0f |
-| 🏋 | weight_lifting_man | gym; workout | \\ud83c\\udfcb |
-| 🤺 | person_fencing |  | \\ud83e\\udd3a |
-| 🤼‍♀ | women_wrestling |  | \\ud83e\\udd3c\\u200d\\u2640 |
-| 🤼‍♂ | men_wrestling |  | \\ud83e\\udd3c\\u200d\\u2642 |
-| 🤸‍♀ | woman_cartwheeling |  | \\ud83e\\udd38\\u200d\\u2640 |
-| 🤸‍♂ | man_cartwheeling |  | \\ud83e\\udd38\\u200d\\u2642 |
-| ⛹️‍♀️ | basketball_woman |  | \\u26f9\\ufe0f\\u200d\\u2640\\ufe0f |
-| ⛹ | basketball_man |  | \\u26f9 |
-| 🤾‍♀ | woman_playing_handball |  | \\ud83e\\udd3e\\u200d\\u2640 |
-| 🤾‍♂ | man_playing_handball |  | \\ud83e\\udd3e\\u200d\\u2642 |
-| 🏌️‍♀️ | golfing_woman |  | \\ud83c\\udfcc\\ufe0f\\u200d\\u2640\\ufe0f |
-| 🏌 | golfing_man |  | \\ud83c\\udfcc |
-| 🏄‍♀ | surfing_woman |  | \\ud83c\\udfc4\\u200d\\u2640 |
-| 🏄 | surfing_man; surfer |  | \\ud83c\\udfc4 |
-| 🏊‍♀ | swimming_woman |  | \\ud83c\\udfca\\u200d\\u2640 |
-| 🏊 | swimming_man; swimmer |  | \\ud83c\\udfca |
-| 🤽‍♀ | woman_playing_water_polo |  | \\ud83e\\udd3d\\u200d\\u2640 |
-| 🤽‍♂ | man_playing_water_polo |  | \\ud83e\\udd3d\\u200d\\u2642 |
-| 🚣‍♀ | rowing_woman |  | \\ud83d\\udea3\\u200d\\u2640 |
-| 🚣 | rowing_man; rowboat |  | \\ud83d\\udea3 |
-| 🏇 | horse_racing |  | \\ud83c\\udfc7 |
-| 🚴‍♀ | biking_woman |  | \\ud83d\\udeb4\\u200d\\u2640 |
-| 🚴 | biking_man; bicyclist |  | \\ud83d\\udeb4 |
-| 🚵‍♀ | mountain_biking_woman |  | \\ud83d\\udeb5\\u200d\\u2640 |
-| 🚵 | mountain_biking_man; mountain_bicyclist |  | \\ud83d\\udeb5 |
-| 🎽 | running_shirt_with_sash | marathon | \\ud83c\\udfbd |
-| 🏅 | medal_sports | gold; winner | \\ud83c\\udfc5 |
-| 🎖 | medal_military |  | \\ud83c\\udf96 |
-| 🥇 | 1st_place_medal | gold | \\ud83e\\udd47 |
-| 🥈 | 2nd_place_medal | silver | \\ud83e\\udd48 |
-| 🥉 | 3rd_place_medal | bronze | \\ud83e\\udd49 |
-| 🏆 | trophy | award; contest; winner | \\ud83c\\udfc6 |
-| 🏵 | rosette |  | \\ud83c\\udff5 |
-| 🎗 | reminder_ribbon |  | \\ud83c\\udf97 |
-| 🎫 | ticket |  | \\ud83c\\udfab |
-| 🎟 | tickets |  | \\ud83c\\udf9f |
-| 🎪 | circus_tent |  | \\ud83c\\udfaa |
-| 🤹‍♀ | woman_juggling |  | \\ud83e\\udd39\\u200d\\u2640 |
-| 🤹‍♂ | man_juggling |  | \\ud83e\\udd39\\u200d\\u2642 |
-| 🎭 | performing_arts | theater; drama | \\ud83c\\udfad |
-| 🎨 | art | design; paint | \\ud83c\\udfa8 |
-| 🎬 | clapper | film | \\ud83c\\udfac |
-| 🎤 | microphone | sing | \\ud83c\\udfa4 |
-| 🎧 | headphones | music; earphones | \\ud83c\\udfa7 |
-| 🎼 | musical_score |  | \\ud83c\\udfbc |
-| 🎹 | musical_keyboard | piano | \\ud83c\\udfb9 |
-| 🥁 | drum |  | \\ud83e\\udd41 |
-| 🎷 | saxophone |  | \\ud83c\\udfb7 |
-| 🎺 | trumpet |  | \\ud83c\\udfba |
-| 🎸 | guitar | rock | \\ud83c\\udfb8 |
-| 🎻 | violin |  | \\ud83c\\udfbb |
-| 🎲 | game_die | dice; gambling | \\ud83c\\udfb2 |
-| 🎯 | dart | target | \\ud83c\\udfaf |
-| 🎳 | bowling |  | \\ud83c\\udfb3 |
-| 🎮 | video_game | play; controller; console | \\ud83c\\udfae |
-| 🎰 | slot_machine |  | \\ud83c\\udfb0 |
-| 🚗 | car; red_car |  | \\ud83d\\ude97 |
-| 🚕 | taxi |  | \\ud83d\\ude95 |
-| 🚙 | blue_car |  | \\ud83d\\ude99 |
-| 🚌 | bus |  | \\ud83d\\ude8c |
-| 🚎 | trolleybus |  | \\ud83d\\ude8e |
-| 🏎 | racing_car |  | \\ud83c\\udfce |
-| 🚓 | police_car |  | \\ud83d\\ude93 |
-| 🚑 | ambulance |  | \\ud83d\\ude91 |
-| 🚒 | fire_engine |  | \\ud83d\\ude92 |
-| 🚐 | minibus |  | \\ud83d\\ude90 |
-| 🚚 | truck |  | \\ud83d\\ude9a |
-| 🚛 | articulated_lorry |  | \\ud83d\\ude9b |
-| 🚜 | tractor |  | \\ud83d\\ude9c |
-| 🛴 | kick_scooter |  | \\ud83d\\udef4 |
-| 🚲 | bike | bicycle | \\ud83d\\udeb2 |
-| 🛵 | motor_scooter |  | \\ud83d\\udef5 |
-| 🏍 | motorcycle |  | \\ud83c\\udfcd |
-| 🚨 | rotating_light | 911; emergency | \\ud83d\\udea8 |
-| 🚔 | oncoming_police_car |  | \\ud83d\\ude94 |
-| 🚍 | oncoming_bus |  | \\ud83d\\ude8d |
-| 🚘 | oncoming_automobile |  | \\ud83d\\ude98 |
-| 🚖 | oncoming_taxi |  | \\ud83d\\ude96 |
-| 🚡 | aerial_tramway |  | \\ud83d\\udea1 |
-| 🚠 | mountain_cableway |  | \\ud83d\\udea0 |
-| 🚟 | suspension_railway |  | \\ud83d\\ude9f |
-| 🚃 | railway_car |  | \\ud83d\\ude83 |
-| 🚋 | train |  | \\ud83d\\ude8b |
-| 🚞 | mountain_railway |  | \\ud83d\\ude9e |
-| 🚝 | monorail |  | \\ud83d\\ude9d |
-| 🚄 | bullettrain_side | train | \\ud83d\\ude84 |
-| 🚅 | bullettrain_front | train | \\ud83d\\ude85 |
-| 🚈 | light_rail |  | \\ud83d\\ude88 |
-| 🚂 | steam_locomotive | train | \\ud83d\\ude82 |
-| 🚆 | train2 |  | \\ud83d\\ude86 |
-| 🚇 | metro |  | \\ud83d\\ude87 |
-| 🚊 | tram |  | \\ud83d\\ude8a |
-| 🚉 | station |  | \\ud83d\\ude89 |
-| 🚁 | helicopter |  | \\ud83d\\ude81 |
-| 🛩 | small_airplane | flight | \\ud83d\\udee9 |
-| ✈️ | airplane | flight | \\u2708\\ufe0f |
-| 🛫 | flight_departure |  | \\ud83d\\udeeb |
-| 🛬 | flight_arrival |  | \\ud83d\\udeec |
-| 🚀 | rocket | ship; launch | \\ud83d\\ude80 |
-| 🛰 | artificial_satellite | orbit; space | \\ud83d\\udef0 |
-| 💺 | seat |  | \\ud83d\\udcba |
-| 🛶 | canoe |  | \\ud83d\\udef6 |
-| ⛵️ | boat; sailboat |  | \\u26f5\\ufe0f |
-| 🛥 | motor_boat |  | \\ud83d\\udee5 |
-| 🚤 | speedboat | ship | \\ud83d\\udea4 |
-| 🛳 | passenger_ship | cruise | \\ud83d\\udef3 |
-| ⛴ | ferry |  | \\u26f4 |
-| 🚢 | ship |  | \\ud83d\\udea2 |
-| ⚓️ | anchor | ship | \\u2693\\ufe0f |
-| 🚧 | construction | wip | \\ud83d\\udea7 |
-| ⛽️ | fuelpump |  | \\u26fd\\ufe0f |
-| 🚏 | busstop |  | \\ud83d\\ude8f |
-| 🚦 | vertical_traffic_light | semaphore | \\ud83d\\udea6 |
-| 🚥 | traffic_light |  | \\ud83d\\udea5 |
-| 🗺 | world_map | travel | \\ud83d\\uddfa |
-| 🗿 | moyai | stone | \\ud83d\\uddff |
-| 🗽 | statue_of_liberty |  | \\ud83d\\uddfd |
-| ⛲️ | fountain |  | \\u26f2\\ufe0f |
-| 🗼 | tokyo_tower |  | \\ud83d\\uddfc |
-| 🏰 | european_castle |  | \\ud83c\\udff0 |
-| 🏯 | japanese_castle |  | \\ud83c\\udfef |
-| 🏟 | stadium |  | \\ud83c\\udfdf |
-| 🎡 | ferris_wheel |  | \\ud83c\\udfa1 |
-| 🎢 | roller_coaster |  | \\ud83c\\udfa2 |
-| 🎠 | carousel_horse |  | \\ud83c\\udfa0 |
-| ⛱ | parasol_on_ground | beach_umbrella | \\u26f1 |
-| 🏖 | beach_umbrella |  | \\ud83c\\udfd6 |
-| 🏝 | desert_island |  | \\ud83c\\udfdd |
-| ⛰ | mountain |  | \\u26f0 |
-| 🏔 | mountain_snow |  | \\ud83c\\udfd4 |
-| 🗻 | mount_fuji |  | \\ud83d\\uddfb |
-| 🌋 | volcano |  | \\ud83c\\udf0b |
-| 🏜 | desert |  | \\ud83c\\udfdc |
-| 🏕 | camping |  | \\ud83c\\udfd5 |
-| ⛺️ | tent | camping | \\u26fa\\ufe0f |
-| 🛤 | railway_track |  | \\ud83d\\udee4 |
-| 🛣 | motorway |  | \\ud83d\\udee3 |
-| 🏗 | building_construction |  | \\ud83c\\udfd7 |
-| 🏭 | factory |  | \\ud83c\\udfed |
-| 🏠 | house |  | \\ud83c\\udfe0 |
-| 🏡 | house_with_garden |  | \\ud83c\\udfe1 |
-| 🏘 | houses |  | \\ud83c\\udfd8 |
-| 🏚 | derelict_house |  | \\ud83c\\udfda |
-| 🏢 | office |  | \\ud83c\\udfe2 |
-| 🏬 | department_store |  | \\ud83c\\udfec |
-| 🏣 | post_office |  | \\ud83c\\udfe3 |
-| 🏤 | european_post_office |  | \\ud83c\\udfe4 |
-| 🏥 | hospital |  | \\ud83c\\udfe5 |
-| 🏦 | bank |  | \\ud83c\\udfe6 |
-| 🏨 | hotel |  | \\ud83c\\udfe8 |
-| 🏪 | convenience_store |  | \\ud83c\\udfea |
-| 🏫 | school |  | \\ud83c\\udfeb |
-| 🏩 | love_hotel |  | \\ud83c\\udfe9 |
-| 💒 | wedding | marriage | \\ud83d\\udc92 |
-| 🏛 | classical_building |  | \\ud83c\\udfdb |
-| ⛪️ | church |  | \\u26ea\\ufe0f |
-| 🕌 | mosque |  | \\ud83d\\udd4c |
-| 🕍 | synagogue |  | \\ud83d\\udd4d |
-| 🕋 | kaaba |  | \\ud83d\\udd4b |
-| ⛩ | shinto_shrine |  | \\u26e9 |
-| 🗾 | japan |  | \\ud83d\\uddfe |
-| 🎑 | rice_scene |  | \\ud83c\\udf91 |
-| 🏞 | national_park |  | \\ud83c\\udfde |
-| 🌅 | sunrise |  | \\ud83c\\udf05 |
-| 🌄 | sunrise_over_mountains |  | \\ud83c\\udf04 |
-| 🌠 | stars |  | \\ud83c\\udf20 |
-| 🎇 | sparkler |  | \\ud83c\\udf87 |
-| 🎆 | fireworks | festival; celebration | \\ud83c\\udf86 |
-| 🌇 | city_sunrise |  | \\ud83c\\udf07 |
-| 🌆 | city_sunset |  | \\ud83c\\udf06 |
-| 🏙 | cityscape | skyline | \\ud83c\\udfd9 |
-| 🌃 | night_with_stars |  | \\ud83c\\udf03 |
-| 🌌 | milky_way |  | \\ud83c\\udf0c |
-| 🌉 | bridge_at_night |  | \\ud83c\\udf09 |
-| 🌁 | foggy | karl | \\ud83c\\udf01 |
-| ⌚️ | watch | time | \\u231a\\ufe0f |
-| 📱 | iphone | smartphone; mobile | \\ud83d\\udcf1 |
-| 📲 | calling | call; incoming | \\ud83d\\udcf2 |
-| 💻 | computer | desktop; screen | \\ud83d\\udcbb |
-| ⌨️ | keyboard |  | \\u2328\\ufe0f |
-| 🖥 | desktop_computer |  | \\ud83d\\udda5 |
-| 🖨 | printer |  | \\ud83d\\udda8 |
-| 🖱 | computer_mouse |  | \\ud83d\\uddb1 |
-| 🖲 | trackball |  | \\ud83d\\uddb2 |
-| 🕹 | joystick |  | \\ud83d\\udd79 |
-| 🗜 | clamp |  | \\ud83d\\udddc |
-| 💽 | minidisc |  | \\ud83d\\udcbd |
-| 💾 | floppy_disk | save | \\ud83d\\udcbe |
-| 💿 | cd |  | \\ud83d\\udcbf |
-| 📀 | dvd |  | \\ud83d\\udcc0 |
-| 📼 | vhs |  | \\ud83d\\udcfc |
-| 📷 | camera | photo | \\ud83d\\udcf7 |
-| 📸 | camera_flash | photo | \\ud83d\\udcf8 |
-| 📹 | video_camera |  | \\ud83d\\udcf9 |
-| 🎥 | movie_camera | film; video | \\ud83c\\udfa5 |
-| 📽 | film_projector |  | \\ud83d\\udcfd |
-| 🎞 | film_strip |  | \\ud83c\\udf9e |
-| 📞 | telephone_receiver | phone; call | \\ud83d\\udcde |
-| ☎️ | phone; telephone |  | \\u260e\\ufe0f |
-| 📟 | pager |  | \\ud83d\\udcdf |
-| 📠 | fax |  | \\ud83d\\udce0 |
-| 📺 | tv |  | \\ud83d\\udcfa |
-| 📻 | radio | podcast | \\ud83d\\udcfb |
-| 🎙 | studio_microphone | podcast | \\ud83c\\udf99 |
-| 🎚 | level_slider |  | \\ud83c\\udf9a |
-| 🎛 | control_knobs |  | \\ud83c\\udf9b |
-| ⏱ | stopwatch |  | \\u23f1 |
-| ⏲ | timer_clock |  | \\u23f2 |
-| ⏰ | alarm_clock | morning | \\u23f0 |
-| 🕰 | mantelpiece_clock |  | \\ud83d\\udd70 |
-| ⌛️ | hourglass | time | \\u231b\\ufe0f |
-| ⏳ | hourglass_flowing_sand | time | \\u23f3 |
-| 📡 | satellite | signal | \\ud83d\\udce1 |
-| 🔋 | battery | power | \\ud83d\\udd0b |
-| 🔌 | electric_plug |  | \\ud83d\\udd0c |
-| 💡 | bulb | idea; light | \\ud83d\\udca1 |
-| 🔦 | flashlight |  | \\ud83d\\udd26 |
-| 🕯 | candle |  | \\ud83d\\udd6f |
-| 🗑 | wastebasket | trash | \\ud83d\\uddd1 |
-| 🛢 | oil_drum |  | \\ud83d\\udee2 |
-| 💸 | money_with_wings | dollar | \\ud83d\\udcb8 |
-| 💵 | dollar | money | \\ud83d\\udcb5 |
-| 💴 | yen |  | \\ud83d\\udcb4 |
-| 💶 | euro |  | \\ud83d\\udcb6 |
-| 💷 | pound |  | \\ud83d\\udcb7 |
-| 💰 | moneybag | dollar; cream | \\ud83d\\udcb0 |
-| 💳 | credit_card | subscription | \\ud83d\\udcb3 |
-| 💎 | gem | diamond | \\ud83d\\udc8e |
-| ⚖️ | balance_scale |  | \\u2696\\ufe0f |
-| 🔧 | wrench | tool | \\ud83d\\udd27 |
-| 🔨 | hammer | tool | \\ud83d\\udd28 |
-| ⚒ | hammer_and_pick |  | \\u2692 |
-| 🛠 | hammer_and_wrench |  | \\ud83d\\udee0 |
-| ⛏ | pick |  | \\u26cf |
-| 🔩 | nut_and_bolt |  | \\ud83d\\udd29 |
-| ⚙️ | gear |  | \\u2699\\ufe0f |
-| ⛓ | chains |  | \\u26d3 |
-| 🔫 | gun | shoot; weapon | \\ud83d\\udd2b |
-| 💣 | bomb | boom | \\ud83d\\udca3 |
-| 🔪 | hocho; knife | cut; chop | \\ud83d\\udd2a |
-| 🗡 | dagger |  | \\ud83d\\udde1 |
-| ⚔️ | crossed_swords |  | \\u2694\\ufe0f |
-| 🛡 | shield |  | \\ud83d\\udee1 |
-| 🚬 | smoking | cigarette | \\ud83d\\udeac |
-| ⚰️ | coffin | funeral | \\u26b0\\ufe0f |
-| ⚱️ | funeral_urn |  | \\u26b1\\ufe0f |
-| 🏺 | amphora |  | \\ud83c\\udffa |
-| 🔮 | crystal_ball | fortune | \\ud83d\\udd2e |
-| 📿 | prayer_beads |  | \\ud83d\\udcff |
-| 💈 | barber |  | \\ud83d\\udc88 |
-| ⚗️ | alembic |  | \\u2697\\ufe0f |
-| 🔭 | telescope |  | \\ud83d\\udd2d |
-| 🔬 | microscope | science; laboratory; investigate | \\ud83d\\udd2c |
-| 🕳 | hole |  | \\ud83d\\udd73 |
-| 💊 | pill | health; medicine | \\ud83d\\udc8a |
-| 💉 | syringe | health; hospital; needle | \\ud83d\\udc89 |
-| 🌡 | thermometer |  | \\ud83c\\udf21 |
-| 🚽 | toilet | wc | \\ud83d\\udebd |
-| 🚰 | potable_water |  | \\ud83d\\udeb0 |
-| 🚿 | shower | bath | \\ud83d\\udebf |
-| 🛁 | bathtub |  | \\ud83d\\udec1 |
-| 🛀 | bath | shower | \\ud83d\\udec0 |
-| 🛎 | bellhop_bell |  | \\ud83d\\udece |
-| 🔑 | key | lock; password | \\ud83d\\udd11 |
-| 🗝 | old_key |  | \\ud83d\\udddd |
-| 🚪 | door |  | \\ud83d\\udeaa |
-| 🛋 | couch_and_lamp |  | \\ud83d\\udecb |
-| 🛏 | bed |  | \\ud83d\\udecf |
-| 🛌 | sleeping_bed |  | \\ud83d\\udecc |
-| 🖼 | framed_picture |  | \\ud83d\\uddbc |
-| 🛍 | shopping | bags | \\ud83d\\udecd |
-| 🛒 | shopping_cart |  | \\ud83d\\uded2 |
-| 🎁 | gift | present; birthday; christmas | \\ud83c\\udf81 |
-| 🎈 | balloon | party; birthday | \\ud83c\\udf88 |
-| 🎏 | flags |  | \\ud83c\\udf8f |
-| 🎀 | ribbon |  | \\ud83c\\udf80 |
-| 🎊 | confetti_ball |  | \\ud83c\\udf8a |
-| 🎉 | tada | hooray; party | \\ud83c\\udf89 |
-| 🎎 | dolls |  | \\ud83c\\udf8e |
-| 🏮 | izakaya_lantern; lantern |  | \\ud83c\\udfee |
-| 🎐 | wind_chime |  | \\ud83c\\udf90 |
-| ✉️ | email; envelope | letter | \\u2709\\ufe0f |
-| 📩 | envelope_with_arrow |  | \\ud83d\\udce9 |
-| 📨 | incoming_envelope |  | \\ud83d\\udce8 |
-| 📧 | e-mail |  | \\ud83d\\udce7 |
-| 💌 | love_letter | email; envelope | \\ud83d\\udc8c |
-| 📥 | inbox_tray |  | \\ud83d\\udce5 |
-| 📤 | outbox_tray |  | \\ud83d\\udce4 |
-| 📦 | package | shipping | \\ud83d\\udce6 |
-| 🏷 | label | tag | \\ud83c\\udff7 |
-| 📪 | mailbox_closed |  | \\ud83d\\udcea |
-| 📫 | mailbox |  | \\ud83d\\udceb |
-| 📬 | mailbox_with_mail |  | \\ud83d\\udcec |
-| 📭 | mailbox_with_no_mail |  | \\ud83d\\udced |
-| 📮 | postbox |  | \\ud83d\\udcee |
-| 📯 | postal_horn |  | \\ud83d\\udcef |
-| 📜 | scroll | document | \\ud83d\\udcdc |
-| 📃 | page_with_curl |  | \\ud83d\\udcc3 |
-| 📄 | page_facing_up | document | \\ud83d\\udcc4 |
-| 📑 | bookmark_tabs |  | \\ud83d\\udcd1 |
-| 📊 | bar_chart | stats; metrics | \\ud83d\\udcca |
-| 📈 | chart_with_upwards_trend | graph; metrics | \\ud83d\\udcc8 |
-| 📉 | chart_with_downwards_trend | graph; metrics | \\ud83d\\udcc9 |
-| 🗒 | spiral_notepad |  | \\ud83d\\uddd2 |
-| 🗓 | spiral_calendar |  | \\ud83d\\uddd3 |
-| 📆 | calendar | schedule | \\ud83d\\udcc6 |
-| 📅 | date | calendar; schedule | \\ud83d\\udcc5 |
-| 📇 | card_index |  | \\ud83d\\udcc7 |
-| 🗃 | card_file_box |  | \\ud83d\\uddc3 |
-| 🗳 | ballot_box |  | \\ud83d\\uddf3 |
-| 🗄 | file_cabinet |  | \\ud83d\\uddc4 |
-| 📋 | clipboard |  | \\ud83d\\udccb |
-| 📁 | file_folder | directory | \\ud83d\\udcc1 |
-| 📂 | open_file_folder |  | \\ud83d\\udcc2 |
-| 🗂 | card_index_dividers |  | \\ud83d\\uddc2 |
-| 🗞 | newspaper_roll | press | \\ud83d\\uddde |
-| 📰 | newspaper | press | \\ud83d\\udcf0 |
-| 📓 | notebook |  | \\ud83d\\udcd3 |
-| 📔 | notebook_with_decorative_cover |  | \\ud83d\\udcd4 |
-| 📒 | ledger |  | \\ud83d\\udcd2 |
-| 📕 | closed_book |  | \\ud83d\\udcd5 |
-| 📗 | green_book |  | \\ud83d\\udcd7 |
-| 📘 | blue_book |  | \\ud83d\\udcd8 |
-| 📙 | orange_book |  | \\ud83d\\udcd9 |
-| 📚 | books | library | \\ud83d\\udcda |
-| 📖 | book; open_book |  | \\ud83d\\udcd6 |
-| 🔖 | bookmark |  | \\ud83d\\udd16 |
-| 🔗 | link |  | \\ud83d\\udd17 |
-| 📎 | paperclip |  | \\ud83d\\udcce |
-| 🖇 | paperclips |  | \\ud83d\\udd87 |
-| 📐 | triangular_ruler |  | \\ud83d\\udcd0 |
-| 📏 | straight_ruler |  | \\ud83d\\udccf |
-| 📌 | pushpin | location | \\ud83d\\udccc |
-| 📍 | round_pushpin | location | \\ud83d\\udccd |
-| ✂️ | scissors | cut | \\u2702\\ufe0f |
-| 🖊 | pen |  | \\ud83d\\udd8a |
-| 🖋 | fountain_pen |  | \\ud83d\\udd8b |
-| ✒️ | black_nib |  | \\u2712\\ufe0f |
-| 🖌 | paintbrush |  | \\ud83d\\udd8c |
-| 🖍 | crayon |  | \\ud83d\\udd8d |
-| 📝 | memo; pencil | document; note | \\ud83d\\udcdd |
-| ✏️ | pencil2 |  | \\u270f\\ufe0f |
-| 🔍 | mag | search; zoom | \\ud83d\\udd0d |
-| 🔎 | mag_right |  | \\ud83d\\udd0e |
-| 🔏 | lock_with_ink_pen |  | \\ud83d\\udd0f |
-| 🔐 | closed_lock_with_key | security | \\ud83d\\udd10 |
-| 🔒 | lock | security; private | \\ud83d\\udd12 |
-| 🔓 | unlock | security | \\ud83d\\udd13 |
-| ❤️ | heart | love | \\u2764\\ufe0f |
-| 💛 | yellow_heart |  | \\ud83d\\udc9b |
-| 💚 | green_heart |  | \\ud83d\\udc9a |
-| 💙 | blue_heart |  | \\ud83d\\udc99 |
-| 💜 | purple_heart |  | \\ud83d\\udc9c |
-| 🖤 | black_heart |  | \\ud83d\\udda4 |
-| 💔 | broken_heart |  | \\ud83d\\udc94 |
-| ❣️ | heavy_heart_exclamation |  | \\u2763\\ufe0f |
-| 💕 | two_hearts |  | \\ud83d\\udc95 |
-| 💞 | revolving_hearts |  | \\ud83d\\udc9e |
-| 💓 | heartbeat |  | \\ud83d\\udc93 |
-| 💗 | heartpulse |  | \\ud83d\\udc97 |
-| 💖 | sparkling_heart |  | \\ud83d\\udc96 |
-| 💘 | cupid | love; heart | \\ud83d\\udc98 |
-| 💝 | gift_heart | chocolates | \\ud83d\\udc9d |
-| 💟 | heart_decoration |  | \\ud83d\\udc9f |
-| ☮️ | peace_symbol |  | \\u262e\\ufe0f |
-| ✝️ | latin_cross |  | \\u271d\\ufe0f |
-| ☪️ | star_and_crescent |  | \\u262a\\ufe0f |
-| 🕉 | om |  | \\ud83d\\udd49 |
-| ☸️ | wheel_of_dharma |  | \\u2638\\ufe0f |
-| ✡️ | star_of_david |  | \\u2721\\ufe0f |
-| 🔯 | six_pointed_star |  | \\ud83d\\udd2f |
-| 🕎 | menorah |  | \\ud83d\\udd4e |
-| ☯️ | yin_yang |  | \\u262f\\ufe0f |
-| ☦️ | orthodox_cross |  | \\u2626\\ufe0f |
-| 🛐 | place_of_worship |  | \\ud83d\\uded0 |
-| ⛎ | ophiuchus |  | \\u26ce |
-| ♈️ | aries |  | \\u2648\\ufe0f |
-| ♉️ | taurus |  | \\u2649\\ufe0f |
-| ♊️ | gemini |  | \\u264a\\ufe0f |
-| ♋️ | cancer |  | \\u264b\\ufe0f |
-| ♌️ | leo |  | \\u264c\\ufe0f |
-| ♍️ | virgo |  | \\u264d\\ufe0f |
-| ♎️ | libra |  | \\u264e\\ufe0f |
-| ♏️ | scorpius |  | \\u264f\\ufe0f |
-| ♐️ | sagittarius |  | \\u2650\\ufe0f |
-| ♑️ | capricorn |  | \\u2651\\ufe0f |
-| ♒️ | aquarius |  | \\u2652\\ufe0f |
-| ♓️ | pisces |  | \\u2653\\ufe0f |
-| 🆔 | id |  | \\ud83c\\udd94 |
-| ⚛️ | atom_symbol |  | \\u269b\\ufe0f |
-| 🉑 | accept |  | \\ud83c\\ude51 |
-| ☢️ | radioactive |  | \\u2622\\ufe0f |
-| ☣️ | biohazard |  | \\u2623\\ufe0f |
-| 📴 | mobile_phone_off | mute; off | \\ud83d\\udcf4 |
-| 📳 | vibration_mode |  | \\ud83d\\udcf3 |
-| 🈶 | u6709 |  | \\ud83c\\ude36 |
-| 🈚️ | u7121 |  | \\ud83c\\ude1a\\ufe0f |
-| 🈸 | u7533 |  | \\ud83c\\ude38 |
-| 🈺 | u55b6 |  | \\ud83c\\ude3a |
-| 🈷️ | u6708 |  | \\ud83c\\ude37\\ufe0f |
-| ✴️ | eight_pointed_black_star |  | \\u2734\\ufe0f |
-| 🆚 | vs |  | \\ud83c\\udd9a |
-| 💮 | white_flower |  | \\ud83d\\udcae |
-| 🉐 | ideograph_advantage |  | \\ud83c\\ude50 |
-| ㊙️ | secret |  | \\u3299\\ufe0f |
-| ㊗️ | congratulations |  | \\u3297\\ufe0f |
-| 🈴 | u5408 |  | \\ud83c\\ude34 |
-| 🈵 | u6e80 |  | \\ud83c\\ude35 |
-| 🈹 | u5272 |  | \\ud83c\\ude39 |
-| 🈲 | u7981 |  | \\ud83c\\ude32 |
-| 🅰️ | a |  | \\ud83c\\udd70\\ufe0f |
-| 🅱️ | b |  | \\ud83c\\udd71\\ufe0f |
-| 🆎 | ab |  | \\ud83c\\udd8e |
-| 🆑 | cl |  | \\ud83c\\udd91 |
-| 🅾️ | o2 |  | \\ud83c\\udd7e\\ufe0f |
-| 🆘 | sos | help; emergency | \\ud83c\\udd98 |
-| ❌ | x |  | \\u274c |
-| ⭕️ | o |  | \\u2b55\\ufe0f |
-| 🛑 | stop_sign |  | \\ud83d\\uded1 |
-| ⛔️ | no_entry | limit | \\u26d4\\ufe0f |
-| 📛 | name_badge |  | \\ud83d\\udcdb |
-| 🚫 | no_entry_sign | block; forbidden | \\ud83d\\udeab |
-| 💯 | 100 | score; perfect | \\ud83d\\udcaf |
-| 💢 | anger | angry | \\ud83d\\udca2 |
-| ♨️ | hotsprings |  | \\u2668\\ufe0f |
-| 🚷 | no_pedestrians |  | \\ud83d\\udeb7 |
-| 🚯 | do_not_litter |  | \\ud83d\\udeaf |
-| 🚳 | no_bicycles |  | \\ud83d\\udeb3 |
-| 🚱 | non-potable_water |  | \\ud83d\\udeb1 |
-| 🔞 | underage |  | \\ud83d\\udd1e |
-| 📵 | no_mobile_phones |  | \\ud83d\\udcf5 |
-| 🚭 | no_smoking |  | \\ud83d\\udead |
-| ❗️ | exclamation; heavy_exclamation_mark | bang | \\u2757\\ufe0f |
-| ❕ | grey_exclamation |  | \\u2755 |
-| ❓ | question | confused | \\u2753 |
-| ❔ | grey_question |  | \\u2754 |
-| ‼️ | bangbang |  | \\u203c\\ufe0f |
-| ⁉️ | interrobang |  | \\u2049\\ufe0f |
-| 🔅 | low_brightness |  | \\ud83d\\udd05 |
-| 🔆 | high_brightness |  | \\ud83d\\udd06 |
-| 〽️ | part_alternation_mark |  | \\u303d\\ufe0f |
-| ⚠️ | warning | wip | \\u26a0\\ufe0f |
-| 🚸 | children_crossing |  | \\ud83d\\udeb8 |
-| 🔱 | trident |  | \\ud83d\\udd31 |
-| ⚜️ | fleur_de_lis |  | \\u269c\\ufe0f |
-| 🔰 | beginner |  | \\ud83d\\udd30 |
-| ♻️ | recycle | environment; green | \\u267b\\ufe0f |
-| ✅ | white_check_mark |  | \\u2705 |
-| 🈯️ | u6307 |  | \\ud83c\\ude2f\\ufe0f |
-| 💹 | chart |  | \\ud83d\\udcb9 |
-| ❇️ | sparkle |  | \\u2747\\ufe0f |
-| ✳️ | eight_spoked_asterisk |  | \\u2733\\ufe0f |
-| ❎ | negative_squared_cross_mark |  | \\u274e |
-| 🌐 | globe_with_meridians | world; global; international | \\ud83c\\udf10 |
-| 💠 | diamond_shape_with_a_dot_inside |  | \\ud83d\\udca0 |
-| Ⓜ️ | m |  | \\u24c2\\ufe0f |
-| 🌀 | cyclone | swirl | \\ud83c\\udf00 |
-| 💤 | zzz | sleeping | \\ud83d\\udca4 |
-| 🏧 | atm |  | \\ud83c\\udfe7 |
-| 🚾 | wc | toilet; restroom | \\ud83d\\udebe |
-| ♿️ | wheelchair | accessibility | \\u267f\\ufe0f |
-| 🅿️ | parking |  | \\ud83c\\udd7f\\ufe0f |
-| 🈳 | u7a7a |  | \\ud83c\\ude33 |
-| 🈂️ | sa |  | \\ud83c\\ude02\\ufe0f |
-| 🛂 | passport_control |  | \\ud83d\\udec2 |
-| 🛃 | customs |  | \\ud83d\\udec3 |
-| 🛄 | baggage_claim | airport | \\ud83d\\udec4 |
-| 🛅 | left_luggage |  | \\ud83d\\udec5 |
-| 🚹 | mens |  | \\ud83d\\udeb9 |
-| 🚺 | womens |  | \\ud83d\\udeba |
-| 🚼 | baby_symbol |  | \\ud83d\\udebc |
-| 🚻 | restroom | toilet | \\ud83d\\udebb |
-| 🚮 | put_litter_in_its_place |  | \\ud83d\\udeae |
-| 🎦 | cinema | film; movie | \\ud83c\\udfa6 |
-| 📶 | signal_strength | wifi | \\ud83d\\udcf6 |
-| 🈁 | koko |  | \\ud83c\\ude01 |
-| 🔣 | symbols |  | \\ud83d\\udd23 |
-| ℹ️ | information_source |  | \\u2139\\ufe0f |
-| 🔤 | abc | alphabet | \\ud83d\\udd24 |
-| 🔡 | abcd |  | \\ud83d\\udd21 |
-| 🔠 | capital_abcd | letters | \\ud83d\\udd20 |
-| 🆖 | ng |  | \\ud83c\\udd96 |
-| 🆗 | ok | yes | \\ud83c\\udd97 |
-| 🆙 | up |  | \\ud83c\\udd99 |
-| 🆒 | cool |  | \\ud83c\\udd92 |
-| 🆕 | new | fresh | \\ud83c\\udd95 |
-| 🆓 | free |  | \\ud83c\\udd93 |
-| 0️⃣ | zero |  | \\u30\\ufe0f\\u20e3 |
-| 1️⃣ | one |  | \\u31\\ufe0f\\u20e3 |
-| 2️⃣ | two |  | \\u32\\ufe0f\\u20e3 |
-| 3️⃣ | three |  | \\u33\\ufe0f\\u20e3 |
-| 4️⃣ | four |  | \\u34\\ufe0f\\u20e3 |
-| 5️⃣ | five |  | \\u35\\ufe0f\\u20e3 |
-| 6️⃣ | six |  | \\u36\\ufe0f\\u20e3 |
-| 7️⃣ | seven |  | \\u37\\ufe0f\\u20e3 |
-| 8️⃣ | eight |  | \\u38\\ufe0f\\u20e3 |
-| 9️⃣ | nine |  | \\u39\\ufe0f\\u20e3 |
-| 🔟 | keycap_ten |  | \\ud83d\\udd1f |
-| 🔢 | 1234 | numbers | \\ud83d\\udd22 |
-| #️⃣ | hash | number | \\u23\\ufe0f\\u20e3 |
-| \*️⃣ | asterisk |  | \\u2a\\ufe0f\\u20e3 |
-| ▶️ | arrow_forward |  | \\u25b6\\ufe0f |
-| ⏸ | pause_button |  | \\u23f8 |
-| ⏯ | play_or_pause_button |  | \\u23ef |
-| ⏹ | stop_button |  | \\u23f9 |
-| ⏺ | record_button |  | \\u23fa |
-| ⏭ | next_track_button |  | \\u23ed |
-| ⏮ | previous_track_button |  | \\u23ee |
-| ⏩ | fast_forward |  | \\u23e9 |
-| ⏪ | rewind |  | \\u23ea |
-| ⏫ | arrow_double_up |  | \\u23eb |
-| ⏬ | arrow_double_down |  | \\u23ec |
-| ◀️ | arrow_backward |  | \\u25c0\\ufe0f |
-| 🔼 | arrow_up_small |  | \\ud83d\\udd3c |
-| 🔽 | arrow_down_small |  | \\ud83d\\udd3d |
-| ➡️ | arrow_right |  | \\u27a1\\ufe0f |
-| ⬅️ | arrow_left |  | \\u2b05\\ufe0f |
-| ⬆️ | arrow_up |  | \\u2b06\\ufe0f |
-| ⬇️ | arrow_down |  | \\u2b07\\ufe0f |
-| ↗️ | arrow_upper_right |  | \\u2197\\ufe0f |
-| ↘️ | arrow_lower_right |  | \\u2198\\ufe0f |
-| ↙️ | arrow_lower_left |  | \\u2199\\ufe0f |
-| ↖️ | arrow_upper_left |  | \\u2196\\ufe0f |
-| ↕️ | arrow_up_down |  | \\u2195\\ufe0f |
-| ↔️ | left_right_arrow |  | \\u2194\\ufe0f |
-| ↪️ | arrow_right_hook |  | \\u21aa\\ufe0f |
-| ↩️ | leftwards_arrow_with_hook | return | \\u21a9\\ufe0f |
-| ⤴️ | arrow_heading_up |  | \\u2934\\ufe0f |
-| ⤵️ | arrow_heading_down |  | \\u2935\\ufe0f |
-| 🔀 | twisted_rightwards_arrows | shuffle | \\ud83d\\udd00 |
-| 🔁 | repeat | loop | \\ud83d\\udd01 |
-| 🔂 | repeat_one |  | \\ud83d\\udd02 |
-| 🔄 | arrows_counterclockwise | sync | \\ud83d\\udd04 |
-| 🔃 | arrows_clockwise |  | \\ud83d\\udd03 |
-| 🎵 | musical_note |  | \\ud83c\\udfb5 |
-| 🎶 | notes | music | \\ud83c\\udfb6 |
-| ➕ | heavy_plus_sign |  | \\u2795 |
-| ➖ | heavy_minus_sign |  | \\u2796 |
-| ➗ | heavy_division_sign |  | \\u2797 |
-| ✖️ | heavy_multiplication_x |  | \\u2716\\ufe0f |
-| 💲 | heavy_dollar_sign |  | \\ud83d\\udcb2 |
-| 💱 | currency_exchange |  | \\ud83d\\udcb1 |
-| ™️ | tm | trademark | \\u2122\\ufe0f |
-| ©️ | copyright |  | \\ua9\\ufe0f |
-| ®️ | registered |  | \\uae\\ufe0f |
-| 〰️ | wavy_dash |  | \\u3030\\ufe0f |
-| ➰ | curly_loop |  | \\u27b0 |
-| ➿ | loop |  | \\u27bf |
-| 🔚 | end |  | \\ud83d\\udd1a |
-| 🔙 | back |  | \\ud83d\\udd19 |
-| 🔛 | on |  | \\ud83d\\udd1b |
-| 🔝 | top |  | \\ud83d\\udd1d |
-| 🔜 | soon |  | \\ud83d\\udd1c |
-| ✔️ | heavy_check_mark |  | \\u2714\\ufe0f |
-| ☑️ | ballot_box_with_check |  | \\u2611\\ufe0f |
-| 🔘 | radio_button |  | \\ud83d\\udd18 |
-| ⚪️ | white_circle |  | \\u26aa\\ufe0f |
-| ⚫️ | black_circle |  | \\u26ab\\ufe0f |
-| 🔴 | red_circle |  | \\ud83d\\udd34 |
-| 🔵 | large_blue_circle |  | \\ud83d\\udd35 |
-| 🔺 | small_red_triangle |  | \\ud83d\\udd3a |
-| 🔻 | small_red_triangle_down |  | \\ud83d\\udd3b |
-| 🔸 | small_orange_diamond |  | \\ud83d\\udd38 |
-| 🔹 | small_blue_diamond |  | \\ud83d\\udd39 |
-| 🔶 | large_orange_diamond |  | \\ud83d\\udd36 |
-| 🔷 | large_blue_diamond |  | \\ud83d\\udd37 |
-| 🔳 | white_square_button |  | \\ud83d\\udd33 |
-| 🔲 | black_square_button |  | \\ud83d\\udd32 |
-| ▪️ | black_small_square |  | \\u25aa\\ufe0f |
-| ▫️ | white_small_square |  | \\u25ab\\ufe0f |
-| ◾️ | black_medium_small_square |  | \\u25fe\\ufe0f |
-| ◽️ | white_medium_small_square |  | \\u25fd\\ufe0f |
-| ◼️ | black_medium_square |  | \\u25fc\\ufe0f |
-| ◻️ | white_medium_square |  | \\u25fb\\ufe0f |
-| ⬛️ | black_large_square |  | \\u2b1b\\ufe0f |
-| ⬜️ | white_large_square |  | \\u2b1c\\ufe0f |
-| 🔈 | speaker |  | \\ud83d\\udd08 |
-| 🔇 | mute | sound; volume | \\ud83d\\udd07 |
-| 🔉 | sound | volume | \\ud83d\\udd09 |
-| 🔊 | loud_sound | volume | \\ud83d\\udd0a |
-| 🔔 | bell | sound; notification | \\ud83d\\udd14 |
-| 🔕 | no_bell | volume; off | \\ud83d\\udd15 |
-| 📣 | mega |  | \\ud83d\\udce3 |
-| 📢 | loudspeaker | announcement | \\ud83d\\udce2 |
-| 👁‍🗨 | eye_speech_bubble |  | \\ud83d\\udc41\\u200d\\ud83d\\udde8 |
-| 💬 | speech_balloon | comment | \\ud83d\\udcac |
-| 💭 | thought_balloon | thinking | \\ud83d\\udcad |
-| 🗯 | right_anger_bubble |  | \\ud83d\\uddef |
-| ♠️ | spades |  | \\u2660\\ufe0f |
-| ♣️ | clubs |  | \\u2663\\ufe0f |
-| ♥️ | hearts |  | \\u2665\\ufe0f |
-| ♦️ | diamonds |  | \\u2666\\ufe0f |
-| 🃏 | black_joker |  | \\ud83c\\udccf |
-| 🎴 | flower_playing_cards |  | \\ud83c\\udfb4 |
-| 🀄️ | mahjong |  | \\ud83c\\udc04\\ufe0f |
-| 🕐 | clock1 |  | \\ud83d\\udd50 |
-| 🕑 | clock2 |  | \\ud83d\\udd51 |
-| 🕒 | clock3 |  | \\ud83d\\udd52 |
-| 🕓 | clock4 |  | \\ud83d\\udd53 |
-| 🕔 | clock5 |  | \\ud83d\\udd54 |
-| 🕕 | clock6 |  | \\ud83d\\udd55 |
-| 🕖 | clock7 |  | \\ud83d\\udd56 |
-| 🕗 | clock8 |  | \\ud83d\\udd57 |
-| 🕘 | clock9 |  | \\ud83d\\udd58 |
-| 🕙 | clock10 |  | \\ud83d\\udd59 |
-| 🕚 | clock11 |  | \\ud83d\\udd5a |
-| 🕛 | clock12 |  | \\ud83d\\udd5b |
-| 🕜 | clock130 |  | \\ud83d\\udd5c |
-| 🕝 | clock230 |  | \\ud83d\\udd5d |
-| 🕞 | clock330 |  | \\ud83d\\udd5e |
-| 🕟 | clock430 |  | \\ud83d\\udd5f |
-| 🕠 | clock530 |  | \\ud83d\\udd60 |
-| 🕡 | clock630 |  | \\ud83d\\udd61 |
-| 🕢 | clock730 |  | \\ud83d\\udd62 |
-| 🕣 | clock830 |  | \\ud83d\\udd63 |
-| 🕤 | clock930 |  | \\ud83d\\udd64 |
-| 🕥 | clock1030 |  | \\ud83d\\udd65 |
-| 🕦 | clock1130 |  | \\ud83d\\udd66 |
-| 🕧 | clock1230 |  | \\ud83d\\udd67 |
-| 🏳️ | white_flag |  | \\ud83c\\udff3\\ufe0f |
-| 🏴 | black_flag |  | \\ud83c\\udff4 |
-| 🏁 | checkered_flag | milestone; finish | \\ud83c\\udfc1 |
-| 🚩 | triangular_flag_on_post |  | \\ud83d\\udea9 |
-| 🏳️‍🌈 | rainbow_flag | pride | \\ud83c\\udff3\\ufe0f\\u200d\\ud83c\\udf08 |
-| 🇦🇫 | afghanistan |  | \\ud83c\\udde6\\ud83c\\uddeb |
-| 🇦🇽 | aland_islands |  | \\ud83c\\udde6\\ud83c\\uddfd |
-| 🇦🇱 | albania |  | \\ud83c\\udde6\\ud83c\\uddf1 |
-| 🇩🇿 | algeria |  | \\ud83c\\udde9\\ud83c\\uddff |
-| 🇦🇸 | american_samoa |  | \\ud83c\\udde6\\ud83c\\uddf8 |
-| 🇦🇩 | andorra |  | \\ud83c\\udde6\\ud83c\\udde9 |
-| 🇦🇴 | angola |  | \\ud83c\\udde6\\ud83c\\uddf4 |
-| 🇦🇮 | anguilla |  | \\ud83c\\udde6\\ud83c\\uddee |
-| 🇦🇶 | antarctica |  | \\ud83c\\udde6\\ud83c\\uddf6 |
-| 🇦🇬 | antigua_barbuda |  | \\ud83c\\udde6\\ud83c\\uddec |
-| 🇦🇷 | argentina |  | \\ud83c\\udde6\\ud83c\\uddf7 |
-| 🇦🇲 | armenia |  | \\ud83c\\udde6\\ud83c\\uddf2 |
-| 🇦🇼 | aruba |  | \\ud83c\\udde6\\ud83c\\uddfc |
-| 🇦🇺 | australia |  | \\ud83c\\udde6\\ud83c\\uddfa |
-| 🇦🇹 | austria |  | \\ud83c\\udde6\\ud83c\\uddf9 |
-| 🇦🇿 | azerbaijan |  | \\ud83c\\udde6\\ud83c\\uddff |
-| 🇧🇸 | bahamas |  | \\ud83c\\udde7\\ud83c\\uddf8 |
-| 🇧🇭 | bahrain |  | \\ud83c\\udde7\\ud83c\\udded |
-| 🇧🇩 | bangladesh |  | \\ud83c\\udde7\\ud83c\\udde9 |
-| 🇧🇧 | barbados |  | \\ud83c\\udde7\\ud83c\\udde7 |
-| 🇧🇾 | belarus |  | \\ud83c\\udde7\\ud83c\\uddfe |
-| 🇧🇪 | belgium |  | \\ud83c\\udde7\\ud83c\\uddea |
-| 🇧🇿 | belize |  | \\ud83c\\udde7\\ud83c\\uddff |
-| 🇧🇯 | benin |  | \\ud83c\\udde7\\ud83c\\uddef |
-| 🇧🇲 | bermuda |  | \\ud83c\\udde7\\ud83c\\uddf2 |
-| 🇧🇹 | bhutan |  | \\ud83c\\udde7\\ud83c\\uddf9 |
-| 🇧🇴 | bolivia |  | \\ud83c\\udde7\\ud83c\\uddf4 |
-| 🇧🇶 | caribbean_netherlands |  | \\ud83c\\udde7\\ud83c\\uddf6 |
-| 🇧🇦 | bosnia_herzegovina |  | \\ud83c\\udde7\\ud83c\\udde6 |
-| 🇧🇼 | botswana |  | \\ud83c\\udde7\\ud83c\\uddfc |
-| 🇧🇷 | brazil |  | \\ud83c\\udde7\\ud83c\\uddf7 |
-| 🇮🇴 | british_indian_ocean_territory |  | \\ud83c\\uddee\\ud83c\\uddf4 |
-| 🇻🇬 | british_virgin_islands |  | \\ud83c\\uddfb\\ud83c\\uddec |
-| 🇧🇳 | brunei |  | \\ud83c\\udde7\\ud83c\\uddf3 |
-| 🇧🇬 | bulgaria |  | \\ud83c\\udde7\\ud83c\\uddec |
-| 🇧🇫 | burkina_faso |  | \\ud83c\\udde7\\ud83c\\uddeb |
-| 🇧🇮 | burundi |  | \\ud83c\\udde7\\ud83c\\uddee |
-| 🇨🇻 | cape_verde |  | \\ud83c\\udde8\\ud83c\\uddfb |
-| 🇰🇭 | cambodia |  | \\ud83c\\uddf0\\ud83c\\udded |
-| 🇨🇲 | cameroon |  | \\ud83c\\udde8\\ud83c\\uddf2 |
-| 🇨🇦 | canada |  | \\ud83c\\udde8\\ud83c\\udde6 |
-| 🇮🇨 | canary_islands |  | \\ud83c\\uddee\\ud83c\\udde8 |
-| 🇰🇾 | cayman_islands |  | \\ud83c\\uddf0\\ud83c\\uddfe |
-| 🇨🇫 | central_african_republic |  | \\ud83c\\udde8\\ud83c\\uddeb |
-| 🇹🇩 | chad |  | \\ud83c\\uddf9\\ud83c\\udde9 |
-| 🇨🇱 | chile |  | \\ud83c\\udde8\\ud83c\\uddf1 |
-| 🇨🇳 | cn | china | \\ud83c\\udde8\\ud83c\\uddf3 |
-| 🇨🇽 | christmas_island |  | \\ud83c\\udde8\\ud83c\\uddfd |
-| 🇨🇨 | cocos_islands | keeling | \\ud83c\\udde8\\ud83c\\udde8 |
-| 🇨🇴 | colombia |  | \\ud83c\\udde8\\ud83c\\uddf4 |
-| 🇰🇲 | comoros |  | \\ud83c\\uddf0\\ud83c\\uddf2 |
-| 🇨🇬 | congo_brazzaville |  | \\ud83c\\udde8\\ud83c\\uddec |
-| 🇨🇩 | congo_kinshasa |  | \\ud83c\\udde8\\ud83c\\udde9 |
-| 🇨🇰 | cook_islands |  | \\ud83c\\udde8\\ud83c\\uddf0 |
-| 🇨🇷 | costa_rica |  | \\ud83c\\udde8\\ud83c\\uddf7 |
-| 🇨🇮 | cote_divoire | ivory | \\ud83c\\udde8\\ud83c\\uddee |
-| 🇭🇷 | croatia |  | \\ud83c\\udded\\ud83c\\uddf7 |
-| 🇨🇺 | cuba |  | \\ud83c\\udde8\\ud83c\\uddfa |
-| 🇨🇼 | curacao |  | \\ud83c\\udde8\\ud83c\\uddfc |
-| 🇨🇾 | cyprus |  | \\ud83c\\udde8\\ud83c\\uddfe |
-| 🇨🇿 | czech_republic |  | \\ud83c\\udde8\\ud83c\\uddff |
-| 🇩🇰 | denmark |  | \\ud83c\\udde9\\ud83c\\uddf0 |
-| 🇩🇯 | djibouti |  | \\ud83c\\udde9\\ud83c\\uddef |
-| 🇩🇲 | dominica |  | \\ud83c\\udde9\\ud83c\\uddf2 |
-| 🇩🇴 | dominican_republic |  | \\ud83c\\udde9\\ud83c\\uddf4 |
-| 🇪🇨 | ecuador |  | \\ud83c\\uddea\\ud83c\\udde8 |
-| 🇪🇬 | egypt |  | \\ud83c\\uddea\\ud83c\\uddec |
-| 🇸🇻 | el_salvador |  | \\ud83c\\uddf8\\ud83c\\uddfb |
-| 🇬🇶 | equatorial_guinea |  | \\ud83c\\uddec\\ud83c\\uddf6 |
-| 🇪🇷 | eritrea |  | \\ud83c\\uddea\\ud83c\\uddf7 |
-| 🇪🇪 | estonia |  | \\ud83c\\uddea\\ud83c\\uddea |
-| 🇪🇹 | ethiopia |  | \\ud83c\\uddea\\ud83c\\uddf9 |
-| 🇪🇺 | eu; european_union |  | \\ud83c\\uddea\\ud83c\\uddfa |
-| 🇫🇰 | falkland_islands |  | \\ud83c\\uddeb\\ud83c\\uddf0 |
-| 🇫🇴 | faroe_islands |  | \\ud83c\\uddeb\\ud83c\\uddf4 |
-| 🇫🇯 | fiji |  | \\ud83c\\uddeb\\ud83c\\uddef |
-| 🇫🇮 | finland |  | \\ud83c\\uddeb\\ud83c\\uddee |
-| 🇫🇷 | fr | france; french | \\ud83c\\uddeb\\ud83c\\uddf7 |
-| 🇬🇫 | french_guiana |  | \\ud83c\\uddec\\ud83c\\uddeb |
-| 🇵🇫 | french_polynesia |  | \\ud83c\\uddf5\\ud83c\\uddeb |
-| 🇹🇫 | french_southern_territories |  | \\ud83c\\uddf9\\ud83c\\uddeb |
-| 🇬🇦 | gabon |  | \\ud83c\\uddec\\ud83c\\udde6 |
-| 🇬🇲 | gambia |  | \\ud83c\\uddec\\ud83c\\uddf2 |
-| 🇬🇪 | georgia |  | \\ud83c\\uddec\\ud83c\\uddea |
-| 🇩🇪 | de | flag; germany | \\ud83c\\udde9\\ud83c\\uddea |
-| 🇬🇭 | ghana |  | \\ud83c\\uddec\\ud83c\\udded |
-| 🇬🇮 | gibraltar |  | \\ud83c\\uddec\\ud83c\\uddee |
-| 🇬🇷 | greece |  | \\ud83c\\uddec\\ud83c\\uddf7 |
-| 🇬🇱 | greenland |  | \\ud83c\\uddec\\ud83c\\uddf1 |
-| 🇬🇩 | grenada |  | \\ud83c\\uddec\\ud83c\\udde9 |
-| 🇬🇵 | guadeloupe |  | \\ud83c\\uddec\\ud83c\\uddf5 |
-| 🇬🇺 | guam |  | \\ud83c\\uddec\\ud83c\\uddfa |
-| 🇬🇹 | guatemala |  | \\ud83c\\uddec\\ud83c\\uddf9 |
-| 🇬🇬 | guernsey |  | \\ud83c\\uddec\\ud83c\\uddec |
-| 🇬🇳 | guinea |  | \\ud83c\\uddec\\ud83c\\uddf3 |
-| 🇬🇼 | guinea_bissau |  | \\ud83c\\uddec\\ud83c\\uddfc |
-| 🇬🇾 | guyana |  | \\ud83c\\uddec\\ud83c\\uddfe |
-| 🇭🇹 | haiti |  | \\ud83c\\udded\\ud83c\\uddf9 |
-| 🇭🇳 | honduras |  | \\ud83c\\udded\\ud83c\\uddf3 |
-| 🇭🇰 | hong_kong |  | \\ud83c\\udded\\ud83c\\uddf0 |
-| 🇭🇺 | hungary |  | \\ud83c\\udded\\ud83c\\uddfa |
-| 🇮🇸 | iceland |  | \\ud83c\\uddee\\ud83c\\uddf8 |
-| 🇮🇳 | india |  | \\ud83c\\uddee\\ud83c\\uddf3 |
-| 🇮🇩 | indonesia |  | \\ud83c\\uddee\\ud83c\\udde9 |
-| 🇮🇷 | iran |  | \\ud83c\\uddee\\ud83c\\uddf7 |
-| 🇮🇶 | iraq |  | \\ud83c\\uddee\\ud83c\\uddf6 |
-| 🇮🇪 | ireland |  | \\ud83c\\uddee\\ud83c\\uddea |
-| 🇮🇲 | isle_of_man |  | \\ud83c\\uddee\\ud83c\\uddf2 |
-| 🇮🇱 | israel |  | \\ud83c\\uddee\\ud83c\\uddf1 |
-| 🇮🇹 | it | italy | \\ud83c\\uddee\\ud83c\\uddf9 |
-| 🇯🇲 | jamaica |  | \\ud83c\\uddef\\ud83c\\uddf2 |
-| 🇯🇵 | jp | japan | \\ud83c\\uddef\\ud83c\\uddf5 |
-| 🎌 | crossed_flags |  | \\ud83c\\udf8c |
-| 🇯🇪 | jersey |  | \\ud83c\\uddef\\ud83c\\uddea |
-| 🇯🇴 | jordan |  | \\ud83c\\uddef\\ud83c\\uddf4 |
-| 🇰🇿 | kazakhstan |  | \\ud83c\\uddf0\\ud83c\\uddff |
-| 🇰🇪 | kenya |  | \\ud83c\\uddf0\\ud83c\\uddea |
-| 🇰🇮 | kiribati |  | \\ud83c\\uddf0\\ud83c\\uddee |
-| 🇽🇰 | kosovo |  | \\ud83c\\uddfd\\ud83c\\uddf0 |
-| 🇰🇼 | kuwait |  | \\ud83c\\uddf0\\ud83c\\uddfc |
-| 🇰🇬 | kyrgyzstan |  | \\ud83c\\uddf0\\ud83c\\uddec |
-| 🇱🇦 | laos |  | \\ud83c\\uddf1\\ud83c\\udde6 |
-| 🇱🇻 | latvia |  | \\ud83c\\uddf1\\ud83c\\uddfb |
-| 🇱🇧 | lebanon |  | \\ud83c\\uddf1\\ud83c\\udde7 |
-| 🇱🇸 | lesotho |  | \\ud83c\\uddf1\\ud83c\\uddf8 |
-| 🇱🇷 | liberia |  | \\ud83c\\uddf1\\ud83c\\uddf7 |
-| 🇱🇾 | libya |  | \\ud83c\\uddf1\\ud83c\\uddfe |
-| 🇱🇮 | liechtenstein |  | \\ud83c\\uddf1\\ud83c\\uddee |
-| 🇱🇹 | lithuania |  | \\ud83c\\uddf1\\ud83c\\uddf9 |
-| 🇱🇺 | luxembourg |  | \\ud83c\\uddf1\\ud83c\\uddfa |
-| 🇲🇴 | macau |  | \\ud83c\\uddf2\\ud83c\\uddf4 |
-| 🇲🇰 | macedonia |  | \\ud83c\\uddf2\\ud83c\\uddf0 |
-| 🇲🇬 | madagascar |  | \\ud83c\\uddf2\\ud83c\\uddec |
-| 🇲🇼 | malawi |  | \\ud83c\\uddf2\\ud83c\\uddfc |
-| 🇲🇾 | malaysia |  | \\ud83c\\uddf2\\ud83c\\uddfe |
-| 🇲🇻 | maldives |  | \\ud83c\\uddf2\\ud83c\\uddfb |
-| 🇲🇱 | mali |  | \\ud83c\\uddf2\\ud83c\\uddf1 |
-| 🇲🇹 | malta |  | \\ud83c\\uddf2\\ud83c\\uddf9 |
-| 🇲🇭 | marshall_islands |  | \\ud83c\\uddf2\\ud83c\\udded |
-| 🇲🇶 | martinique |  | \\ud83c\\uddf2\\ud83c\\uddf6 |
-| 🇲🇷 | mauritania |  | \\ud83c\\uddf2\\ud83c\\uddf7 |
-| 🇲🇺 | mauritius |  | \\ud83c\\uddf2\\ud83c\\uddfa |
-| 🇾🇹 | mayotte |  | \\ud83c\\uddfe\\ud83c\\uddf9 |
-| 🇲🇽 | mexico |  | \\ud83c\\uddf2\\ud83c\\uddfd |
-| 🇫🇲 | micronesia |  | \\ud83c\\uddeb\\ud83c\\uddf2 |
-| 🇲🇩 | moldova |  | \\ud83c\\uddf2\\ud83c\\udde9 |
-| 🇲🇨 | monaco |  | \\ud83c\\uddf2\\ud83c\\udde8 |
-| 🇲🇳 | mongolia |  | \\ud83c\\uddf2\\ud83c\\uddf3 |
-| 🇲🇪 | montenegro |  | \\ud83c\\uddf2\\ud83c\\uddea |
-| 🇲🇸 | montserrat |  | \\ud83c\\uddf2\\ud83c\\uddf8 |
-| 🇲🇦 | morocco |  | \\ud83c\\uddf2\\ud83c\\udde6 |
-| 🇲🇿 | mozambique |  | \\ud83c\\uddf2\\ud83c\\uddff |
-| 🇲🇲 | myanmar | burma | \\ud83c\\uddf2\\ud83c\\uddf2 |
-| 🇳🇦 | namibia |  | \\ud83c\\uddf3\\ud83c\\udde6 |
-| 🇳🇷 | nauru |  | \\ud83c\\uddf3\\ud83c\\uddf7 |
-| 🇳🇵 | nepal |  | \\ud83c\\uddf3\\ud83c\\uddf5 |
-| 🇳🇱 | netherlands |  | \\ud83c\\uddf3\\ud83c\\uddf1 |
-| 🇳🇨 | new_caledonia |  | \\ud83c\\uddf3\\ud83c\\udde8 |
-| 🇳🇿 | new_zealand |  | \\ud83c\\uddf3\\ud83c\\uddff |
-| 🇳🇮 | nicaragua |  | \\ud83c\\uddf3\\ud83c\\uddee |
-| 🇳🇪 | niger |  | \\ud83c\\uddf3\\ud83c\\uddea |
-| 🇳🇬 | nigeria |  | \\ud83c\\uddf3\\ud83c\\uddec |
-| 🇳🇺 | niue |  | \\ud83c\\uddf3\\ud83c\\uddfa |
-| 🇳🇫 | norfolk_island |  | \\ud83c\\uddf3\\ud83c\\uddeb |
-| 🇲🇵 | northern_mariana_islands |  | \\ud83c\\uddf2\\ud83c\\uddf5 |
-| 🇰🇵 | north_korea |  | \\ud83c\\uddf0\\ud83c\\uddf5 |
-| 🇳🇴 | norway |  | \\ud83c\\uddf3\\ud83c\\uddf4 |
-| 🇴🇲 | oman |  | \\ud83c\\uddf4\\ud83c\\uddf2 |
-| 🇵🇰 | pakistan |  | \\ud83c\\uddf5\\ud83c\\uddf0 |
-| 🇵🇼 | palau |  | \\ud83c\\uddf5\\ud83c\\uddfc |
-| 🇵🇸 | palestinian_territories |  | \\ud83c\\uddf5\\ud83c\\uddf8 |
-| 🇵🇦 | panama |  | \\ud83c\\uddf5\\ud83c\\udde6 |
-| 🇵🇬 | papua_new_guinea |  | \\ud83c\\uddf5\\ud83c\\uddec |
-| 🇵🇾 | paraguay |  | \\ud83c\\uddf5\\ud83c\\uddfe |
-| 🇵🇪 | peru |  | \\ud83c\\uddf5\\ud83c\\uddea |
-| 🇵🇭 | philippines |  | \\ud83c\\uddf5\\ud83c\\udded |
-| 🇵🇳 | pitcairn_islands |  | \\ud83c\\uddf5\\ud83c\\uddf3 |
-| 🇵🇱 | poland |  | \\ud83c\\uddf5\\ud83c\\uddf1 |
-| 🇵🇹 | portugal |  | \\ud83c\\uddf5\\ud83c\\uddf9 |
-| 🇵🇷 | puerto_rico |  | \\ud83c\\uddf5\\ud83c\\uddf7 |
-| 🇶🇦 | qatar |  | \\ud83c\\uddf6\\ud83c\\udde6 |
-| 🇷🇪 | reunion |  | \\ud83c\\uddf7\\ud83c\\uddea |
-| 🇷🇴 | romania |  | \\ud83c\\uddf7\\ud83c\\uddf4 |
-| 🇷🇺 | ru | russia | \\ud83c\\uddf7\\ud83c\\uddfa |
-| 🇷🇼 | rwanda |  | \\ud83c\\uddf7\\ud83c\\uddfc |
-| 🇧🇱 | st_barthelemy |  | \\ud83c\\udde7\\ud83c\\uddf1 |
-| 🇸🇭 | st_helena |  | \\ud83c\\uddf8\\ud83c\\udded |
-| 🇰🇳 | st_kitts_nevis |  | \\ud83c\\uddf0\\ud83c\\uddf3 |
-| 🇱🇨 | st_lucia |  | \\ud83c\\uddf1\\ud83c\\udde8 |
-| 🇵🇲 | st_pierre_miquelon |  | \\ud83c\\uddf5\\ud83c\\uddf2 |
-| 🇻🇨 | st_vincent_grenadines |  | \\ud83c\\uddfb\\ud83c\\udde8 |
-| 🇼🇸 | samoa |  | \\ud83c\\uddfc\\ud83c\\uddf8 |
-| 🇸🇲 | san_marino |  | \\ud83c\\uddf8\\ud83c\\uddf2 |
-| 🇸🇹 | sao_tome_principe |  | \\ud83c\\uddf8\\ud83c\\uddf9 |
-| 🇸🇦 | saudi_arabia |  | \\ud83c\\uddf8\\ud83c\\udde6 |
-| 🇸🇳 | senegal |  | \\ud83c\\uddf8\\ud83c\\uddf3 |
-| 🇷🇸 | serbia |  | \\ud83c\\uddf7\\ud83c\\uddf8 |
-| 🇸🇨 | seychelles |  | \\ud83c\\uddf8\\ud83c\\udde8 |
-| 🇸🇱 | sierra_leone |  | \\ud83c\\uddf8\\ud83c\\uddf1 |
-| 🇸🇬 | singapore |  | \\ud83c\\uddf8\\ud83c\\uddec |
-| 🇸🇽 | sint_maarten |  | \\ud83c\\uddf8\\ud83c\\uddfd |
-| 🇸🇰 | slovakia |  | \\ud83c\\uddf8\\ud83c\\uddf0 |
-| 🇸🇮 | slovenia |  | \\ud83c\\uddf8\\ud83c\\uddee |
-| 🇸🇧 | solomon_islands |  | \\ud83c\\uddf8\\ud83c\\udde7 |
-| 🇸🇴 | somalia |  | \\ud83c\\uddf8\\ud83c\\uddf4 |
-| 🇿🇦 | south_africa |  | \\ud83c\\uddff\\ud83c\\udde6 |
-| 🇬🇸 | south_georgia_south_sandwich_islands |  | \\ud83c\\uddec\\ud83c\\uddf8 |
-| 🇰🇷 | kr | korea | \\ud83c\\uddf0\\ud83c\\uddf7 |
-| 🇸🇸 | south_sudan |  | \\ud83c\\uddf8\\ud83c\\uddf8 |
-| 🇪🇸 | es | spain | \\ud83c\\uddea\\ud83c\\uddf8 |
-| 🇱🇰 | sri_lanka |  | \\ud83c\\uddf1\\ud83c\\uddf0 |
-| 🇸🇩 | sudan |  | \\ud83c\\uddf8\\ud83c\\udde9 |
-| 🇸🇷 | suriname |  | \\ud83c\\uddf8\\ud83c\\uddf7 |
-| 🇸🇿 | swaziland |  | \\ud83c\\uddf8\\ud83c\\uddff |
-| 🇸🇪 | sweden |  | \\ud83c\\uddf8\\ud83c\\uddea |
-| 🇨🇭 | switzerland |  | \\ud83c\\udde8\\ud83c\\udded |
-| 🇸🇾 | syria |  | \\ud83c\\uddf8\\ud83c\\uddfe |
-| 🇹🇼 | taiwan |  | \\ud83c\\uddf9\\ud83c\\uddfc |
-| 🇹🇯 | tajikistan |  | \\ud83c\\uddf9\\ud83c\\uddef |
-| 🇹🇿 | tanzania |  | \\ud83c\\uddf9\\ud83c\\uddff |
-| 🇹🇭 | thailand |  | \\ud83c\\uddf9\\ud83c\\udded |
-| 🇹🇱 | timor_leste |  | \\ud83c\\uddf9\\ud83c\\uddf1 |
-| 🇹🇬 | togo |  | \\ud83c\\uddf9\\ud83c\\uddec |
-| 🇹🇰 | tokelau |  | \\ud83c\\uddf9\\ud83c\\uddf0 |
-| 🇹🇴 | tonga |  | \\ud83c\\uddf9\\ud83c\\uddf4 |
-| 🇹🇹 | trinidad_tobago |  | \\ud83c\\uddf9\\ud83c\\uddf9 |
-| 🇹🇳 | tunisia |  | \\ud83c\\uddf9\\ud83c\\uddf3 |
-| 🇹🇷 | tr | turkey | \\ud83c\\uddf9\\ud83c\\uddf7 |
-| 🇹🇲 | turkmenistan |  | \\ud83c\\uddf9\\ud83c\\uddf2 |
-| 🇹🇨 | turks_caicos_islands |  | \\ud83c\\uddf9\\ud83c\\udde8 |
-| 🇹🇻 | tuvalu |  | \\ud83c\\uddf9\\ud83c\\uddfb |
-| 🇺🇬 | uganda |  | \\ud83c\\uddfa\\ud83c\\uddec |
-| 🇺🇦 | ukraine |  | \\ud83c\\uddfa\\ud83c\\udde6 |
-| 🇦🇪 | united_arab_emirates |  | \\ud83c\\udde6\\ud83c\\uddea |
-| 🇬🇧 | gb; uk | flag; british | \\ud83c\\uddec\\ud83c\\udde7 |
-| 🇺🇸 | us | flag; united; america | \\ud83c\\uddfa\\ud83c\\uddf8 |
-| 🇻🇮 | us_virgin_islands |  | \\ud83c\\uddfb\\ud83c\\uddee |
-| 🇺🇾 | uruguay |  | \\ud83c\\uddfa\\ud83c\\uddfe |
-| 🇺🇿 | uzbekistan |  | \\ud83c\\uddfa\\ud83c\\uddff |
-| 🇻🇺 | vanuatu |  | \\ud83c\\uddfb\\ud83c\\uddfa |
-| 🇻🇦 | vatican_city |  | \\ud83c\\uddfb\\ud83c\\udde6 |
-| 🇻🇪 | venezuela |  | \\ud83c\\uddfb\\ud83c\\uddea |
-| 🇻🇳 | vietnam |  | \\ud83c\\uddfb\\ud83c\\uddf3 |
-| 🇼🇫 | wallis_futuna |  | \\ud83c\\uddfc\\ud83c\\uddeb |
-| 🇪🇭 | western_sahara |  | \\ud83c\\uddea\\ud83c\\udded |
-| 🇾🇪 | yemen |  | \\ud83c\\uddfe\\ud83c\\uddea |
-| 🇿🇲 | zambia |  | \\ud83c\\uddff\\ud83c\\uddf2 |
-| 🇿🇼 | zimbabwe |  | \\ud83c\\uddff\\ud83c\\uddfc |
+GRINNING_FACE|"\u1F600"|"\uD83D\uDE00"|😀
+BEAMING_FACE_WITH_SMILING_EYES|"\u1F601"|"\uD83D\uDE01"|😁
+FACE_WITH_TEARS_OF_JOY|"\u1F602"|"\uD83D\uDE02"|😂
+ROLLING_ON_THE_FLOOR_LAUGHING|"\u1F923"|"\uD83E\uDD23"|🤣
+GRINNING_FACE_WITH_BIG_EYES|"\u1F603"|"\uD83D\uDE03"|😃
+GRINNING_FACE_WITH_SMILING_EYES|"\u1F604"|"\uD83D\uDE04"|😄
+GRINNING_FACE_WITH_SWEAT|"\u1F605"|"\uD83D\uDE05"|😅
+GRINNING_SQUINTING_FACE|"\u1F606"|"\uD83D\uDE06"|😆
+WINKING_FACE|"\u1F609"|"\uD83D\uDE09"|😉
+SMILING_FACE_WITH_SMILING_EYES|"\u1F60A"|"\uD83D\uDE0A"|😊
+FACE_SAVORING_FOOD|"\u1F60B"|"\uD83D\uDE0B"|😋
+SMILING_FACE_WITH_SUNGLASSES|"\u1F60E"|"\uD83D\uDE0E"|😎
+SMILING_FACE_WITH_HEART_EYES|"\u1F60D"|"\uD83D\uDE0D"|😍
+FACE_BLOWING_A_KISS|"\u1F618"|"\uD83D\uDE18"|😘
+SMILING_FACE_WITH_3_HEARTS|"\u1F970"|"\uD83E\uDD70"|🥰
+KISSING_FACE|"\u1F617"|"\uD83D\uDE17"|😗
+KISSING_FACE_WITH_SMILING_EYES|"\u1F619"|"\uD83D\uDE19"|😙
+KISSING_FACE_WITH_CLOSED_EYES|"\u1F61A"|"\uD83D\uDE1A"|😚
+SLIGHTLY_SMILING_FACE|"\u1F642"|"\uD83D\uDE42"|🙂
+HUGGING_FACE|"\u1F917"|"\uD83E\uDD17"|🤗
+STAR_STRUCK|"\u1F929"|"\uD83E\uDD29"|🤩
+THINKING_FACE|"\u1F914"|"\uD83E\uDD14"|🤔
+FACE_WITH_RAISED_EYEBROW|"\u1F928"|"\uD83E\uDD28"|🤨
+NEUTRAL_FACE|"\u1F610"|"\uD83D\uDE10"|😐
+EXPRESSIONLESS_FACE|"\u1F611"|"\uD83D\uDE11"|😑
+FACE_WITHOUT_MOUTH|"\u1F636"|"\uD83D\uDE36"|😶
+FACE_WITH_ROLLING_EYES|"\u1F644"|"\uD83D\uDE44"|🙄
+SMIRKING_FACE|"\u1F60F"|"\uD83D\uDE0F"|😏
+PERSEVERING_FACE|"\u1F623"|"\uD83D\uDE23"|😣
+SAD_BUT_RELIEVED_FACE|"\u1F625"|"\uD83D\uDE25"|😥
+FACE_WITH_OPEN_MOUTH|"\u1F62E"|"\uD83D\uDE2E"|😮
+ZIPPER_MOUTH_FACE|"\u1F910"|"\uD83E\uDD10"|🤐
+HUSHED_FACE|"\u1F62F"|"\uD83D\uDE2F"|😯
+SLEEPY_FACE|"\u1F62A"|"\uD83D\uDE2A"|😪
+TIRED_FACE|"\u1F62B"|"\uD83D\uDE2B"|😫
+SLEEPING_FACE|"\u1F634"|"\uD83D\uDE34"|😴
+RELIEVED_FACE|"\u1F60C"|"\uD83D\uDE0C"|😌
+FACE_WITH_TONGUE|"\u1F61B"|"\uD83D\uDE1B"|😛
+WINKING_FACE_WITH_TONGUE|"\u1F61C"|"\uD83D\uDE1C"|😜
+SQUINTING_FACE_WITH_TONGUE|"\u1F61D"|"\uD83D\uDE1D"|😝
+DROOLING_FACE|"\u1F924"|"\uD83E\uDD24"|🤤
+UNAMUSED_FACE|"\u1F612"|"\uD83D\uDE12"|😒
+DOWNCAST_FACE_WITH_SWEAT|"\u1F613"|"\uD83D\uDE13"|😓
+PENSIVE_FACE|"\u1F614"|"\uD83D\uDE14"|😔
+CONFUSED_FACE|"\u1F615"|"\uD83D\uDE15"|😕
+UPSIDE_DOWN_FACE|"\u1F643"|"\uD83D\uDE43"|🙃
+MONEY_MOUTH_FACE|"\u1F911"|"\uD83E\uDD11"|🤑
+ASTONISHED_FACE|"\u1F632"|"\uD83D\uDE32"|😲
+SLIGHTLY_FROWNING_FACE|"\u1F641"|"\uD83D\uDE41"|🙁
+CONFOUNDED_FACE|"\u1F616"|"\uD83D\uDE16"|😖
+DISAPPOINTED_FACE|"\u1F61E"|"\uD83D\uDE1E"|😞
+WORRIED_FACE|"\u1F61F"|"\uD83D\uDE1F"|😟
+FACE_WITH_STEAM_FROM_NOSE|"\u1F624"|"\uD83D\uDE24"|😤
+CRYING_FACE|"\u1F622"|"\uD83D\uDE22"|😢
+LOUDLY_CRYING_FACE|"\u1F62D"|"\uD83D\uDE2D"|😭
+FROWNING_FACE_WITH_OPEN_MOUTH|"\u1F626"|"\uD83D\uDE26"|😦
+ANGUISHED_FACE|"\u1F627"|"\uD83D\uDE27"|😧
+FEARFUL_FACE|"\u1F628"|"\uD83D\uDE28"|😨
+WEARY_FACE|"\u1F629"|"\uD83D\uDE29"|😩
+EXPLODING_HEAD|"\u1F92F"|"\uD83E\uDD2F"|🤯
+GRIMACING_FACE|"\u1F62C"|"\uD83D\uDE2C"|😬
+ANXIOUS_FACE_WITH_SWEAT|"\u1F630"|"\uD83D\uDE30"|😰
+FACE_SCREAMING_IN_FEAR|"\u1F631"|"\uD83D\uDE31"|😱
+HOT_FACE|"\u1F975"|"\uD83E\uDD75"|🥵
+COLD_FACE|"\u1F976"|"\uD83E\uDD76"|🥶
+FLUSHED_FACE|"\u1F633"|"\uD83D\uDE33"|😳
+ZANY_FACE|"\u1F92A"|"\uD83E\uDD2A"|🤪
+DIZZY_FACE|"\u1F635"|"\uD83D\uDE35"|😵
+POUTING_FACE|"\u1F621"|"\uD83D\uDE21"|😡
+ANGRY_FACE|"\u1F620"|"\uD83D\uDE20"|😠
+FACE_WITH_SYMBOLS_ON_MOUTH|"\u1F92C"|"\uD83E\uDD2C"|🤬
+FACE_WITH_MEDICAL_MASK|"\u1F637"|"\uD83D\uDE37"|😷
+FACE_WITH_THERMOMETER|"\u1F912"|"\uD83E\uDD12"|🤒
+FACE_WITH_HEAD_BANDAGE|"\u1F915"|"\uD83E\uDD15"|🤕
+NAUSEATED_FACE|"\u1F922"|"\uD83E\uDD22"|🤢
+FACE_VOMITING|"\u1F92E"|"\uD83E\uDD2E"|🤮
+SNEEZING_FACE|"\u1F927"|"\uD83E\uDD27"|🤧
+SMILING_FACE_WITH_HALO|"\u1F607"|"\uD83D\uDE07"|😇
+COWBOY_HAT_FACE|"\u1F920"|"\uD83E\uDD20"|🤠
+PARTYING_FACE|"\u1F973"|"\uD83E\uDD73"|🥳
+WOOZY_FACE|"\u1F974"|"\uD83E\uDD74"|🥴
+PLEADING_FACE|"\u1F97A"|"\uD83E\uDD7A"|🥺
+LYING_FACE|"\u1F925"|"\uD83E\uDD25"|🤥
+SHUSHING_FACE|"\u1F92B"|"\uD83E\uDD2B"|🤫
+FACE_WITH_HAND_OVER_MOUTH|"\u1F92D"|"\uD83E\uDD2D"|🤭
+FACE_WITH_MONOCLE|"\u1F9D0"|"\uD83E\uDDD0"|🧐
+NERD_FACE|"\u1F913"|"\uD83E\uDD13"|🤓
+SMILING_FACE_WITH_HORNS|"\u1F608"|"\uD83D\uDE08"|😈
+ANGRY_FACE_WITH_HORNS|"\u1F47F"|"\uD83D\uDC7F"|👿
+CLOWN_FACE|"\u1F921"|"\uD83E\uDD21"|🤡
+OGRE|"\u1F479"|"\uD83D\uDC79"|👹
+GOBLIN|"\u1F47A"|"\uD83D\uDC7A"|👺
+SKULL|"\u1F480"|"\uD83D\uDC80"|💀
+GHOST|"\u1F47B"|"\uD83D\uDC7B"|👻
+ALIEN|"\u1F47D"|"\uD83D\uDC7D"|👽
+ALIEN_MONSTER|"\u1F47E"|"\uD83D\uDC7E"|👾
+ROBOT_FACE|"\u1F916"|"\uD83E\uDD16"|🤖
+PILE_OF_POO|"\u1F4A9"|"\uD83D\uDCA9"|💩
+GRINNING_CAT_FACE|"\u1F63A"|"\uD83D\uDE3A"|😺
+GRINNING_CAT_FACE_WITH_SMILING_EYES|"\u1F638"|"\uD83D\uDE38"|😸
+CAT_FACE_WITH_TEARS_OF_JOY|"\u1F639"|"\uD83D\uDE39"|😹
+SMILING_CAT_FACE_WITH_HEART_EYES|"\u1F63B"|"\uD83D\uDE3B"|😻
+CAT_FACE_WITH_WRY_SMILE|"\u1F63C"|"\uD83D\uDE3C"|😼
+KISSING_CAT_FACE|"\u1F63D"|"\uD83D\uDE3D"|😽
+WEARY_CAT_FACE|"\u1F640"|"\uD83D\uDE40"|🙀
+CRYING_CAT_FACE|"\u1F63F"|"\uD83D\uDE3F"|😿
+POUTING_CAT_FACE|"\u1F63E"|"\uD83D\uDE3E"|😾
+SEE_NO_EVIL_MONKEY|"\u1F648"|"\uD83D\uDE48"|🙈
+HEAR_NO_EVIL_MONKEY|"\u1F649"|"\uD83D\uDE49"|🙉
+SPEAK_NO_EVIL_MONKEY|"\u1F64A"|"\uD83D\uDE4A"|🙊
+LIGHT_SKIN_TONE|"\u1F3FB"|"\uD83C\uDFFB"|🏻
+MEDIUM_LIGHT_SKIN_TONE|"\u1F3FC"|"\uD83C\uDFFC"|🏼
+MEDIUM_SKIN_TONE|"\u1F3FD"|"\uD83C\uDFFD"|🏽
+MEDIUM_DARK_SKIN_TONE|"\u1F3FE"|"\uD83C\uDFFE"|🏾
+DARK_SKIN_TONE|"\u1F3FF"|"\uD83C\uDFFF"|🏿
+BABY|"\u1F476"|"\uD83D\uDC76"|👶
+BABY_LIGHT_SKIN_TONE|"\u1F476\u1F3FB"|"\uD83D\uDC76\uD83C\uDFFB"|👶🏻
+BABY_MEDIUM_LIGHT_SKIN_TONE|"\u1F476\u1F3FC"|"\uD83D\uDC76\uD83C\uDFFC"|👶🏼
+BABY_MEDIUM_SKIN_TONE|"\u1F476\u1F3FD"|"\uD83D\uDC76\uD83C\uDFFD"|👶🏽
+BABY_MEDIUM_DARK_SKIN_TONE|"\u1F476\u1F3FE"|"\uD83D\uDC76\uD83C\uDFFE"|👶🏾
+BABY_DARK_SKIN_TONE|"\u1F476\u1F3FF"|"\uD83D\uDC76\uD83C\uDFFF"|👶🏿
+CHILD|"\u1F9D2"|"\uD83E\uDDD2"|🧒
+CHILD_LIGHT_SKIN_TONE|"\u1F9D2\u1F3FB"|"\uD83E\uDDD2\uD83C\uDFFB"|🧒🏻
+CHILD_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D2\u1F3FC"|"\uD83E\uDDD2\uD83C\uDFFC"|🧒🏼
+CHILD_MEDIUM_SKIN_TONE|"\u1F9D2\u1F3FD"|"\uD83E\uDDD2\uD83C\uDFFD"|🧒🏽
+CHILD_MEDIUM_DARK_SKIN_TONE|"\u1F9D2\u1F3FE"|"\uD83E\uDDD2\uD83C\uDFFE"|🧒🏾
+CHILD_DARK_SKIN_TONE|"\u1F9D2\u1F3FF"|"\uD83E\uDDD2\uD83C\uDFFF"|🧒🏿
+BOY|"\u1F466"|"\uD83D\uDC66"|👦
+BOY_LIGHT_SKIN_TONE|"\u1F466\u1F3FB"|"\uD83D\uDC66\uD83C\uDFFB"|👦🏻
+BOY_MEDIUM_LIGHT_SKIN_TONE|"\u1F466\u1F3FC"|"\uD83D\uDC66\uD83C\uDFFC"|👦🏼
+BOY_MEDIUM_SKIN_TONE|"\u1F466\u1F3FD"|"\uD83D\uDC66\uD83C\uDFFD"|👦🏽
+BOY_MEDIUM_DARK_SKIN_TONE|"\u1F466\u1F3FE"|"\uD83D\uDC66\uD83C\uDFFE"|👦🏾
+BOY_DARK_SKIN_TONE|"\u1F466\u1F3FF"|"\uD83D\uDC66\uD83C\uDFFF"|👦🏿
+GIRL|"\u1F467"|"\uD83D\uDC67"|👧
+GIRL_LIGHT_SKIN_TONE|"\u1F467\u1F3FB"|"\uD83D\uDC67\uD83C\uDFFB"|👧🏻
+GIRL_MEDIUM_LIGHT_SKIN_TONE|"\u1F467\u1F3FC"|"\uD83D\uDC67\uD83C\uDFFC"|👧🏼
+GIRL_MEDIUM_SKIN_TONE|"\u1F467\u1F3FD"|"\uD83D\uDC67\uD83C\uDFFD"|👧🏽
+GIRL_MEDIUM_DARK_SKIN_TONE|"\u1F467\u1F3FE"|"\uD83D\uDC67\uD83C\uDFFE"|👧🏾
+GIRL_DARK_SKIN_TONE|"\u1F467\u1F3FF"|"\uD83D\uDC67\uD83C\uDFFF"|👧🏿
+ADULT|"\u1F9D1"|"\uD83E\uDDD1"|🧑
+ADULT_LIGHT_SKIN_TONE|"\u1F9D1\u1F3FB"|"\uD83E\uDDD1\uD83C\uDFFB"|🧑🏻
+ADULT_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D1\u1F3FC"|"\uD83E\uDDD1\uD83C\uDFFC"|🧑🏼
+ADULT_MEDIUM_SKIN_TONE|"\u1F9D1\u1F3FD"|"\uD83E\uDDD1\uD83C\uDFFD"|🧑🏽
+ADULT_MEDIUM_DARK_SKIN_TONE|"\u1F9D1\u1F3FE"|"\uD83E\uDDD1\uD83C\uDFFE"|🧑🏾
+ADULT_DARK_SKIN_TONE|"\u1F9D1\u1F3FF"|"\uD83E\uDDD1\uD83C\uDFFF"|🧑🏿
+MAN|"\u1F468"|"\uD83D\uDC68"|👨
+MAN_LIGHT_SKIN_TONE|"\u1F468\u1F3FB"|"\uD83D\uDC68\uD83C\uDFFB"|👨🏻
+MAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC"|"\uD83D\uDC68\uD83C\uDFFC"|👨🏼
+MAN_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD"|"\uD83D\uDC68\uD83C\uDFFD"|👨🏽
+MAN_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE"|"\uD83D\uDC68\uD83C\uDFFE"|👨🏾
+MAN_DARK_SKIN_TONE|"\u1F468\u1F3FF"|"\uD83D\uDC68\uD83C\uDFFF"|👨🏿
+WOMAN|"\u1F469"|"\uD83D\uDC69"|👩
+WOMAN_LIGHT_SKIN_TONE|"\u1F469\u1F3FB"|"\uD83D\uDC69\uD83C\uDFFB"|👩🏻
+WOMAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC"|"\uD83D\uDC69\uD83C\uDFFC"|👩🏼
+WOMAN_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD"|"\uD83D\uDC69\uD83C\uDFFD"|👩🏽
+WOMAN_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE"|"\uD83D\uDC69\uD83C\uDFFE"|👩🏾
+WOMAN_DARK_SKIN_TONE|"\u1F469\u1F3FF"|"\uD83D\uDC69\uD83C\uDFFF"|👩🏿
+OLDER_ADULT|"\u1F9D3"|"\uD83E\uDDD3"|🧓
+OLDER_ADULT_LIGHT_SKIN_TONE|"\u1F9D3\u1F3FB"|"\uD83E\uDDD3\uD83C\uDFFB"|🧓🏻
+OLDER_ADULT_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D3\u1F3FC"|"\uD83E\uDDD3\uD83C\uDFFC"|🧓🏼
+OLDER_ADULT_MEDIUM_SKIN_TONE|"\u1F9D3\u1F3FD"|"\uD83E\uDDD3\uD83C\uDFFD"|🧓🏽
+OLDER_ADULT_MEDIUM_DARK_SKIN_TONE|"\u1F9D3\u1F3FE"|"\uD83E\uDDD3\uD83C\uDFFE"|🧓🏾
+OLDER_ADULT_DARK_SKIN_TONE|"\u1F9D3\u1F3FF"|"\uD83E\uDDD3\uD83C\uDFFF"|🧓🏿
+OLD_MAN|"\u1F474"|"\uD83D\uDC74"|👴
+OLD_MAN_LIGHT_SKIN_TONE|"\u1F474\u1F3FB"|"\uD83D\uDC74\uD83C\uDFFB"|👴🏻
+OLD_MAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F474\u1F3FC"|"\uD83D\uDC74\uD83C\uDFFC"|👴🏼
+OLD_MAN_MEDIUM_SKIN_TONE|"\u1F474\u1F3FD"|"\uD83D\uDC74\uD83C\uDFFD"|👴🏽
+OLD_MAN_MEDIUM_DARK_SKIN_TONE|"\u1F474\u1F3FE"|"\uD83D\uDC74\uD83C\uDFFE"|👴🏾
+OLD_MAN_DARK_SKIN_TONE|"\u1F474\u1F3FF"|"\uD83D\uDC74\uD83C\uDFFF"|👴🏿
+OLD_WOMAN|"\u1F475"|"\uD83D\uDC75"|👵
+OLD_WOMAN_LIGHT_SKIN_TONE|"\u1F475\u1F3FB"|"\uD83D\uDC75\uD83C\uDFFB"|👵🏻
+OLD_WOMAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F475\u1F3FC"|"\uD83D\uDC75\uD83C\uDFFC"|👵🏼
+OLD_WOMAN_MEDIUM_SKIN_TONE|"\u1F475\u1F3FD"|"\uD83D\uDC75\uD83C\uDFFD"|👵🏽
+OLD_WOMAN_MEDIUM_DARK_SKIN_TONE|"\u1F475\u1F3FE"|"\uD83D\uDC75\uD83C\uDFFE"|👵🏾
+OLD_WOMAN_DARK_SKIN_TONE|"\u1F475\u1F3FF"|"\uD83D\uDC75\uD83C\uDFFF"|👵🏿
+MAN_HEALTH_WORKER|"\u1F468\u200D\u2695\uFE0F"|"\uD83D\uDC68"|👨
+MAN_HEALTH_WORKER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u2695\uFE0F"|"\uD83D\uDC68\uD83C\uDFFB"|👨🏻
+MAN_HEALTH_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u2695\uFE0F"|"\uD83D\uDC68\uD83C\uDFFC"|👨🏼
+MAN_HEALTH_WORKER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u2695\uFE0F"|"\uD83D\uDC68\uD83C\uDFFD"|👨🏽
+MAN_HEALTH_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u2695\uFE0F"|"\uD83D\uDC68\uD83C\uDFFE"|👨🏾
+MAN_HEALTH_WORKER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u2695\uFE0F"|"\uD83D\uDC68\uD83C\uDFFF"|👨🏿
+WOMAN_HEALTH_WORKER|"\u1F469\u200D\u2695\uFE0F"|"\uD83D\uDC69"|👩
+WOMAN_HEALTH_WORKER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u2695\uFE0F"|"\uD83D\uDC69\uD83C\uDFFB"|👩🏻
+WOMAN_HEALTH_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u2695\uFE0F"|"\uD83D\uDC69\uD83C\uDFFC"|👩🏼
+WOMAN_HEALTH_WORKER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u2695\uFE0F"|"\uD83D\uDC69\uD83C\uDFFD"|👩🏽
+WOMAN_HEALTH_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u2695\uFE0F"|"\uD83D\uDC69\uD83C\uDFFE"|👩🏾
+WOMAN_HEALTH_WORKER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u2695\uFE0F"|"\uD83D\uDC69\uD83C\uDFFF"|👩🏿
+MAN_STUDENT|"\u1F468\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDF93"|👨🎓
+MAN_STUDENT_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDF93"|👨🏻🎓
+MAN_STUDENT_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDF93"|👨🏼🎓
+MAN_STUDENT_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDF93"|👨🏽🎓
+MAN_STUDENT_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDF93"|👨🏾🎓
+MAN_STUDENT_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F393"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDF93"|👨🏿🎓
+WOMAN_STUDENT|"\u1F469\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDF93"|👩🎓
+WOMAN_STUDENT_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDF93"|👩🏻🎓
+WOMAN_STUDENT_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDF93"|👩🏼🎓
+WOMAN_STUDENT_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDF93"|👩🏽🎓
+WOMAN_STUDENT_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDF93"|👩🏾🎓
+WOMAN_STUDENT_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F393"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDF93"|👩🏿🎓
+MAN_TEACHER|"\u1F468\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFEB"|👨🏫
+MAN_TEACHER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDFEB"|👨🏻🏫
+MAN_TEACHER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDFEB"|👨🏼🏫
+MAN_TEACHER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDFEB"|👨🏽🏫
+MAN_TEACHER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDFEB"|👨🏾🏫
+MAN_TEACHER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F3EB"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDFEB"|👨🏿🏫
+WOMAN_TEACHER|"\u1F469\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFEB"|👩🏫
+WOMAN_TEACHER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDFEB"|👩🏻🏫
+WOMAN_TEACHER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDFEB"|👩🏼🏫
+WOMAN_TEACHER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDFEB"|👩🏽🏫
+WOMAN_TEACHER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDFEB"|👩🏾🏫
+WOMAN_TEACHER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F3EB"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDFEB"|👩🏿🏫
+MAN_JUDGE|"\u1F468\u200D\u2696\uFE0F"|"\uD83D\uDC68"|👨
+MAN_JUDGE_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u2696\uFE0F"|"\uD83D\uDC68\uD83C\uDFFB"|👨🏻
+MAN_JUDGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u2696\uFE0F"|"\uD83D\uDC68\uD83C\uDFFC"|👨🏼
+MAN_JUDGE_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u2696\uFE0F"|"\uD83D\uDC68\uD83C\uDFFD"|👨🏽
+MAN_JUDGE_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u2696\uFE0F"|"\uD83D\uDC68\uD83C\uDFFE"|👨🏾
+MAN_JUDGE_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u2696\uFE0F"|"\uD83D\uDC68\uD83C\uDFFF"|👨🏿
+WOMAN_JUDGE|"\u1F469\u200D\u2696\uFE0F"|"\uD83D\uDC69"|👩
+WOMAN_JUDGE_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u2696\uFE0F"|"\uD83D\uDC69\uD83C\uDFFB"|👩🏻
+WOMAN_JUDGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u2696\uFE0F"|"\uD83D\uDC69\uD83C\uDFFC"|👩🏼
+WOMAN_JUDGE_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u2696\uFE0F"|"\uD83D\uDC69\uD83C\uDFFD"|👩🏽
+WOMAN_JUDGE_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u2696\uFE0F"|"\uD83D\uDC69\uD83C\uDFFE"|👩🏾
+WOMAN_JUDGE_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u2696\uFE0F"|"\uD83D\uDC69\uD83C\uDFFF"|👩🏿
+MAN_FARMER|"\u1F468\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDF3E"|👨🌾
+MAN_FARMER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDF3E"|👨🏻🌾
+MAN_FARMER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDF3E"|👨🏼🌾
+MAN_FARMER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDF3E"|👨🏽🌾
+MAN_FARMER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDF3E"|👨🏾🌾
+MAN_FARMER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F33E"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDF3E"|👨🏿🌾
+WOMAN_FARMER|"\u1F469\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDF3E"|👩🌾
+WOMAN_FARMER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDF3E"|👩🏻🌾
+WOMAN_FARMER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDF3E"|👩🏼🌾
+WOMAN_FARMER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDF3E"|👩🏽🌾
+WOMAN_FARMER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDF3E"|👩🏾🌾
+WOMAN_FARMER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F33E"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDF3E"|👩🏿🌾
+MAN_COOK|"\u1F468\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDF73"|👨🍳
+MAN_COOK_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDF73"|👨🏻🍳
+MAN_COOK_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDF73"|👨🏼🍳
+MAN_COOK_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDF73"|👨🏽🍳
+MAN_COOK_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDF73"|👨🏾🍳
+MAN_COOK_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F373"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDF73"|👨🏿🍳
+WOMAN_COOK|"\u1F469\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDF73"|👩🍳
+WOMAN_COOK_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDF73"|👩🏻🍳
+WOMAN_COOK_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDF73"|👩🏼🍳
+WOMAN_COOK_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDF73"|👩🏽🍳
+WOMAN_COOK_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDF73"|👩🏾🍳
+WOMAN_COOK_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F373"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDF73"|👩🏿🍳
+MAN_MECHANIC|"\u1F468\u200D\u1F527"|"\uD83D\uDC68\uD83D\uDD27"|👨🔧
+MAN_MECHANIC_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F527"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDD27"|👨🏻🔧
+MAN_MECHANIC_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F527"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDD27"|👨🏼🔧
+MAN_MECHANIC_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F527"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDD27"|👨🏽🔧
+MAN_MECHANIC_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F527"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDD27"|👨🏾🔧
+MAN_MECHANIC_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F527"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDD27"|👨🏿🔧
+WOMAN_MECHANIC|"\u1F469\u200D\u1F527"|"\uD83D\uDC69\uD83D\uDD27"|👩🔧
+WOMAN_MECHANIC_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F527"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDD27"|👩🏻🔧
+WOMAN_MECHANIC_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F527"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDD27"|👩🏼🔧
+WOMAN_MECHANIC_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F527"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDD27"|👩🏽🔧
+WOMAN_MECHANIC_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F527"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDD27"|👩🏾🔧
+WOMAN_MECHANIC_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F527"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDD27"|👩🏿🔧
+MAN_FACTORY_WORKER|"\u1F468\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFED"|👨🏭
+MAN_FACTORY_WORKER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDFED"|👨🏻🏭
+MAN_FACTORY_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDFED"|👨🏼🏭
+MAN_FACTORY_WORKER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDFED"|👨🏽🏭
+MAN_FACTORY_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDFED"|👨🏾🏭
+MAN_FACTORY_WORKER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F3ED"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDFED"|👨🏿🏭
+WOMAN_FACTORY_WORKER|"\u1F469\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFED"|👩🏭
+WOMAN_FACTORY_WORKER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDFED"|👩🏻🏭
+WOMAN_FACTORY_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDFED"|👩🏼🏭
+WOMAN_FACTORY_WORKER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDFED"|👩🏽🏭
+WOMAN_FACTORY_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDFED"|👩🏾🏭
+WOMAN_FACTORY_WORKER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F3ED"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDFED"|👩🏿🏭
+MAN_OFFICE_WORKER|"\u1F468\u200D\u1F4BC"|"\uD83D\uDC68\uD83D\uDCBC"|👨💼
+MAN_OFFICE_WORKER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F4BC"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDCBC"|👨🏻💼
+MAN_OFFICE_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F4BC"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDCBC"|👨🏼💼
+MAN_OFFICE_WORKER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F4BC"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDCBC"|👨🏽💼
+MAN_OFFICE_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F4BC"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDCBC"|👨🏾💼
+MAN_OFFICE_WORKER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F4BC"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDCBC"|👨🏿💼
+WOMAN_OFFICE_WORKER|"\u1F469\u200D\u1F4BC"|"\uD83D\uDC69\uD83D\uDCBC"|👩💼
+WOMAN_OFFICE_WORKER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F4BC"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDCBC"|👩🏻💼
+WOMAN_OFFICE_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F4BC"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDCBC"|👩🏼💼
+WOMAN_OFFICE_WORKER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F4BC"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDCBC"|👩🏽💼
+WOMAN_OFFICE_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F4BC"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDCBC"|👩🏾💼
+WOMAN_OFFICE_WORKER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F4BC"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDCBC"|👩🏿💼
+MAN_SCIENTIST|"\u1F468\u200D\u1F52C"|"\uD83D\uDC68\uD83D\uDD2C"|👨🔬
+MAN_SCIENTIST_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F52C"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDD2C"|👨🏻🔬
+MAN_SCIENTIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F52C"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDD2C"|👨🏼🔬
+MAN_SCIENTIST_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F52C"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDD2C"|👨🏽🔬
+MAN_SCIENTIST_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F52C"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDD2C"|👨🏾🔬
+MAN_SCIENTIST_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F52C"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDD2C"|👨🏿🔬
+WOMAN_SCIENTIST|"\u1F469\u200D\u1F52C"|"\uD83D\uDC69\uD83D\uDD2C"|👩🔬
+WOMAN_SCIENTIST_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F52C"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDD2C"|👩🏻🔬
+WOMAN_SCIENTIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F52C"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDD2C"|👩🏼🔬
+WOMAN_SCIENTIST_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F52C"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDD2C"|👩🏽🔬
+WOMAN_SCIENTIST_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F52C"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDD2C"|👩🏾🔬
+WOMAN_SCIENTIST_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F52C"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDD2C"|👩🏿🔬
+MAN_TECHNOLOGIST|"\u1F468\u200D\u1F4BB"|"\uD83D\uDC68\uD83D\uDCBB"|👨💻
+MAN_TECHNOLOGIST_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F4BB"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDCBB"|👨🏻💻
+MAN_TECHNOLOGIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F4BB"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDCBB"|👨🏼💻
+MAN_TECHNOLOGIST_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F4BB"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDCBB"|👨🏽💻
+MAN_TECHNOLOGIST_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F4BB"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDCBB"|👨🏾💻
+MAN_TECHNOLOGIST_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F4BB"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDCBB"|👨🏿💻
+WOMAN_TECHNOLOGIST|"\u1F469\u200D\u1F4BB"|"\uD83D\uDC69\uD83D\uDCBB"|👩💻
+WOMAN_TECHNOLOGIST_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F4BB"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDCBB"|👩🏻💻
+WOMAN_TECHNOLOGIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F4BB"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDCBB"|👩🏼💻
+WOMAN_TECHNOLOGIST_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F4BB"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDCBB"|👩🏽💻
+WOMAN_TECHNOLOGIST_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F4BB"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDCBB"|👩🏾💻
+WOMAN_TECHNOLOGIST_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F4BB"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDCBB"|👩🏿💻
+MAN_SINGER|"\u1F468\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFA4"|👨🎤
+MAN_SINGER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDFA4"|👨🏻🎤
+MAN_SINGER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDFA4"|👨🏼🎤
+MAN_SINGER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDFA4"|👨🏽🎤
+MAN_SINGER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDFA4"|👨🏾🎤
+MAN_SINGER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F3A4"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDFA4"|👨🏿🎤
+WOMAN_SINGER|"\u1F469\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFA4"|👩🎤
+WOMAN_SINGER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDFA4"|👩🏻🎤
+WOMAN_SINGER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDFA4"|👩🏼🎤
+WOMAN_SINGER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDFA4"|👩🏽🎤
+WOMAN_SINGER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDFA4"|👩🏾🎤
+WOMAN_SINGER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F3A4"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDFA4"|👩🏿🎤
+MAN_ARTIST|"\u1F468\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFA8"|👨🎨
+MAN_ARTIST_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFFB\uD83C\uDFA8"|👨🏻🎨
+MAN_ARTIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFFC\uD83C\uDFA8"|👨🏼🎨
+MAN_ARTIST_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFFD\uD83C\uDFA8"|👨🏽🎨
+MAN_ARTIST_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFFE\uD83C\uDFA8"|👨🏾🎨
+MAN_ARTIST_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F3A8"|"\uD83D\uDC68\uD83C\uDFFF\uD83C\uDFA8"|👨🏿🎨
+WOMAN_ARTIST|"\u1F469\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFA8"|👩🎨
+WOMAN_ARTIST_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFFB\uD83C\uDFA8"|👩🏻🎨
+WOMAN_ARTIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFFC\uD83C\uDFA8"|👩🏼🎨
+WOMAN_ARTIST_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFFD\uD83C\uDFA8"|👩🏽🎨
+WOMAN_ARTIST_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFFE\uD83C\uDFA8"|👩🏾🎨
+WOMAN_ARTIST_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F3A8"|"\uD83D\uDC69\uD83C\uDFFF\uD83C\uDFA8"|👩🏿🎨
+MAN_PILOT|"\u1F468\u200D\u2708\uFE0F"|"\uD83D\uDC68"|👨
+MAN_PILOT_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u2708\uFE0F"|"\uD83D\uDC68\uD83C\uDFFB"|👨🏻
+MAN_PILOT_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u2708\uFE0F"|"\uD83D\uDC68\uD83C\uDFFC"|👨🏼
+MAN_PILOT_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u2708\uFE0F"|"\uD83D\uDC68\uD83C\uDFFD"|👨🏽
+MAN_PILOT_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u2708\uFE0F"|"\uD83D\uDC68\uD83C\uDFFE"|👨🏾
+MAN_PILOT_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u2708\uFE0F"|"\uD83D\uDC68\uD83C\uDFFF"|👨🏿
+WOMAN_PILOT|"\u1F469\u200D\u2708\uFE0F"|"\uD83D\uDC69"|👩
+WOMAN_PILOT_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u2708\uFE0F"|"\uD83D\uDC69\uD83C\uDFFB"|👩🏻
+WOMAN_PILOT_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u2708\uFE0F"|"\uD83D\uDC69\uD83C\uDFFC"|👩🏼
+WOMAN_PILOT_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u2708\uFE0F"|"\uD83D\uDC69\uD83C\uDFFD"|👩🏽
+WOMAN_PILOT_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u2708\uFE0F"|"\uD83D\uDC69\uD83C\uDFFE"|👩🏾
+WOMAN_PILOT_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u2708\uFE0F"|"\uD83D\uDC69\uD83C\uDFFF"|👩🏿
+MAN_ASTRONAUT|"\u1F468\u200D\u1F680"|"\uD83D\uDC68\uD83D\uDE80"|👨🚀
+MAN_ASTRONAUT_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F680"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDE80"|👨🏻🚀
+MAN_ASTRONAUT_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F680"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDE80"|👨🏼🚀
+MAN_ASTRONAUT_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F680"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDE80"|👨🏽🚀
+MAN_ASTRONAUT_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F680"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDE80"|👨🏾🚀
+MAN_ASTRONAUT_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F680"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDE80"|👨🏿🚀
+WOMAN_ASTRONAUT|"\u1F469\u200D\u1F680"|"\uD83D\uDC69\uD83D\uDE80"|👩🚀
+WOMAN_ASTRONAUT_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F680"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDE80"|👩🏻🚀
+WOMAN_ASTRONAUT_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F680"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDE80"|👩🏼🚀
+WOMAN_ASTRONAUT_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F680"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDE80"|👩🏽🚀
+WOMAN_ASTRONAUT_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F680"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDE80"|👩🏾🚀
+WOMAN_ASTRONAUT_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F680"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDE80"|👩🏿🚀
+MAN_FIREFIGHTER|"\u1F468\u200D\u1F692"|"\uD83D\uDC68\uD83D\uDE92"|👨🚒
+MAN_FIREFIGHTER_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F692"|"\uD83D\uDC68\uD83C\uDFFB\uD83D\uDE92"|👨🏻🚒
+MAN_FIREFIGHTER_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F692"|"\uD83D\uDC68\uD83C\uDFFC\uD83D\uDE92"|👨🏼🚒
+MAN_FIREFIGHTER_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F692"|"\uD83D\uDC68\uD83C\uDFFD\uD83D\uDE92"|👨🏽🚒
+MAN_FIREFIGHTER_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F692"|"\uD83D\uDC68\uD83C\uDFFE\uD83D\uDE92"|👨🏾🚒
+MAN_FIREFIGHTER_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F692"|"\uD83D\uDC68\uD83C\uDFFF\uD83D\uDE92"|👨🏿🚒
+WOMAN_FIREFIGHTER|"\u1F469\u200D\u1F692"|"\uD83D\uDC69\uD83D\uDE92"|👩🚒
+WOMAN_FIREFIGHTER_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F692"|"\uD83D\uDC69\uD83C\uDFFB\uD83D\uDE92"|👩🏻🚒
+WOMAN_FIREFIGHTER_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F692"|"\uD83D\uDC69\uD83C\uDFFC\uD83D\uDE92"|👩🏼🚒
+WOMAN_FIREFIGHTER_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F692"|"\uD83D\uDC69\uD83C\uDFFD\uD83D\uDE92"|👩🏽🚒
+WOMAN_FIREFIGHTER_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F692"|"\uD83D\uDC69\uD83C\uDFFE\uD83D\uDE92"|👩🏾🚒
+WOMAN_FIREFIGHTER_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F692"|"\uD83D\uDC69\uD83C\uDFFF\uD83D\uDE92"|👩🏿🚒
+POLICE_OFFICER|"\u1F46E"|"\uD83D\uDC6E"|👮
+POLICE_OFFICER_LIGHT_SKIN_TONE|"\u1F46E\u1F3FB"|"\uD83D\uDC6E\uD83C\uDFFB"|👮🏻
+POLICE_OFFICER_MEDIUM_LIGHT_SKIN_TONE|"\u1F46E\u1F3FC"|"\uD83D\uDC6E\uD83C\uDFFC"|👮🏼
+POLICE_OFFICER_MEDIUM_SKIN_TONE|"\u1F46E\u1F3FD"|"\uD83D\uDC6E\uD83C\uDFFD"|👮🏽
+POLICE_OFFICER_MEDIUM_DARK_SKIN_TONE|"\u1F46E\u1F3FE"|"\uD83D\uDC6E\uD83C\uDFFE"|👮🏾
+POLICE_OFFICER_DARK_SKIN_TONE|"\u1F46E\u1F3FF"|"\uD83D\uDC6E\uD83C\uDFFF"|👮🏿
+MAN_POLICE_OFFICER|"\u1F46E\u200D\u2642\uFE0F"|"\uD83D\uDC6E"|👮
+MAN_POLICE_OFFICER_LIGHT_SKIN_TONE|"\u1F46E\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFB"|👮🏻
+MAN_POLICE_OFFICER_MEDIUM_LIGHT_SKIN_TONE|"\u1F46E\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFC"|👮🏼
+MAN_POLICE_OFFICER_MEDIUM_SKIN_TONE|"\u1F46E\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFD"|👮🏽
+MAN_POLICE_OFFICER_MEDIUM_DARK_SKIN_TONE|"\u1F46E\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFE"|👮🏾
+MAN_POLICE_OFFICER_DARK_SKIN_TONE|"\u1F46E\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFF"|👮🏿
+WOMAN_POLICE_OFFICER|"\u1F46E\u200D\u2640\uFE0F"|"\uD83D\uDC6E"|👮
+WOMAN_POLICE_OFFICER_LIGHT_SKIN_TONE|"\u1F46E\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFB"|👮🏻
+WOMAN_POLICE_OFFICER_MEDIUM_LIGHT_SKIN_TONE|"\u1F46E\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFC"|👮🏼
+WOMAN_POLICE_OFFICER_MEDIUM_SKIN_TONE|"\u1F46E\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFD"|👮🏽
+WOMAN_POLICE_OFFICER_MEDIUM_DARK_SKIN_TONE|"\u1F46E\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFE"|👮🏾
+WOMAN_POLICE_OFFICER_DARK_SKIN_TONE|"\u1F46E\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC6E\uD83C\uDFFF"|👮🏿
+DETECTIVE|"\u1F575\uFE0F"|"\uD83D\uDD75"|🕵
+DETECTIVE_LIGHT_SKIN_TONE|"\u1F575\u1F3FB"|"\uD83D\uDD75\uD83C\uDFFB"|🕵🏻
+DETECTIVE_MEDIUM_LIGHT_SKIN_TONE|"\u1F575\u1F3FC"|"\uD83D\uDD75\uD83C\uDFFC"|🕵🏼
+DETECTIVE_MEDIUM_SKIN_TONE|"\u1F575\u1F3FD"|"\uD83D\uDD75\uD83C\uDFFD"|🕵🏽
+DETECTIVE_MEDIUM_DARK_SKIN_TONE|"\u1F575\u1F3FE"|"\uD83D\uDD75\uD83C\uDFFE"|🕵🏾
+DETECTIVE_DARK_SKIN_TONE|"\u1F575\u1F3FF"|"\uD83D\uDD75\uD83C\uDFFF"|🕵🏿
+MAN_DETECTIVE|"\u1F575\uFE0F\u200D\u2642\uFE0F"|"\uD83D\uDD75"|🕵
+MAN_DETECTIVE_LIGHT_SKIN_TONE|"\u1F575\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDD75\uD83C\uDFFB"|🕵🏻
+MAN_DETECTIVE_MEDIUM_LIGHT_SKIN_TONE|"\u1F575\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDD75\uD83C\uDFFC"|🕵🏼
+MAN_DETECTIVE_MEDIUM_SKIN_TONE|"\u1F575\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDD75\uD83C\uDFFD"|🕵🏽
+MAN_DETECTIVE_MEDIUM_DARK_SKIN_TONE|"\u1F575\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDD75\uD83C\uDFFE"|🕵🏾
+MAN_DETECTIVE_DARK_SKIN_TONE|"\u1F575\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDD75\uD83C\uDFFF"|🕵🏿
+WOMAN_DETECTIVE|"\u1F575\uFE0F\u200D\u2640\uFE0F"|"\uD83D\uDD75"|🕵
+WOMAN_DETECTIVE_LIGHT_SKIN_TONE|"\u1F575\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDD75\uD83C\uDFFB"|🕵🏻
+WOMAN_DETECTIVE_MEDIUM_LIGHT_SKIN_TONE|"\u1F575\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDD75\uD83C\uDFFC"|🕵🏼
+WOMAN_DETECTIVE_MEDIUM_SKIN_TONE|"\u1F575\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDD75\uD83C\uDFFD"|🕵🏽
+WOMAN_DETECTIVE_MEDIUM_DARK_SKIN_TONE|"\u1F575\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDD75\uD83C\uDFFE"|🕵🏾
+WOMAN_DETECTIVE_DARK_SKIN_TONE|"\u1F575\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDD75\uD83C\uDFFF"|🕵🏿
+GUARD|"\u1F482"|"\uD83D\uDC82"|💂
+GUARD_LIGHT_SKIN_TONE|"\u1F482\u1F3FB"|"\uD83D\uDC82\uD83C\uDFFB"|💂🏻
+GUARD_MEDIUM_LIGHT_SKIN_TONE|"\u1F482\u1F3FC"|"\uD83D\uDC82\uD83C\uDFFC"|💂🏼
+GUARD_MEDIUM_SKIN_TONE|"\u1F482\u1F3FD"|"\uD83D\uDC82\uD83C\uDFFD"|💂🏽
+GUARD_MEDIUM_DARK_SKIN_TONE|"\u1F482\u1F3FE"|"\uD83D\uDC82\uD83C\uDFFE"|💂🏾
+GUARD_DARK_SKIN_TONE|"\u1F482\u1F3FF"|"\uD83D\uDC82\uD83C\uDFFF"|💂🏿
+MAN_GUARD|"\u1F482\u200D\u2642\uFE0F"|"\uD83D\uDC82"|💂
+MAN_GUARD_LIGHT_SKIN_TONE|"\u1F482\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC82\uD83C\uDFFB"|💂🏻
+MAN_GUARD_MEDIUM_LIGHT_SKIN_TONE|"\u1F482\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC82\uD83C\uDFFC"|💂🏼
+MAN_GUARD_MEDIUM_SKIN_TONE|"\u1F482\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC82\uD83C\uDFFD"|💂🏽
+MAN_GUARD_MEDIUM_DARK_SKIN_TONE|"\u1F482\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC82\uD83C\uDFFE"|💂🏾
+MAN_GUARD_DARK_SKIN_TONE|"\u1F482\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC82\uD83C\uDFFF"|💂🏿
+WOMAN_GUARD|"\u1F482\u200D\u2640\uFE0F"|"\uD83D\uDC82"|💂
+WOMAN_GUARD_LIGHT_SKIN_TONE|"\u1F482\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC82\uD83C\uDFFB"|💂🏻
+WOMAN_GUARD_MEDIUM_LIGHT_SKIN_TONE|"\u1F482\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC82\uD83C\uDFFC"|💂🏼
+WOMAN_GUARD_MEDIUM_SKIN_TONE|"\u1F482\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC82\uD83C\uDFFD"|💂🏽
+WOMAN_GUARD_MEDIUM_DARK_SKIN_TONE|"\u1F482\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC82\uD83C\uDFFE"|💂🏾
+WOMAN_GUARD_DARK_SKIN_TONE|"\u1F482\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC82\uD83C\uDFFF"|💂🏿
+CONSTRUCTION_WORKER|"\u1F477"|"\uD83D\uDC77"|👷
+CONSTRUCTION_WORKER_LIGHT_SKIN_TONE|"\u1F477\u1F3FB"|"\uD83D\uDC77\uD83C\uDFFB"|👷🏻
+CONSTRUCTION_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F477\u1F3FC"|"\uD83D\uDC77\uD83C\uDFFC"|👷🏼
+CONSTRUCTION_WORKER_MEDIUM_SKIN_TONE|"\u1F477\u1F3FD"|"\uD83D\uDC77\uD83C\uDFFD"|👷🏽
+CONSTRUCTION_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F477\u1F3FE"|"\uD83D\uDC77\uD83C\uDFFE"|👷🏾
+CONSTRUCTION_WORKER_DARK_SKIN_TONE|"\u1F477\u1F3FF"|"\uD83D\uDC77\uD83C\uDFFF"|👷🏿
+MAN_CONSTRUCTION_WORKER|"\u1F477\u200D\u2642\uFE0F"|"\uD83D\uDC77"|👷
+MAN_CONSTRUCTION_WORKER_LIGHT_SKIN_TONE|"\u1F477\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC77\uD83C\uDFFB"|👷🏻
+MAN_CONSTRUCTION_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F477\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC77\uD83C\uDFFC"|👷🏼
+MAN_CONSTRUCTION_WORKER_MEDIUM_SKIN_TONE|"\u1F477\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC77\uD83C\uDFFD"|👷🏽
+MAN_CONSTRUCTION_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F477\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC77\uD83C\uDFFE"|👷🏾
+MAN_CONSTRUCTION_WORKER_DARK_SKIN_TONE|"\u1F477\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC77\uD83C\uDFFF"|👷🏿
+WOMAN_CONSTRUCTION_WORKER|"\u1F477\u200D\u2640\uFE0F"|"\uD83D\uDC77"|👷
+WOMAN_CONSTRUCTION_WORKER_LIGHT_SKIN_TONE|"\u1F477\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC77\uD83C\uDFFB"|👷🏻
+WOMAN_CONSTRUCTION_WORKER_MEDIUM_LIGHT_SKIN_TONE|"\u1F477\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC77\uD83C\uDFFC"|👷🏼
+WOMAN_CONSTRUCTION_WORKER_MEDIUM_SKIN_TONE|"\u1F477\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC77\uD83C\uDFFD"|👷🏽
+WOMAN_CONSTRUCTION_WORKER_MEDIUM_DARK_SKIN_TONE|"\u1F477\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC77\uD83C\uDFFE"|👷🏾
+WOMAN_CONSTRUCTION_WORKER_DARK_SKIN_TONE|"\u1F477\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC77\uD83C\uDFFF"|👷🏿
+PRINCE|"\u1F934"|"\uD83E\uDD34"|🤴
+PRINCE_LIGHT_SKIN_TONE|"\u1F934\u1F3FB"|"\uD83E\uDD34\uD83C\uDFFB"|🤴🏻
+PRINCE_MEDIUM_LIGHT_SKIN_TONE|"\u1F934\u1F3FC"|"\uD83E\uDD34\uD83C\uDFFC"|🤴🏼
+PRINCE_MEDIUM_SKIN_TONE|"\u1F934\u1F3FD"|"\uD83E\uDD34\uD83C\uDFFD"|🤴🏽
+PRINCE_MEDIUM_DARK_SKIN_TONE|"\u1F934\u1F3FE"|"\uD83E\uDD34\uD83C\uDFFE"|🤴🏾
+PRINCE_DARK_SKIN_TONE|"\u1F934\u1F3FF"|"\uD83E\uDD34\uD83C\uDFFF"|🤴🏿
+PRINCESS|"\u1F478"|"\uD83D\uDC78"|👸
+PRINCESS_LIGHT_SKIN_TONE|"\u1F478\u1F3FB"|"\uD83D\uDC78\uD83C\uDFFB"|👸🏻
+PRINCESS_MEDIUM_LIGHT_SKIN_TONE|"\u1F478\u1F3FC"|"\uD83D\uDC78\uD83C\uDFFC"|👸🏼
+PRINCESS_MEDIUM_SKIN_TONE|"\u1F478\u1F3FD"|"\uD83D\uDC78\uD83C\uDFFD"|👸🏽
+PRINCESS_MEDIUM_DARK_SKIN_TONE|"\u1F478\u1F3FE"|"\uD83D\uDC78\uD83C\uDFFE"|👸🏾
+PRINCESS_DARK_SKIN_TONE|"\u1F478\u1F3FF"|"\uD83D\uDC78\uD83C\uDFFF"|👸🏿
+PERSON_WEARING_TURBAN|"\u1F473"|"\uD83D\uDC73"|👳
+PERSON_WEARING_TURBAN_LIGHT_SKIN_TONE|"\u1F473\u1F3FB"|"\uD83D\uDC73\uD83C\uDFFB"|👳🏻
+PERSON_WEARING_TURBAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F473\u1F3FC"|"\uD83D\uDC73\uD83C\uDFFC"|👳🏼
+PERSON_WEARING_TURBAN_MEDIUM_SKIN_TONE|"\u1F473\u1F3FD"|"\uD83D\uDC73\uD83C\uDFFD"|👳🏽
+PERSON_WEARING_TURBAN_MEDIUM_DARK_SKIN_TONE|"\u1F473\u1F3FE"|"\uD83D\uDC73\uD83C\uDFFE"|👳🏾
+PERSON_WEARING_TURBAN_DARK_SKIN_TONE|"\u1F473\u1F3FF"|"\uD83D\uDC73\uD83C\uDFFF"|👳🏿
+MAN_WEARING_TURBAN|"\u1F473\u200D\u2642\uFE0F"|"\uD83D\uDC73"|👳
+MAN_WEARING_TURBAN_LIGHT_SKIN_TONE|"\u1F473\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC73\uD83C\uDFFB"|👳🏻
+MAN_WEARING_TURBAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F473\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC73\uD83C\uDFFC"|👳🏼
+MAN_WEARING_TURBAN_MEDIUM_SKIN_TONE|"\u1F473\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC73\uD83C\uDFFD"|👳🏽
+MAN_WEARING_TURBAN_MEDIUM_DARK_SKIN_TONE|"\u1F473\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC73\uD83C\uDFFE"|👳🏾
+MAN_WEARING_TURBAN_DARK_SKIN_TONE|"\u1F473\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC73\uD83C\uDFFF"|👳🏿
+WOMAN_WEARING_TURBAN|"\u1F473\u200D\u2640\uFE0F"|"\uD83D\uDC73"|👳
+WOMAN_WEARING_TURBAN_LIGHT_SKIN_TONE|"\u1F473\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC73\uD83C\uDFFB"|👳🏻
+WOMAN_WEARING_TURBAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F473\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC73\uD83C\uDFFC"|👳🏼
+WOMAN_WEARING_TURBAN_MEDIUM_SKIN_TONE|"\u1F473\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC73\uD83C\uDFFD"|👳🏽
+WOMAN_WEARING_TURBAN_MEDIUM_DARK_SKIN_TONE|"\u1F473\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC73\uD83C\uDFFE"|👳🏾
+WOMAN_WEARING_TURBAN_DARK_SKIN_TONE|"\u1F473\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC73\uD83C\uDFFF"|👳🏿
+MAN_WITH_CHINESE_CAP|"\u1F472"|"\uD83D\uDC72"|👲
+MAN_WITH_CHINESE_CAP_LIGHT_SKIN_TONE|"\u1F472\u1F3FB"|"\uD83D\uDC72\uD83C\uDFFB"|👲🏻
+MAN_WITH_CHINESE_CAP_MEDIUM_LIGHT_SKIN_TONE|"\u1F472\u1F3FC"|"\uD83D\uDC72\uD83C\uDFFC"|👲🏼
+MAN_WITH_CHINESE_CAP_MEDIUM_SKIN_TONE|"\u1F472\u1F3FD"|"\uD83D\uDC72\uD83C\uDFFD"|👲🏽
+MAN_WITH_CHINESE_CAP_MEDIUM_DARK_SKIN_TONE|"\u1F472\u1F3FE"|"\uD83D\uDC72\uD83C\uDFFE"|👲🏾
+MAN_WITH_CHINESE_CAP_DARK_SKIN_TONE|"\u1F472\u1F3FF"|"\uD83D\uDC72\uD83C\uDFFF"|👲🏿
+WOMAN_WITH_HEADSCARF|"\u1F9D5"|"\uD83E\uDDD5"|🧕
+WOMAN_WITH_HEADSCARF_LIGHT_SKIN_TONE|"\u1F9D5\u1F3FB"|"\uD83E\uDDD5\uD83C\uDFFB"|🧕🏻
+WOMAN_WITH_HEADSCARF_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D5\u1F3FC"|"\uD83E\uDDD5\uD83C\uDFFC"|🧕🏼
+WOMAN_WITH_HEADSCARF_MEDIUM_SKIN_TONE|"\u1F9D5\u1F3FD"|"\uD83E\uDDD5\uD83C\uDFFD"|🧕🏽
+WOMAN_WITH_HEADSCARF_MEDIUM_DARK_SKIN_TONE|"\u1F9D5\u1F3FE"|"\uD83E\uDDD5\uD83C\uDFFE"|🧕🏾
+WOMAN_WITH_HEADSCARF_DARK_SKIN_TONE|"\u1F9D5\u1F3FF"|"\uD83E\uDDD5\uD83C\uDFFF"|🧕🏿
+BEARDED_PERSON|"\u1F9D4"|"\uD83E\uDDD4"|🧔
+BEARDED_PERSON_LIGHT_SKIN_TONE|"\u1F9D4\u1F3FB"|"\uD83E\uDDD4\uD83C\uDFFB"|🧔🏻
+BEARDED_PERSON_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D4\u1F3FC"|"\uD83E\uDDD4\uD83C\uDFFC"|🧔🏼
+BEARDED_PERSON_MEDIUM_SKIN_TONE|"\u1F9D4\u1F3FD"|"\uD83E\uDDD4\uD83C\uDFFD"|🧔🏽
+BEARDED_PERSON_MEDIUM_DARK_SKIN_TONE|"\u1F9D4\u1F3FE"|"\uD83E\uDDD4\uD83C\uDFFE"|🧔🏾
+BEARDED_PERSON_DARK_SKIN_TONE|"\u1F9D4\u1F3FF"|"\uD83E\uDDD4\uD83C\uDFFF"|🧔🏿
+BLOND_HAIRED_PERSON|"\u1F471"|"\uD83D\uDC71"|👱
+BLOND_HAIRED_PERSON_LIGHT_SKIN_TONE|"\u1F471\u1F3FB"|"\uD83D\uDC71\uD83C\uDFFB"|👱🏻
+BLOND_HAIRED_PERSON_MEDIUM_LIGHT_SKIN_TONE|"\u1F471\u1F3FC"|"\uD83D\uDC71\uD83C\uDFFC"|👱🏼
+BLOND_HAIRED_PERSON_MEDIUM_SKIN_TONE|"\u1F471\u1F3FD"|"\uD83D\uDC71\uD83C\uDFFD"|👱🏽
+BLOND_HAIRED_PERSON_MEDIUM_DARK_SKIN_TONE|"\u1F471\u1F3FE"|"\uD83D\uDC71\uD83C\uDFFE"|👱🏾
+BLOND_HAIRED_PERSON_DARK_SKIN_TONE|"\u1F471\u1F3FF"|"\uD83D\uDC71\uD83C\uDFFF"|👱🏿
+BLOND_HAIRED_MAN|"\u1F471\u200D\u2642\uFE0F"|"\uD83D\uDC71"|👱
+BLOND_HAIRED_MAN_LIGHT_SKIN_TONE|"\u1F471\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC71\uD83C\uDFFB"|👱🏻
+BLOND_HAIRED_MAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F471\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC71\uD83C\uDFFC"|👱🏼
+BLOND_HAIRED_MAN_MEDIUM_SKIN_TONE|"\u1F471\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC71\uD83C\uDFFD"|👱🏽
+BLOND_HAIRED_MAN_MEDIUM_DARK_SKIN_TONE|"\u1F471\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC71\uD83C\uDFFE"|👱🏾
+BLOND_HAIRED_MAN_DARK_SKIN_TONE|"\u1F471\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC71\uD83C\uDFFF"|👱🏿
+BLOND_HAIRED_WOMAN|"\u1F471\u200D\u2640\uFE0F"|"\uD83D\uDC71"|👱
+BLOND_HAIRED_WOMAN_LIGHT_SKIN_TONE|"\u1F471\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC71\uD83C\uDFFB"|👱🏻
+BLOND_HAIRED_WOMAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F471\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC71\uD83C\uDFFC"|👱🏼
+BLOND_HAIRED_WOMAN_MEDIUM_SKIN_TONE|"\u1F471\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC71\uD83C\uDFFD"|👱🏽
+BLOND_HAIRED_WOMAN_MEDIUM_DARK_SKIN_TONE|"\u1F471\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC71\uD83C\uDFFE"|👱🏾
+BLOND_HAIRED_WOMAN_DARK_SKIN_TONE|"\u1F471\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC71\uD83C\uDFFF"|👱🏿
+MAN_RED_HAIRED|"\u1F468\u200D\u1F9B0"|"\uD83D\uDC68\uD83E\uDDB0"|👨🦰
+MAN_RED_HAIRED_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F9B0"|"\uD83D\uDC68\uD83C\uDFFB\uD83E\uDDB0"|👨🏻🦰
+MAN_RED_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F9B0"|"\uD83D\uDC68\uD83C\uDFFC\uD83E\uDDB0"|👨🏼🦰
+MAN_RED_HAIRED_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F9B0"|"\uD83D\uDC68\uD83C\uDFFD\uD83E\uDDB0"|👨🏽🦰
+MAN_RED_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F9B0"|"\uD83D\uDC68\uD83C\uDFFE\uD83E\uDDB0"|👨🏾🦰
+MAN_RED_HAIRED_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F9B0"|"\uD83D\uDC68\uD83C\uDFFF\uD83E\uDDB0"|👨🏿🦰
+WOMAN_RED_HAIRED|"\u1F469\u200D\u1F9B0"|"\uD83D\uDC69\uD83E\uDDB0"|👩🦰
+WOMAN_RED_HAIRED_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F9B0"|"\uD83D\uDC69\uD83C\uDFFB\uD83E\uDDB0"|👩🏻🦰
+WOMAN_RED_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F9B0"|"\uD83D\uDC69\uD83C\uDFFC\uD83E\uDDB0"|👩🏼🦰
+WOMAN_RED_HAIRED_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F9B0"|"\uD83D\uDC69\uD83C\uDFFD\uD83E\uDDB0"|👩🏽🦰
+WOMAN_RED_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F9B0"|"\uD83D\uDC69\uD83C\uDFFE\uD83E\uDDB0"|👩🏾🦰
+WOMAN_RED_HAIRED_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F9B0"|"\uD83D\uDC69\uD83C\uDFFF\uD83E\uDDB0"|👩🏿🦰
+MAN_CURLY_HAIRED|"\u1F468\u200D\u1F9B1"|"\uD83D\uDC68\uD83E\uDDB1"|👨🦱
+MAN_CURLY_HAIRED_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F9B1"|"\uD83D\uDC68\uD83C\uDFFB\uD83E\uDDB1"|👨🏻🦱
+MAN_CURLY_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F9B1"|"\uD83D\uDC68\uD83C\uDFFC\uD83E\uDDB1"|👨🏼🦱
+MAN_CURLY_HAIRED_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F9B1"|"\uD83D\uDC68\uD83C\uDFFD\uD83E\uDDB1"|👨🏽🦱
+MAN_CURLY_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F9B1"|"\uD83D\uDC68\uD83C\uDFFE\uD83E\uDDB1"|👨🏾🦱
+MAN_CURLY_HAIRED_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F9B1"|"\uD83D\uDC68\uD83C\uDFFF\uD83E\uDDB1"|👨🏿🦱
+WOMAN_CURLY_HAIRED|"\u1F469\u200D\u1F9B1"|"\uD83D\uDC69\uD83E\uDDB1"|👩🦱
+WOMAN_CURLY_HAIRED_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F9B1"|"\uD83D\uDC69\uD83C\uDFFB\uD83E\uDDB1"|👩🏻🦱
+WOMAN_CURLY_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F9B1"|"\uD83D\uDC69\uD83C\uDFFC\uD83E\uDDB1"|👩🏼🦱
+WOMAN_CURLY_HAIRED_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F9B1"|"\uD83D\uDC69\uD83C\uDFFD\uD83E\uDDB1"|👩🏽🦱
+WOMAN_CURLY_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F9B1"|"\uD83D\uDC69\uD83C\uDFFE\uD83E\uDDB1"|👩🏾🦱
+WOMAN_CURLY_HAIRED_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F9B1"|"\uD83D\uDC69\uD83C\uDFFF\uD83E\uDDB1"|👩🏿🦱
+MAN_BALD|"\u1F468\u200D\u1F9B2"|"\uD83D\uDC68\uD83E\uDDB2"|👨🦲
+MAN_BALD_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F9B2"|"\uD83D\uDC68\uD83C\uDFFB\uD83E\uDDB2"|👨🏻🦲
+MAN_BALD_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F9B2"|"\uD83D\uDC68\uD83C\uDFFC\uD83E\uDDB2"|👨🏼🦲
+MAN_BALD_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F9B2"|"\uD83D\uDC68\uD83C\uDFFD\uD83E\uDDB2"|👨🏽🦲
+MAN_BALD_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F9B2"|"\uD83D\uDC68\uD83C\uDFFE\uD83E\uDDB2"|👨🏾🦲
+MAN_BALD_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F9B2"|"\uD83D\uDC68\uD83C\uDFFF\uD83E\uDDB2"|👨🏿🦲
+WOMAN_BALD|"\u1F469\u200D\u1F9B2"|"\uD83D\uDC69\uD83E\uDDB2"|👩🦲
+WOMAN_BALD_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F9B2"|"\uD83D\uDC69\uD83C\uDFFB\uD83E\uDDB2"|👩🏻🦲
+WOMAN_BALD_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F9B2"|"\uD83D\uDC69\uD83C\uDFFC\uD83E\uDDB2"|👩🏼🦲
+WOMAN_BALD_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F9B2"|"\uD83D\uDC69\uD83C\uDFFD\uD83E\uDDB2"|👩🏽🦲
+WOMAN_BALD_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F9B2"|"\uD83D\uDC69\uD83C\uDFFE\uD83E\uDDB2"|👩🏾🦲
+WOMAN_BALD_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F9B2"|"\uD83D\uDC69\uD83C\uDFFF\uD83E\uDDB2"|👩🏿🦲
+MAN_WHITE_HAIRED|"\u1F468\u200D\u1F9B3"|"\uD83D\uDC68\uD83E\uDDB3"|👨🦳
+MAN_WHITE_HAIRED_LIGHT_SKIN_TONE|"\u1F468\u1F3FB\u200D\u1F9B3"|"\uD83D\uDC68\uD83C\uDFFB\uD83E\uDDB3"|👨🏻🦳
+MAN_WHITE_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F468\u1F3FC\u200D\u1F9B3"|"\uD83D\uDC68\uD83C\uDFFC\uD83E\uDDB3"|👨🏼🦳
+MAN_WHITE_HAIRED_MEDIUM_SKIN_TONE|"\u1F468\u1F3FD\u200D\u1F9B3"|"\uD83D\uDC68\uD83C\uDFFD\uD83E\uDDB3"|👨🏽🦳
+MAN_WHITE_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F468\u1F3FE\u200D\u1F9B3"|"\uD83D\uDC68\uD83C\uDFFE\uD83E\uDDB3"|👨🏾🦳
+MAN_WHITE_HAIRED_DARK_SKIN_TONE|"\u1F468\u1F3FF\u200D\u1F9B3"|"\uD83D\uDC68\uD83C\uDFFF\uD83E\uDDB3"|👨🏿🦳
+WOMAN_WHITE_HAIRED|"\u1F469\u200D\u1F9B3"|"\uD83D\uDC69\uD83E\uDDB3"|👩🦳
+WOMAN_WHITE_HAIRED_LIGHT_SKIN_TONE|"\u1F469\u1F3FB\u200D\u1F9B3"|"\uD83D\uDC69\uD83C\uDFFB\uD83E\uDDB3"|👩🏻🦳
+WOMAN_WHITE_HAIRED_MEDIUM_LIGHT_SKIN_TONE|"\u1F469\u1F3FC\u200D\u1F9B3"|"\uD83D\uDC69\uD83C\uDFFC\uD83E\uDDB3"|👩🏼🦳
+WOMAN_WHITE_HAIRED_MEDIUM_SKIN_TONE|"\u1F469\u1F3FD\u200D\u1F9B3"|"\uD83D\uDC69\uD83C\uDFFD\uD83E\uDDB3"|👩🏽🦳
+WOMAN_WHITE_HAIRED_MEDIUM_DARK_SKIN_TONE|"\u1F469\u1F3FE\u200D\u1F9B3"|"\uD83D\uDC69\uD83C\uDFFE\uD83E\uDDB3"|👩🏾🦳
+WOMAN_WHITE_HAIRED_DARK_SKIN_TONE|"\u1F469\u1F3FF\u200D\u1F9B3"|"\uD83D\uDC69\uD83C\uDFFF\uD83E\uDDB3"|👩🏿🦳
+MAN_IN_TUXEDO|"\u1F935"|"\uD83E\uDD35"|🤵
+MAN_IN_TUXEDO_LIGHT_SKIN_TONE|"\u1F935\u1F3FB"|"\uD83E\uDD35\uD83C\uDFFB"|🤵🏻
+MAN_IN_TUXEDO_MEDIUM_LIGHT_SKIN_TONE|"\u1F935\u1F3FC"|"\uD83E\uDD35\uD83C\uDFFC"|🤵🏼
+MAN_IN_TUXEDO_MEDIUM_SKIN_TONE|"\u1F935\u1F3FD"|"\uD83E\uDD35\uD83C\uDFFD"|🤵🏽
+MAN_IN_TUXEDO_MEDIUM_DARK_SKIN_TONE|"\u1F935\u1F3FE"|"\uD83E\uDD35\uD83C\uDFFE"|🤵🏾
+MAN_IN_TUXEDO_DARK_SKIN_TONE|"\u1F935\u1F3FF"|"\uD83E\uDD35\uD83C\uDFFF"|🤵🏿
+BRIDE_WITH_VEIL|"\u1F470"|"\uD83D\uDC70"|👰
+BRIDE_WITH_VEIL_LIGHT_SKIN_TONE|"\u1F470\u1F3FB"|"\uD83D\uDC70\uD83C\uDFFB"|👰🏻
+BRIDE_WITH_VEIL_MEDIUM_LIGHT_SKIN_TONE|"\u1F470\u1F3FC"|"\uD83D\uDC70\uD83C\uDFFC"|👰🏼
+BRIDE_WITH_VEIL_MEDIUM_SKIN_TONE|"\u1F470\u1F3FD"|"\uD83D\uDC70\uD83C\uDFFD"|👰🏽
+BRIDE_WITH_VEIL_MEDIUM_DARK_SKIN_TONE|"\u1F470\u1F3FE"|"\uD83D\uDC70\uD83C\uDFFE"|👰🏾
+BRIDE_WITH_VEIL_DARK_SKIN_TONE|"\u1F470\u1F3FF"|"\uD83D\uDC70\uD83C\uDFFF"|👰🏿
+PREGNANT_WOMAN|"\u1F930"|"\uD83E\uDD30"|🤰
+PREGNANT_WOMAN_LIGHT_SKIN_TONE|"\u1F930\u1F3FB"|"\uD83E\uDD30\uD83C\uDFFB"|🤰🏻
+PREGNANT_WOMAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F930\u1F3FC"|"\uD83E\uDD30\uD83C\uDFFC"|🤰🏼
+PREGNANT_WOMAN_MEDIUM_SKIN_TONE|"\u1F930\u1F3FD"|"\uD83E\uDD30\uD83C\uDFFD"|🤰🏽
+PREGNANT_WOMAN_MEDIUM_DARK_SKIN_TONE|"\u1F930\u1F3FE"|"\uD83E\uDD30\uD83C\uDFFE"|🤰🏾
+PREGNANT_WOMAN_DARK_SKIN_TONE|"\u1F930\u1F3FF"|"\uD83E\uDD30\uD83C\uDFFF"|🤰🏿
+BREAST_FEEDING|"\u1F931"|"\uD83E\uDD31"|🤱
+BREAST_FEEDING_LIGHT_SKIN_TONE|"\u1F931\u1F3FB"|"\uD83E\uDD31\uD83C\uDFFB"|🤱🏻
+BREAST_FEEDING_MEDIUM_LIGHT_SKIN_TONE|"\u1F931\u1F3FC"|"\uD83E\uDD31\uD83C\uDFFC"|🤱🏼
+BREAST_FEEDING_MEDIUM_SKIN_TONE|"\u1F931\u1F3FD"|"\uD83E\uDD31\uD83C\uDFFD"|🤱🏽
+BREAST_FEEDING_MEDIUM_DARK_SKIN_TONE|"\u1F931\u1F3FE"|"\uD83E\uDD31\uD83C\uDFFE"|🤱🏾
+BREAST_FEEDING_DARK_SKIN_TONE|"\u1F931\u1F3FF"|"\uD83E\uDD31\uD83C\uDFFF"|🤱🏿
+BABY_ANGEL|"\u1F47C"|"\uD83D\uDC7C"|👼
+BABY_ANGEL_LIGHT_SKIN_TONE|"\u1F47C\u1F3FB"|"\uD83D\uDC7C\uD83C\uDFFB"|👼🏻
+BABY_ANGEL_MEDIUM_LIGHT_SKIN_TONE|"\u1F47C\u1F3FC"|"\uD83D\uDC7C\uD83C\uDFFC"|👼🏼
+BABY_ANGEL_MEDIUM_SKIN_TONE|"\u1F47C\u1F3FD"|"\uD83D\uDC7C\uD83C\uDFFD"|👼🏽
+BABY_ANGEL_MEDIUM_DARK_SKIN_TONE|"\u1F47C\u1F3FE"|"\uD83D\uDC7C\uD83C\uDFFE"|👼🏾
+BABY_ANGEL_DARK_SKIN_TONE|"\u1F47C\u1F3FF"|"\uD83D\uDC7C\uD83C\uDFFF"|👼🏿
+SANTA_CLAUS|"\u1F385"|"\uD83C\uDF85"|🎅
+SANTA_CLAUS_LIGHT_SKIN_TONE|"\u1F385\u1F3FB"|"\uD83C\uDF85\uD83C\uDFFB"|🎅🏻
+SANTA_CLAUS_MEDIUM_LIGHT_SKIN_TONE|"\u1F385\u1F3FC"|"\uD83C\uDF85\uD83C\uDFFC"|🎅🏼
+SANTA_CLAUS_MEDIUM_SKIN_TONE|"\u1F385\u1F3FD"|"\uD83C\uDF85\uD83C\uDFFD"|🎅🏽
+SANTA_CLAUS_MEDIUM_DARK_SKIN_TONE|"\u1F385\u1F3FE"|"\uD83C\uDF85\uD83C\uDFFE"|🎅🏾
+SANTA_CLAUS_DARK_SKIN_TONE|"\u1F385\u1F3FF"|"\uD83C\uDF85\uD83C\uDFFF"|🎅🏿
+MRS_CLAUS|"\u1F936"|"\uD83E\uDD36"|🤶
+MRS_CLAUS_LIGHT_SKIN_TONE|"\u1F936\u1F3FB"|"\uD83E\uDD36\uD83C\uDFFB"|🤶🏻
+MRS_CLAUS_MEDIUM_LIGHT_SKIN_TONE|"\u1F936\u1F3FC"|"\uD83E\uDD36\uD83C\uDFFC"|🤶🏼
+MRS_CLAUS_MEDIUM_SKIN_TONE|"\u1F936\u1F3FD"|"\uD83E\uDD36\uD83C\uDFFD"|🤶🏽
+MRS_CLAUS_MEDIUM_DARK_SKIN_TONE|"\u1F936\u1F3FE"|"\uD83E\uDD36\uD83C\uDFFE"|🤶🏾
+MRS_CLAUS_DARK_SKIN_TONE|"\u1F936\u1F3FF"|"\uD83E\uDD36\uD83C\uDFFF"|🤶🏿
+SUPERHERO|"\u1F9B8"|"\uD83E\uDDB8"|🦸
+SUPERHERO_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FB"|"\uD83E\uDDB8\uD83C\uDFFB"|🦸🏻
+SUPERHERO_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FC"|"\uD83E\uDDB8\uD83C\uDFFC"|🦸🏼
+SUPERHERO_MEDIUM_SKIN_TONE|"\u1F9B8\u1F3FD"|"\uD83E\uDDB8\uD83C\uDFFD"|🦸🏽
+SUPERHERO_MEDIUM_DARK_SKIN_TONE|"\u1F9B8\u1F3FE"|"\uD83E\uDDB8\uD83C\uDFFE"|🦸🏾
+SUPERHERO_DARK_SKIN_TONE|"\u1F9B8\u1F3FF"|"\uD83E\uDDB8\uD83C\uDFFF"|🦸🏿
+WOMAN_SUPERHERO|"\u1F9B8\u200D\u2640\uFE0F"|"\uD83E\uDDB8"|🦸
+WOMAN_SUPERHERO_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFB"|🦸🏻
+WOMAN_SUPERHERO_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFC"|🦸🏼
+WOMAN_SUPERHERO_MEDIUM_SKIN_TONE|"\u1F9B8\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFD"|🦸🏽
+WOMAN_SUPERHERO_MEDIUM_DARK_SKIN_TONE|"\u1F9B8\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFE"|🦸🏾
+WOMAN_SUPERHERO_DARK_SKIN_TONE|"\u1F9B8\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFF"|🦸🏿
+MAN_SUPERHERO|"\u1F9B8\u200D\u2642\uFE0F"|"\uD83E\uDDB8"|🦸
+MAN_SUPERHERO_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFB"|🦸🏻
+MAN_SUPERHERO_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B8\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFC"|🦸🏼
+MAN_SUPERHERO_MEDIUM_SKIN_TONE|"\u1F9B8\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFD"|🦸🏽
+MAN_SUPERHERO_MEDIUM_DARK_SKIN_TONE|"\u1F9B8\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFE"|🦸🏾
+MAN_SUPERHERO_DARK_SKIN_TONE|"\u1F9B8\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDB8\uD83C\uDFFF"|🦸🏿
+SUPERVILLAIN|"\u1F9B9"|"\uD83E\uDDB9"|🦹
+SUPERVILLAIN_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FB"|"\uD83E\uDDB9\uD83C\uDFFB"|🦹🏻
+SUPERVILLAIN_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FC"|"\uD83E\uDDB9\uD83C\uDFFC"|🦹🏼
+SUPERVILLAIN_MEDIUM_SKIN_TONE|"\u1F9B9\u1F3FD"|"\uD83E\uDDB9\uD83C\uDFFD"|🦹🏽
+SUPERVILLAIN_MEDIUM_DARK_SKIN_TONE|"\u1F9B9\u1F3FE"|"\uD83E\uDDB9\uD83C\uDFFE"|🦹🏾
+SUPERVILLAIN_DARK_SKIN_TONE|"\u1F9B9\u1F3FF"|"\uD83E\uDDB9\uD83C\uDFFF"|🦹🏿
+WOMAN_SUPERVILLAIN|"\u1F9B9\u200D\u2640\uFE0F"|"\uD83E\uDDB9"|🦹
+WOMAN_SUPERVILLAIN_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFB"|🦹🏻
+WOMAN_SUPERVILLAIN_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFC"|🦹🏼
+WOMAN_SUPERVILLAIN_MEDIUM_SKIN_TONE|"\u1F9B9\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFD"|🦹🏽
+WOMAN_SUPERVILLAIN_MEDIUM_DARK_SKIN_TONE|"\u1F9B9\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFE"|🦹🏾
+WOMAN_SUPERVILLAIN_DARK_SKIN_TONE|"\u1F9B9\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFF"|🦹🏿
+MAN_SUPERVILLAIN|"\u1F9B9\u200D\u2642\uFE0F"|"\uD83E\uDDB9"|🦹
+MAN_SUPERVILLAIN_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFB"|🦹🏻
+MAN_SUPERVILLAIN_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B9\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFC"|🦹🏼
+MAN_SUPERVILLAIN_MEDIUM_SKIN_TONE|"\u1F9B9\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFD"|🦹🏽
+MAN_SUPERVILLAIN_MEDIUM_DARK_SKIN_TONE|"\u1F9B9\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFE"|🦹🏾
+MAN_SUPERVILLAIN_DARK_SKIN_TONE|"\u1F9B9\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDB9\uD83C\uDFFF"|🦹🏿
+MAGE|"\u1F9D9"|"\uD83E\uDDD9"|🧙
+MAGE_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FB"|"\uD83E\uDDD9\uD83C\uDFFB"|🧙🏻
+MAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FC"|"\uD83E\uDDD9\uD83C\uDFFC"|🧙🏼
+MAGE_MEDIUM_SKIN_TONE|"\u1F9D9\u1F3FD"|"\uD83E\uDDD9\uD83C\uDFFD"|🧙🏽
+MAGE_MEDIUM_DARK_SKIN_TONE|"\u1F9D9\u1F3FE"|"\uD83E\uDDD9\uD83C\uDFFE"|🧙🏾
+MAGE_DARK_SKIN_TONE|"\u1F9D9\u1F3FF"|"\uD83E\uDDD9\uD83C\uDFFF"|🧙🏿
+WOMAN_MAGE|"\u1F9D9\u200D\u2640\uFE0F"|"\uD83E\uDDD9"|🧙
+WOMAN_MAGE_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFB"|🧙🏻
+WOMAN_MAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFC"|🧙🏼
+WOMAN_MAGE_MEDIUM_SKIN_TONE|"\u1F9D9\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFD"|🧙🏽
+WOMAN_MAGE_MEDIUM_DARK_SKIN_TONE|"\u1F9D9\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFE"|🧙🏾
+WOMAN_MAGE_DARK_SKIN_TONE|"\u1F9D9\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFF"|🧙🏿
+MAN_MAGE|"\u1F9D9\u200D\u2642\uFE0F"|"\uD83E\uDDD9"|🧙
+MAN_MAGE_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFB"|🧙🏻
+MAN_MAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D9\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFC"|🧙🏼
+MAN_MAGE_MEDIUM_SKIN_TONE|"\u1F9D9\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFD"|🧙🏽
+MAN_MAGE_MEDIUM_DARK_SKIN_TONE|"\u1F9D9\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFE"|🧙🏾
+MAN_MAGE_DARK_SKIN_TONE|"\u1F9D9\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDD9\uD83C\uDFFF"|🧙🏿
+FAIRY|"\u1F9DA"|"\uD83E\uDDDA"|🧚
+FAIRY_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FB"|"\uD83E\uDDDA\uD83C\uDFFB"|🧚🏻
+FAIRY_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FC"|"\uD83E\uDDDA\uD83C\uDFFC"|🧚🏼
+FAIRY_MEDIUM_SKIN_TONE|"\u1F9DA\u1F3FD"|"\uD83E\uDDDA\uD83C\uDFFD"|🧚🏽
+FAIRY_MEDIUM_DARK_SKIN_TONE|"\u1F9DA\u1F3FE"|"\uD83E\uDDDA\uD83C\uDFFE"|🧚🏾
+FAIRY_DARK_SKIN_TONE|"\u1F9DA\u1F3FF"|"\uD83E\uDDDA\uD83C\uDFFF"|🧚🏿
+WOMAN_FAIRY|"\u1F9DA\u200D\u2640\uFE0F"|"\uD83E\uDDDA"|🧚
+WOMAN_FAIRY_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFB"|🧚🏻
+WOMAN_FAIRY_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFC"|🧚🏼
+WOMAN_FAIRY_MEDIUM_SKIN_TONE|"\u1F9DA\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFD"|🧚🏽
+WOMAN_FAIRY_MEDIUM_DARK_SKIN_TONE|"\u1F9DA\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFE"|🧚🏾
+WOMAN_FAIRY_DARK_SKIN_TONE|"\u1F9DA\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFF"|🧚🏿
+MAN_FAIRY|"\u1F9DA\u200D\u2642\uFE0F"|"\uD83E\uDDDA"|🧚
+MAN_FAIRY_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFB"|🧚🏻
+MAN_FAIRY_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DA\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFC"|🧚🏼
+MAN_FAIRY_MEDIUM_SKIN_TONE|"\u1F9DA\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFD"|🧚🏽
+MAN_FAIRY_MEDIUM_DARK_SKIN_TONE|"\u1F9DA\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFE"|🧚🏾
+MAN_FAIRY_DARK_SKIN_TONE|"\u1F9DA\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDDA\uD83C\uDFFF"|🧚🏿
+VAMPIRE|"\u1F9DB"|"\uD83E\uDDDB"|🧛
+VAMPIRE_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FB"|"\uD83E\uDDDB\uD83C\uDFFB"|🧛🏻
+VAMPIRE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FC"|"\uD83E\uDDDB\uD83C\uDFFC"|🧛🏼
+VAMPIRE_MEDIUM_SKIN_TONE|"\u1F9DB\u1F3FD"|"\uD83E\uDDDB\uD83C\uDFFD"|🧛🏽
+VAMPIRE_MEDIUM_DARK_SKIN_TONE|"\u1F9DB\u1F3FE"|"\uD83E\uDDDB\uD83C\uDFFE"|🧛🏾
+VAMPIRE_DARK_SKIN_TONE|"\u1F9DB\u1F3FF"|"\uD83E\uDDDB\uD83C\uDFFF"|🧛🏿
+WOMAN_VAMPIRE|"\u1F9DB\u200D\u2640\uFE0F"|"\uD83E\uDDDB"|🧛
+WOMAN_VAMPIRE_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFB"|🧛🏻
+WOMAN_VAMPIRE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFC"|🧛🏼
+WOMAN_VAMPIRE_MEDIUM_SKIN_TONE|"\u1F9DB\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFD"|🧛🏽
+WOMAN_VAMPIRE_MEDIUM_DARK_SKIN_TONE|"\u1F9DB\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFE"|🧛🏾
+WOMAN_VAMPIRE_DARK_SKIN_TONE|"\u1F9DB\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFF"|🧛🏿
+MAN_VAMPIRE|"\u1F9DB\u200D\u2642\uFE0F"|"\uD83E\uDDDB"|🧛
+MAN_VAMPIRE_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFB"|🧛🏻
+MAN_VAMPIRE_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DB\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFC"|🧛🏼
+MAN_VAMPIRE_MEDIUM_SKIN_TONE|"\u1F9DB\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFD"|🧛🏽
+MAN_VAMPIRE_MEDIUM_DARK_SKIN_TONE|"\u1F9DB\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFE"|🧛🏾
+MAN_VAMPIRE_DARK_SKIN_TONE|"\u1F9DB\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDDB\uD83C\uDFFF"|🧛🏿
+MERPERSON|"\u1F9DC"|"\uD83E\uDDDC"|🧜
+MERPERSON_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FB"|"\uD83E\uDDDC\uD83C\uDFFB"|🧜🏻
+MERPERSON_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FC"|"\uD83E\uDDDC\uD83C\uDFFC"|🧜🏼
+MERPERSON_MEDIUM_SKIN_TONE|"\u1F9DC\u1F3FD"|"\uD83E\uDDDC\uD83C\uDFFD"|🧜🏽
+MERPERSON_MEDIUM_DARK_SKIN_TONE|"\u1F9DC\u1F3FE"|"\uD83E\uDDDC\uD83C\uDFFE"|🧜🏾
+MERPERSON_DARK_SKIN_TONE|"\u1F9DC\u1F3FF"|"\uD83E\uDDDC\uD83C\uDFFF"|🧜🏿
+MERMAID|"\u1F9DC\u200D\u2640\uFE0F"|"\uD83E\uDDDC"|🧜
+MERMAID_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFB"|🧜🏻
+MERMAID_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFC"|🧜🏼
+MERMAID_MEDIUM_SKIN_TONE|"\u1F9DC\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFD"|🧜🏽
+MERMAID_MEDIUM_DARK_SKIN_TONE|"\u1F9DC\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFE"|🧜🏾
+MERMAID_DARK_SKIN_TONE|"\u1F9DC\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFF"|🧜🏿
+MERMAN|"\u1F9DC\u200D\u2642\uFE0F"|"\uD83E\uDDDC"|🧜
+MERMAN_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFB"|🧜🏻
+MERMAN_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DC\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFC"|🧜🏼
+MERMAN_MEDIUM_SKIN_TONE|"\u1F9DC\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFD"|🧜🏽
+MERMAN_MEDIUM_DARK_SKIN_TONE|"\u1F9DC\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFE"|🧜🏾
+MERMAN_DARK_SKIN_TONE|"\u1F9DC\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDDC\uD83C\uDFFF"|🧜🏿
+ELF|"\u1F9DD"|"\uD83E\uDDDD"|🧝
+ELF_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FB"|"\uD83E\uDDDD\uD83C\uDFFB"|🧝🏻
+ELF_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FC"|"\uD83E\uDDDD\uD83C\uDFFC"|🧝🏼
+ELF_MEDIUM_SKIN_TONE|"\u1F9DD\u1F3FD"|"\uD83E\uDDDD\uD83C\uDFFD"|🧝🏽
+ELF_MEDIUM_DARK_SKIN_TONE|"\u1F9DD\u1F3FE"|"\uD83E\uDDDD\uD83C\uDFFE"|🧝🏾
+ELF_DARK_SKIN_TONE|"\u1F9DD\u1F3FF"|"\uD83E\uDDDD\uD83C\uDFFF"|🧝🏿
+WOMAN_ELF|"\u1F9DD\u200D\u2640\uFE0F"|"\uD83E\uDDDD"|🧝
+WOMAN_ELF_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFB"|🧝🏻
+WOMAN_ELF_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFC"|🧝🏼
+WOMAN_ELF_MEDIUM_SKIN_TONE|"\u1F9DD\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFD"|🧝🏽
+WOMAN_ELF_MEDIUM_DARK_SKIN_TONE|"\u1F9DD\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFE"|🧝🏾
+WOMAN_ELF_DARK_SKIN_TONE|"\u1F9DD\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFF"|🧝🏿
+MAN_ELF|"\u1F9DD\u200D\u2642\uFE0F"|"\uD83E\uDDDD"|🧝
+MAN_ELF_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFB"|🧝🏻
+MAN_ELF_MEDIUM_LIGHT_SKIN_TONE|"\u1F9DD\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFC"|🧝🏼
+MAN_ELF_MEDIUM_SKIN_TONE|"\u1F9DD\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFD"|🧝🏽
+MAN_ELF_MEDIUM_DARK_SKIN_TONE|"\u1F9DD\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFE"|🧝🏾
+MAN_ELF_DARK_SKIN_TONE|"\u1F9DD\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDDD\uD83C\uDFFF"|🧝🏿
+GENIE|"\u1F9DE"|"\uD83E\uDDDE"|🧞
+WOMAN_GENIE|"\u1F9DE\u200D\u2640\uFE0F"|"\uD83E\uDDDE"|🧞
+MAN_GENIE|"\u1F9DE\u200D\u2642\uFE0F"|"\uD83E\uDDDE"|🧞
+ZOMBIE|"\u1F9DF"|"\uD83E\uDDDF"|🧟
+WOMAN_ZOMBIE|"\u1F9DF\u200D\u2640\uFE0F"|"\uD83E\uDDDF"|🧟
+MAN_ZOMBIE|"\u1F9DF\u200D\u2642\uFE0F"|"\uD83E\uDDDF"|🧟
+PERSON_FROWNING|"\u1F64D"|"\uD83D\uDE4D"|🙍
+PERSON_FROWNING_LIGHT_SKIN_TONE|"\u1F64D\u1F3FB"|"\uD83D\uDE4D\uD83C\uDFFB"|🙍🏻
+PERSON_FROWNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64D\u1F3FC"|"\uD83D\uDE4D\uD83C\uDFFC"|🙍🏼
+PERSON_FROWNING_MEDIUM_SKIN_TONE|"\u1F64D\u1F3FD"|"\uD83D\uDE4D\uD83C\uDFFD"|🙍🏽
+PERSON_FROWNING_MEDIUM_DARK_SKIN_TONE|"\u1F64D\u1F3FE"|"\uD83D\uDE4D\uD83C\uDFFE"|🙍🏾
+PERSON_FROWNING_DARK_SKIN_TONE|"\u1F64D\u1F3FF"|"\uD83D\uDE4D\uD83C\uDFFF"|🙍🏿
+MAN_FROWNING|"\u1F64D\u200D\u2642\uFE0F"|"\uD83D\uDE4D"|🙍
+MAN_FROWNING_LIGHT_SKIN_TONE|"\u1F64D\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFB"|🙍🏻
+MAN_FROWNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64D\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFC"|🙍🏼
+MAN_FROWNING_MEDIUM_SKIN_TONE|"\u1F64D\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFD"|🙍🏽
+MAN_FROWNING_MEDIUM_DARK_SKIN_TONE|"\u1F64D\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFE"|🙍🏾
+MAN_FROWNING_DARK_SKIN_TONE|"\u1F64D\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFF"|🙍🏿
+WOMAN_FROWNING|"\u1F64D\u200D\u2640\uFE0F"|"\uD83D\uDE4D"|🙍
+WOMAN_FROWNING_LIGHT_SKIN_TONE|"\u1F64D\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFB"|🙍🏻
+WOMAN_FROWNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64D\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFC"|🙍🏼
+WOMAN_FROWNING_MEDIUM_SKIN_TONE|"\u1F64D\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFD"|🙍🏽
+WOMAN_FROWNING_MEDIUM_DARK_SKIN_TONE|"\u1F64D\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFE"|🙍🏾
+WOMAN_FROWNING_DARK_SKIN_TONE|"\u1F64D\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE4D\uD83C\uDFFF"|🙍🏿
+PERSON_POUTING|"\u1F64E"|"\uD83D\uDE4E"|🙎
+PERSON_POUTING_LIGHT_SKIN_TONE|"\u1F64E\u1F3FB"|"\uD83D\uDE4E\uD83C\uDFFB"|🙎🏻
+PERSON_POUTING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64E\u1F3FC"|"\uD83D\uDE4E\uD83C\uDFFC"|🙎🏼
+PERSON_POUTING_MEDIUM_SKIN_TONE|"\u1F64E\u1F3FD"|"\uD83D\uDE4E\uD83C\uDFFD"|🙎🏽
+PERSON_POUTING_MEDIUM_DARK_SKIN_TONE|"\u1F64E\u1F3FE"|"\uD83D\uDE4E\uD83C\uDFFE"|🙎🏾
+PERSON_POUTING_DARK_SKIN_TONE|"\u1F64E\u1F3FF"|"\uD83D\uDE4E\uD83C\uDFFF"|🙎🏿
+MAN_POUTING|"\u1F64E\u200D\u2642\uFE0F"|"\uD83D\uDE4E"|🙎
+MAN_POUTING_LIGHT_SKIN_TONE|"\u1F64E\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFB"|🙎🏻
+MAN_POUTING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64E\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFC"|🙎🏼
+MAN_POUTING_MEDIUM_SKIN_TONE|"\u1F64E\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFD"|🙎🏽
+MAN_POUTING_MEDIUM_DARK_SKIN_TONE|"\u1F64E\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFE"|🙎🏾
+MAN_POUTING_DARK_SKIN_TONE|"\u1F64E\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFF"|🙎🏿
+WOMAN_POUTING|"\u1F64E\u200D\u2640\uFE0F"|"\uD83D\uDE4E"|🙎
+WOMAN_POUTING_LIGHT_SKIN_TONE|"\u1F64E\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFB"|🙎🏻
+WOMAN_POUTING_MEDIUM_LIGHT_SKIN_TONE|"\u1F64E\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFC"|🙎🏼
+WOMAN_POUTING_MEDIUM_SKIN_TONE|"\u1F64E\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFD"|🙎🏽
+WOMAN_POUTING_MEDIUM_DARK_SKIN_TONE|"\u1F64E\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFE"|🙎🏾
+WOMAN_POUTING_DARK_SKIN_TONE|"\u1F64E\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE4E\uD83C\uDFFF"|🙎🏿
+PERSON_GESTURING_NO|"\u1F645"|"\uD83D\uDE45"|🙅
+PERSON_GESTURING_NO_LIGHT_SKIN_TONE|"\u1F645\u1F3FB"|"\uD83D\uDE45\uD83C\uDFFB"|🙅🏻
+PERSON_GESTURING_NO_MEDIUM_LIGHT_SKIN_TONE|"\u1F645\u1F3FC"|"\uD83D\uDE45\uD83C\uDFFC"|🙅🏼
+PERSON_GESTURING_NO_MEDIUM_SKIN_TONE|"\u1F645\u1F3FD"|"\uD83D\uDE45\uD83C\uDFFD"|🙅🏽
+PERSON_GESTURING_NO_MEDIUM_DARK_SKIN_TONE|"\u1F645\u1F3FE"|"\uD83D\uDE45\uD83C\uDFFE"|🙅🏾
+PERSON_GESTURING_NO_DARK_SKIN_TONE|"\u1F645\u1F3FF"|"\uD83D\uDE45\uD83C\uDFFF"|🙅🏿
+MAN_GESTURING_NO|"\u1F645\u200D\u2642\uFE0F"|"\uD83D\uDE45"|🙅
+MAN_GESTURING_NO_LIGHT_SKIN_TONE|"\u1F645\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE45\uD83C\uDFFB"|🙅🏻
+MAN_GESTURING_NO_MEDIUM_LIGHT_SKIN_TONE|"\u1F645\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE45\uD83C\uDFFC"|🙅🏼
+MAN_GESTURING_NO_MEDIUM_SKIN_TONE|"\u1F645\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE45\uD83C\uDFFD"|🙅🏽
+MAN_GESTURING_NO_MEDIUM_DARK_SKIN_TONE|"\u1F645\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE45\uD83C\uDFFE"|🙅🏾
+MAN_GESTURING_NO_DARK_SKIN_TONE|"\u1F645\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE45\uD83C\uDFFF"|🙅🏿
+WOMAN_GESTURING_NO|"\u1F645\u200D\u2640\uFE0F"|"\uD83D\uDE45"|🙅
+WOMAN_GESTURING_NO_LIGHT_SKIN_TONE|"\u1F645\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE45\uD83C\uDFFB"|🙅🏻
+WOMAN_GESTURING_NO_MEDIUM_LIGHT_SKIN_TONE|"\u1F645\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE45\uD83C\uDFFC"|🙅🏼
+WOMAN_GESTURING_NO_MEDIUM_SKIN_TONE|"\u1F645\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE45\uD83C\uDFFD"|🙅🏽
+WOMAN_GESTURING_NO_MEDIUM_DARK_SKIN_TONE|"\u1F645\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE45\uD83C\uDFFE"|🙅🏾
+WOMAN_GESTURING_NO_DARK_SKIN_TONE|"\u1F645\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE45\uD83C\uDFFF"|🙅🏿
+PERSON_GESTURING_OK|"\u1F646"|"\uD83D\uDE46"|🙆
+PERSON_GESTURING_OK_LIGHT_SKIN_TONE|"\u1F646\u1F3FB"|"\uD83D\uDE46\uD83C\uDFFB"|🙆🏻
+PERSON_GESTURING_OK_MEDIUM_LIGHT_SKIN_TONE|"\u1F646\u1F3FC"|"\uD83D\uDE46\uD83C\uDFFC"|🙆🏼
+PERSON_GESTURING_OK_MEDIUM_SKIN_TONE|"\u1F646\u1F3FD"|"\uD83D\uDE46\uD83C\uDFFD"|🙆🏽
+PERSON_GESTURING_OK_MEDIUM_DARK_SKIN_TONE|"\u1F646\u1F3FE"|"\uD83D\uDE46\uD83C\uDFFE"|🙆🏾
+PERSON_GESTURING_OK_DARK_SKIN_TONE|"\u1F646\u1F3FF"|"\uD83D\uDE46\uD83C\uDFFF"|🙆🏿
+MAN_GESTURING_OK|"\u1F646\u200D\u2642\uFE0F"|"\uD83D\uDE46"|🙆
+MAN_GESTURING_OK_LIGHT_SKIN_TONE|"\u1F646\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE46\uD83C\uDFFB"|🙆🏻
+MAN_GESTURING_OK_MEDIUM_LIGHT_SKIN_TONE|"\u1F646\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE46\uD83C\uDFFC"|🙆🏼
+MAN_GESTURING_OK_MEDIUM_SKIN_TONE|"\u1F646\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE46\uD83C\uDFFD"|🙆🏽
+MAN_GESTURING_OK_MEDIUM_DARK_SKIN_TONE|"\u1F646\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE46\uD83C\uDFFE"|🙆🏾
+MAN_GESTURING_OK_DARK_SKIN_TONE|"\u1F646\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE46\uD83C\uDFFF"|🙆🏿
+WOMAN_GESTURING_OK|"\u1F646\u200D\u2640\uFE0F"|"\uD83D\uDE46"|🙆
+WOMAN_GESTURING_OK_LIGHT_SKIN_TONE|"\u1F646\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE46\uD83C\uDFFB"|🙆🏻
+WOMAN_GESTURING_OK_MEDIUM_LIGHT_SKIN_TONE|"\u1F646\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE46\uD83C\uDFFC"|🙆🏼
+WOMAN_GESTURING_OK_MEDIUM_SKIN_TONE|"\u1F646\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE46\uD83C\uDFFD"|🙆🏽
+WOMAN_GESTURING_OK_MEDIUM_DARK_SKIN_TONE|"\u1F646\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE46\uD83C\uDFFE"|🙆🏾
+WOMAN_GESTURING_OK_DARK_SKIN_TONE|"\u1F646\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE46\uD83C\uDFFF"|🙆🏿
+PERSON_TIPPING_HAND|"\u1F481"|"\uD83D\uDC81"|💁
+PERSON_TIPPING_HAND_LIGHT_SKIN_TONE|"\u1F481\u1F3FB"|"\uD83D\uDC81\uD83C\uDFFB"|💁🏻
+PERSON_TIPPING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F481\u1F3FC"|"\uD83D\uDC81\uD83C\uDFFC"|💁🏼
+PERSON_TIPPING_HAND_MEDIUM_SKIN_TONE|"\u1F481\u1F3FD"|"\uD83D\uDC81\uD83C\uDFFD"|💁🏽
+PERSON_TIPPING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F481\u1F3FE"|"\uD83D\uDC81\uD83C\uDFFE"|💁🏾
+PERSON_TIPPING_HAND_DARK_SKIN_TONE|"\u1F481\u1F3FF"|"\uD83D\uDC81\uD83C\uDFFF"|💁🏿
+MAN_TIPPING_HAND|"\u1F481\u200D\u2642\uFE0F"|"\uD83D\uDC81"|💁
+MAN_TIPPING_HAND_LIGHT_SKIN_TONE|"\u1F481\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC81\uD83C\uDFFB"|💁🏻
+MAN_TIPPING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F481\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC81\uD83C\uDFFC"|💁🏼
+MAN_TIPPING_HAND_MEDIUM_SKIN_TONE|"\u1F481\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC81\uD83C\uDFFD"|💁🏽
+MAN_TIPPING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F481\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC81\uD83C\uDFFE"|💁🏾
+MAN_TIPPING_HAND_DARK_SKIN_TONE|"\u1F481\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC81\uD83C\uDFFF"|💁🏿
+WOMAN_TIPPING_HAND|"\u1F481\u200D\u2640\uFE0F"|"\uD83D\uDC81"|💁
+WOMAN_TIPPING_HAND_LIGHT_SKIN_TONE|"\u1F481\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC81\uD83C\uDFFB"|💁🏻
+WOMAN_TIPPING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F481\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC81\uD83C\uDFFC"|💁🏼
+WOMAN_TIPPING_HAND_MEDIUM_SKIN_TONE|"\u1F481\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC81\uD83C\uDFFD"|💁🏽
+WOMAN_TIPPING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F481\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC81\uD83C\uDFFE"|💁🏾
+WOMAN_TIPPING_HAND_DARK_SKIN_TONE|"\u1F481\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC81\uD83C\uDFFF"|💁🏿
+PERSON_RAISING_HAND|"\u1F64B"|"\uD83D\uDE4B"|🙋
+PERSON_RAISING_HAND_LIGHT_SKIN_TONE|"\u1F64B\u1F3FB"|"\uD83D\uDE4B\uD83C\uDFFB"|🙋🏻
+PERSON_RAISING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F64B\u1F3FC"|"\uD83D\uDE4B\uD83C\uDFFC"|🙋🏼
+PERSON_RAISING_HAND_MEDIUM_SKIN_TONE|"\u1F64B\u1F3FD"|"\uD83D\uDE4B\uD83C\uDFFD"|🙋🏽
+PERSON_RAISING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F64B\u1F3FE"|"\uD83D\uDE4B\uD83C\uDFFE"|🙋🏾
+PERSON_RAISING_HAND_DARK_SKIN_TONE|"\u1F64B\u1F3FF"|"\uD83D\uDE4B\uD83C\uDFFF"|🙋🏿
+MAN_RAISING_HAND|"\u1F64B\u200D\u2642\uFE0F"|"\uD83D\uDE4B"|🙋
+MAN_RAISING_HAND_LIGHT_SKIN_TONE|"\u1F64B\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFB"|🙋🏻
+MAN_RAISING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F64B\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFC"|🙋🏼
+MAN_RAISING_HAND_MEDIUM_SKIN_TONE|"\u1F64B\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFD"|🙋🏽
+MAN_RAISING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F64B\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFE"|🙋🏾
+MAN_RAISING_HAND_DARK_SKIN_TONE|"\u1F64B\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFF"|🙋🏿
+WOMAN_RAISING_HAND|"\u1F64B\u200D\u2640\uFE0F"|"\uD83D\uDE4B"|🙋
+WOMAN_RAISING_HAND_LIGHT_SKIN_TONE|"\u1F64B\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFB"|🙋🏻
+WOMAN_RAISING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F64B\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFC"|🙋🏼
+WOMAN_RAISING_HAND_MEDIUM_SKIN_TONE|"\u1F64B\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFD"|🙋🏽
+WOMAN_RAISING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F64B\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFE"|🙋🏾
+WOMAN_RAISING_HAND_DARK_SKIN_TONE|"\u1F64B\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE4B\uD83C\uDFFF"|🙋🏿
+PERSON_BOWING|"\u1F647"|"\uD83D\uDE47"|🙇
+PERSON_BOWING_LIGHT_SKIN_TONE|"\u1F647\u1F3FB"|"\uD83D\uDE47\uD83C\uDFFB"|🙇🏻
+PERSON_BOWING_MEDIUM_LIGHT_SKIN_TONE|"\u1F647\u1F3FC"|"\uD83D\uDE47\uD83C\uDFFC"|🙇🏼
+PERSON_BOWING_MEDIUM_SKIN_TONE|"\u1F647\u1F3FD"|"\uD83D\uDE47\uD83C\uDFFD"|🙇🏽
+PERSON_BOWING_MEDIUM_DARK_SKIN_TONE|"\u1F647\u1F3FE"|"\uD83D\uDE47\uD83C\uDFFE"|🙇🏾
+PERSON_BOWING_DARK_SKIN_TONE|"\u1F647\u1F3FF"|"\uD83D\uDE47\uD83C\uDFFF"|🙇🏿
+MAN_BOWING|"\u1F647\u200D\u2642\uFE0F"|"\uD83D\uDE47"|🙇
+MAN_BOWING_LIGHT_SKIN_TONE|"\u1F647\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDE47\uD83C\uDFFB"|🙇🏻
+MAN_BOWING_MEDIUM_LIGHT_SKIN_TONE|"\u1F647\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDE47\uD83C\uDFFC"|🙇🏼
+MAN_BOWING_MEDIUM_SKIN_TONE|"\u1F647\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDE47\uD83C\uDFFD"|🙇🏽
+MAN_BOWING_MEDIUM_DARK_SKIN_TONE|"\u1F647\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDE47\uD83C\uDFFE"|🙇🏾
+MAN_BOWING_DARK_SKIN_TONE|"\u1F647\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDE47\uD83C\uDFFF"|🙇🏿
+WOMAN_BOWING|"\u1F647\u200D\u2640\uFE0F"|"\uD83D\uDE47"|🙇
+WOMAN_BOWING_LIGHT_SKIN_TONE|"\u1F647\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDE47\uD83C\uDFFB"|🙇🏻
+WOMAN_BOWING_MEDIUM_LIGHT_SKIN_TONE|"\u1F647\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDE47\uD83C\uDFFC"|🙇🏼
+WOMAN_BOWING_MEDIUM_SKIN_TONE|"\u1F647\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDE47\uD83C\uDFFD"|🙇🏽
+WOMAN_BOWING_MEDIUM_DARK_SKIN_TONE|"\u1F647\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDE47\uD83C\uDFFE"|🙇🏾
+WOMAN_BOWING_DARK_SKIN_TONE|"\u1F647\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDE47\uD83C\uDFFF"|🙇🏿
+PERSON_FACEPALMING|"\u1F926"|"\uD83E\uDD26"|🤦
+PERSON_FACEPALMING_LIGHT_SKIN_TONE|"\u1F926\u1F3FB"|"\uD83E\uDD26\uD83C\uDFFB"|🤦🏻
+PERSON_FACEPALMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F926\u1F3FC"|"\uD83E\uDD26\uD83C\uDFFC"|🤦🏼
+PERSON_FACEPALMING_MEDIUM_SKIN_TONE|"\u1F926\u1F3FD"|"\uD83E\uDD26\uD83C\uDFFD"|🤦🏽
+PERSON_FACEPALMING_MEDIUM_DARK_SKIN_TONE|"\u1F926\u1F3FE"|"\uD83E\uDD26\uD83C\uDFFE"|🤦🏾
+PERSON_FACEPALMING_DARK_SKIN_TONE|"\u1F926\u1F3FF"|"\uD83E\uDD26\uD83C\uDFFF"|🤦🏿
+MAN_FACEPALMING|"\u1F926\u200D\u2642\uFE0F"|"\uD83E\uDD26"|🤦
+MAN_FACEPALMING_LIGHT_SKIN_TONE|"\u1F926\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD26\uD83C\uDFFB"|🤦🏻
+MAN_FACEPALMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F926\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD26\uD83C\uDFFC"|🤦🏼
+MAN_FACEPALMING_MEDIUM_SKIN_TONE|"\u1F926\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD26\uD83C\uDFFD"|🤦🏽
+MAN_FACEPALMING_MEDIUM_DARK_SKIN_TONE|"\u1F926\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD26\uD83C\uDFFE"|🤦🏾
+MAN_FACEPALMING_DARK_SKIN_TONE|"\u1F926\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD26\uD83C\uDFFF"|🤦🏿
+WOMAN_FACEPALMING|"\u1F926\u200D\u2640\uFE0F"|"\uD83E\uDD26"|🤦
+WOMAN_FACEPALMING_LIGHT_SKIN_TONE|"\u1F926\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD26\uD83C\uDFFB"|🤦🏻
+WOMAN_FACEPALMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F926\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD26\uD83C\uDFFC"|🤦🏼
+WOMAN_FACEPALMING_MEDIUM_SKIN_TONE|"\u1F926\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD26\uD83C\uDFFD"|🤦🏽
+WOMAN_FACEPALMING_MEDIUM_DARK_SKIN_TONE|"\u1F926\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD26\uD83C\uDFFE"|🤦🏾
+WOMAN_FACEPALMING_DARK_SKIN_TONE|"\u1F926\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD26\uD83C\uDFFF"|🤦🏿
+PERSON_SHRUGGING|"\u1F937"|"\uD83E\uDD37"|🤷
+PERSON_SHRUGGING_LIGHT_SKIN_TONE|"\u1F937\u1F3FB"|"\uD83E\uDD37\uD83C\uDFFB"|🤷🏻
+PERSON_SHRUGGING_MEDIUM_LIGHT_SKIN_TONE|"\u1F937\u1F3FC"|"\uD83E\uDD37\uD83C\uDFFC"|🤷🏼
+PERSON_SHRUGGING_MEDIUM_SKIN_TONE|"\u1F937\u1F3FD"|"\uD83E\uDD37\uD83C\uDFFD"|🤷🏽
+PERSON_SHRUGGING_MEDIUM_DARK_SKIN_TONE|"\u1F937\u1F3FE"|"\uD83E\uDD37\uD83C\uDFFE"|🤷🏾
+PERSON_SHRUGGING_DARK_SKIN_TONE|"\u1F937\u1F3FF"|"\uD83E\uDD37\uD83C\uDFFF"|🤷🏿
+MAN_SHRUGGING|"\u1F937\u200D\u2642\uFE0F"|"\uD83E\uDD37"|🤷
+MAN_SHRUGGING_LIGHT_SKIN_TONE|"\u1F937\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD37\uD83C\uDFFB"|🤷🏻
+MAN_SHRUGGING_MEDIUM_LIGHT_SKIN_TONE|"\u1F937\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD37\uD83C\uDFFC"|🤷🏼
+MAN_SHRUGGING_MEDIUM_SKIN_TONE|"\u1F937\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD37\uD83C\uDFFD"|🤷🏽
+MAN_SHRUGGING_MEDIUM_DARK_SKIN_TONE|"\u1F937\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD37\uD83C\uDFFE"|🤷🏾
+MAN_SHRUGGING_DARK_SKIN_TONE|"\u1F937\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD37\uD83C\uDFFF"|🤷🏿
+WOMAN_SHRUGGING|"\u1F937\u200D\u2640\uFE0F"|"\uD83E\uDD37"|🤷
+WOMAN_SHRUGGING_LIGHT_SKIN_TONE|"\u1F937\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD37\uD83C\uDFFB"|🤷🏻
+WOMAN_SHRUGGING_MEDIUM_LIGHT_SKIN_TONE|"\u1F937\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD37\uD83C\uDFFC"|🤷🏼
+WOMAN_SHRUGGING_MEDIUM_SKIN_TONE|"\u1F937\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD37\uD83C\uDFFD"|🤷🏽
+WOMAN_SHRUGGING_MEDIUM_DARK_SKIN_TONE|"\u1F937\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD37\uD83C\uDFFE"|🤷🏾
+WOMAN_SHRUGGING_DARK_SKIN_TONE|"\u1F937\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD37\uD83C\uDFFF"|🤷🏿
+PERSON_GETTING_MASSAGE|"\u1F486"|"\uD83D\uDC86"|💆
+PERSON_GETTING_MASSAGE_LIGHT_SKIN_TONE|"\u1F486\u1F3FB"|"\uD83D\uDC86\uD83C\uDFFB"|💆🏻
+PERSON_GETTING_MASSAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F486\u1F3FC"|"\uD83D\uDC86\uD83C\uDFFC"|💆🏼
+PERSON_GETTING_MASSAGE_MEDIUM_SKIN_TONE|"\u1F486\u1F3FD"|"\uD83D\uDC86\uD83C\uDFFD"|💆🏽
+PERSON_GETTING_MASSAGE_MEDIUM_DARK_SKIN_TONE|"\u1F486\u1F3FE"|"\uD83D\uDC86\uD83C\uDFFE"|💆🏾
+PERSON_GETTING_MASSAGE_DARK_SKIN_TONE|"\u1F486\u1F3FF"|"\uD83D\uDC86\uD83C\uDFFF"|💆🏿
+MAN_GETTING_MASSAGE|"\u1F486\u200D\u2642\uFE0F"|"\uD83D\uDC86"|💆
+MAN_GETTING_MASSAGE_LIGHT_SKIN_TONE|"\u1F486\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC86\uD83C\uDFFB"|💆🏻
+MAN_GETTING_MASSAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F486\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC86\uD83C\uDFFC"|💆🏼
+MAN_GETTING_MASSAGE_MEDIUM_SKIN_TONE|"\u1F486\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC86\uD83C\uDFFD"|💆🏽
+MAN_GETTING_MASSAGE_MEDIUM_DARK_SKIN_TONE|"\u1F486\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC86\uD83C\uDFFE"|💆🏾
+MAN_GETTING_MASSAGE_DARK_SKIN_TONE|"\u1F486\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC86\uD83C\uDFFF"|💆🏿
+WOMAN_GETTING_MASSAGE|"\u1F486\u200D\u2640\uFE0F"|"\uD83D\uDC86"|💆
+WOMAN_GETTING_MASSAGE_LIGHT_SKIN_TONE|"\u1F486\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC86\uD83C\uDFFB"|💆🏻
+WOMAN_GETTING_MASSAGE_MEDIUM_LIGHT_SKIN_TONE|"\u1F486\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC86\uD83C\uDFFC"|💆🏼
+WOMAN_GETTING_MASSAGE_MEDIUM_SKIN_TONE|"\u1F486\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC86\uD83C\uDFFD"|💆🏽
+WOMAN_GETTING_MASSAGE_MEDIUM_DARK_SKIN_TONE|"\u1F486\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC86\uD83C\uDFFE"|💆🏾
+WOMAN_GETTING_MASSAGE_DARK_SKIN_TONE|"\u1F486\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC86\uD83C\uDFFF"|💆🏿
+PERSON_GETTING_HAIRCUT|"\u1F487"|"\uD83D\uDC87"|💇
+PERSON_GETTING_HAIRCUT_LIGHT_SKIN_TONE|"\u1F487\u1F3FB"|"\uD83D\uDC87\uD83C\uDFFB"|💇🏻
+PERSON_GETTING_HAIRCUT_MEDIUM_LIGHT_SKIN_TONE|"\u1F487\u1F3FC"|"\uD83D\uDC87\uD83C\uDFFC"|💇🏼
+PERSON_GETTING_HAIRCUT_MEDIUM_SKIN_TONE|"\u1F487\u1F3FD"|"\uD83D\uDC87\uD83C\uDFFD"|💇🏽
+PERSON_GETTING_HAIRCUT_MEDIUM_DARK_SKIN_TONE|"\u1F487\u1F3FE"|"\uD83D\uDC87\uD83C\uDFFE"|💇🏾
+PERSON_GETTING_HAIRCUT_DARK_SKIN_TONE|"\u1F487\u1F3FF"|"\uD83D\uDC87\uD83C\uDFFF"|💇🏿
+MAN_GETTING_HAIRCUT|"\u1F487\u200D\u2642\uFE0F"|"\uD83D\uDC87"|💇
+MAN_GETTING_HAIRCUT_LIGHT_SKIN_TONE|"\u1F487\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDC87\uD83C\uDFFB"|💇🏻
+MAN_GETTING_HAIRCUT_MEDIUM_LIGHT_SKIN_TONE|"\u1F487\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDC87\uD83C\uDFFC"|💇🏼
+MAN_GETTING_HAIRCUT_MEDIUM_SKIN_TONE|"\u1F487\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDC87\uD83C\uDFFD"|💇🏽
+MAN_GETTING_HAIRCUT_MEDIUM_DARK_SKIN_TONE|"\u1F487\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDC87\uD83C\uDFFE"|💇🏾
+MAN_GETTING_HAIRCUT_DARK_SKIN_TONE|"\u1F487\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDC87\uD83C\uDFFF"|💇🏿
+WOMAN_GETTING_HAIRCUT|"\u1F487\u200D\u2640\uFE0F"|"\uD83D\uDC87"|💇
+WOMAN_GETTING_HAIRCUT_LIGHT_SKIN_TONE|"\u1F487\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDC87\uD83C\uDFFB"|💇🏻
+WOMAN_GETTING_HAIRCUT_MEDIUM_LIGHT_SKIN_TONE|"\u1F487\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDC87\uD83C\uDFFC"|💇🏼
+WOMAN_GETTING_HAIRCUT_MEDIUM_SKIN_TONE|"\u1F487\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDC87\uD83C\uDFFD"|💇🏽
+WOMAN_GETTING_HAIRCUT_MEDIUM_DARK_SKIN_TONE|"\u1F487\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDC87\uD83C\uDFFE"|💇🏾
+WOMAN_GETTING_HAIRCUT_DARK_SKIN_TONE|"\u1F487\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDC87\uD83C\uDFFF"|💇🏿
+PERSON_WALKING|"\u1F6B6"|"\uD83D\uDEB6"|🚶
+PERSON_WALKING_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FB"|"\uD83D\uDEB6\uD83C\uDFFB"|🚶🏻
+PERSON_WALKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FC"|"\uD83D\uDEB6\uD83C\uDFFC"|🚶🏼
+PERSON_WALKING_MEDIUM_SKIN_TONE|"\u1F6B6\u1F3FD"|"\uD83D\uDEB6\uD83C\uDFFD"|🚶🏽
+PERSON_WALKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B6\u1F3FE"|"\uD83D\uDEB6\uD83C\uDFFE"|🚶🏾
+PERSON_WALKING_DARK_SKIN_TONE|"\u1F6B6\u1F3FF"|"\uD83D\uDEB6\uD83C\uDFFF"|🚶🏿
+MAN_WALKING|"\u1F6B6\u200D\u2642\uFE0F"|"\uD83D\uDEB6"|🚶
+MAN_WALKING_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFB"|🚶🏻
+MAN_WALKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFC"|🚶🏼
+MAN_WALKING_MEDIUM_SKIN_TONE|"\u1F6B6\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFD"|🚶🏽
+MAN_WALKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B6\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFE"|🚶🏾
+MAN_WALKING_DARK_SKIN_TONE|"\u1F6B6\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFF"|🚶🏿
+WOMAN_WALKING|"\u1F6B6\u200D\u2640\uFE0F"|"\uD83D\uDEB6"|🚶
+WOMAN_WALKING_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFB"|🚶🏻
+WOMAN_WALKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B6\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFC"|🚶🏼
+WOMAN_WALKING_MEDIUM_SKIN_TONE|"\u1F6B6\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFD"|🚶🏽
+WOMAN_WALKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B6\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFE"|🚶🏾
+WOMAN_WALKING_DARK_SKIN_TONE|"\u1F6B6\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDEB6\uD83C\uDFFF"|🚶🏿
+PERSON_RUNNING|"\u1F3C3"|"\uD83C\uDFC3"|🏃
+PERSON_RUNNING_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FB"|"\uD83C\uDFC3\uD83C\uDFFB"|🏃🏻
+PERSON_RUNNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FC"|"\uD83C\uDFC3\uD83C\uDFFC"|🏃🏼
+PERSON_RUNNING_MEDIUM_SKIN_TONE|"\u1F3C3\u1F3FD"|"\uD83C\uDFC3\uD83C\uDFFD"|🏃🏽
+PERSON_RUNNING_MEDIUM_DARK_SKIN_TONE|"\u1F3C3\u1F3FE"|"\uD83C\uDFC3\uD83C\uDFFE"|🏃🏾
+PERSON_RUNNING_DARK_SKIN_TONE|"\u1F3C3\u1F3FF"|"\uD83C\uDFC3\uD83C\uDFFF"|🏃🏿
+MAN_RUNNING|"\u1F3C3\u200D\u2642\uFE0F"|"\uD83C\uDFC3"|🏃
+MAN_RUNNING_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFB"|🏃🏻
+MAN_RUNNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFC"|🏃🏼
+MAN_RUNNING_MEDIUM_SKIN_TONE|"\u1F3C3\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFD"|🏃🏽
+MAN_RUNNING_MEDIUM_DARK_SKIN_TONE|"\u1F3C3\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFE"|🏃🏾
+MAN_RUNNING_DARK_SKIN_TONE|"\u1F3C3\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFF"|🏃🏿
+WOMAN_RUNNING|"\u1F3C3\u200D\u2640\uFE0F"|"\uD83C\uDFC3"|🏃
+WOMAN_RUNNING_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFB"|🏃🏻
+WOMAN_RUNNING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C3\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFC"|🏃🏼
+WOMAN_RUNNING_MEDIUM_SKIN_TONE|"\u1F3C3\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFD"|🏃🏽
+WOMAN_RUNNING_MEDIUM_DARK_SKIN_TONE|"\u1F3C3\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFE"|🏃🏾
+WOMAN_RUNNING_DARK_SKIN_TONE|"\u1F3C3\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFC3\uD83C\uDFFF"|🏃🏿
+WOMAN_DANCING|"\u1F483"|"\uD83D\uDC83"|💃
+WOMAN_DANCING_LIGHT_SKIN_TONE|"\u1F483\u1F3FB"|"\uD83D\uDC83\uD83C\uDFFB"|💃🏻
+WOMAN_DANCING_MEDIUM_LIGHT_SKIN_TONE|"\u1F483\u1F3FC"|"\uD83D\uDC83\uD83C\uDFFC"|💃🏼
+WOMAN_DANCING_MEDIUM_SKIN_TONE|"\u1F483\u1F3FD"|"\uD83D\uDC83\uD83C\uDFFD"|💃🏽
+WOMAN_DANCING_MEDIUM_DARK_SKIN_TONE|"\u1F483\u1F3FE"|"\uD83D\uDC83\uD83C\uDFFE"|💃🏾
+WOMAN_DANCING_DARK_SKIN_TONE|"\u1F483\u1F3FF"|"\uD83D\uDC83\uD83C\uDFFF"|💃🏿
+MAN_DANCING|"\u1F57A"|"\uD83D\uDD7A"|🕺
+MAN_DANCING_LIGHT_SKIN_TONE|"\u1F57A\u1F3FB"|"\uD83D\uDD7A\uD83C\uDFFB"|🕺🏻
+MAN_DANCING_MEDIUM_LIGHT_SKIN_TONE|"\u1F57A\u1F3FC"|"\uD83D\uDD7A\uD83C\uDFFC"|🕺🏼
+MAN_DANCING_MEDIUM_SKIN_TONE|"\u1F57A\u1F3FD"|"\uD83D\uDD7A\uD83C\uDFFD"|🕺🏽
+MAN_DANCING_MEDIUM_DARK_SKIN_TONE|"\u1F57A\u1F3FE"|"\uD83D\uDD7A\uD83C\uDFFE"|🕺🏾
+MAN_DANCING_DARK_SKIN_TONE|"\u1F57A\u1F3FF"|"\uD83D\uDD7A\uD83C\uDFFF"|🕺🏿
+PEOPLE_WITH_BUNNY_EARS|"\u1F46F"|"\uD83D\uDC6F"|👯
+MEN_WITH_BUNNY_EARS|"\u1F46F\u200D\u2642\uFE0F"|"\uD83D\uDC6F"|👯
+WOMEN_WITH_BUNNY_EARS|"\u1F46F\u200D\u2640\uFE0F"|"\uD83D\uDC6F"|👯
+PERSON_IN_STEAMY_ROOM|"\u1F9D6"|"\uD83E\uDDD6"|🧖
+PERSON_IN_STEAMY_ROOM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FB"|"\uD83E\uDDD6\uD83C\uDFFB"|🧖🏻
+PERSON_IN_STEAMY_ROOM_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FC"|"\uD83E\uDDD6\uD83C\uDFFC"|🧖🏼
+PERSON_IN_STEAMY_ROOM_MEDIUM_SKIN_TONE|"\u1F9D6\u1F3FD"|"\uD83E\uDDD6\uD83C\uDFFD"|🧖🏽
+PERSON_IN_STEAMY_ROOM_MEDIUM_DARK_SKIN_TONE|"\u1F9D6\u1F3FE"|"\uD83E\uDDD6\uD83C\uDFFE"|🧖🏾
+PERSON_IN_STEAMY_ROOM_DARK_SKIN_TONE|"\u1F9D6\u1F3FF"|"\uD83E\uDDD6\uD83C\uDFFF"|🧖🏿
+WOMAN_IN_STEAMY_ROOM|"\u1F9D6\u200D\u2640\uFE0F"|"\uD83E\uDDD6"|🧖
+WOMAN_IN_STEAMY_ROOM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFB"|🧖🏻
+WOMAN_IN_STEAMY_ROOM_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFC"|🧖🏼
+WOMAN_IN_STEAMY_ROOM_MEDIUM_SKIN_TONE|"\u1F9D6\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFD"|🧖🏽
+WOMAN_IN_STEAMY_ROOM_MEDIUM_DARK_SKIN_TONE|"\u1F9D6\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFE"|🧖🏾
+WOMAN_IN_STEAMY_ROOM_DARK_SKIN_TONE|"\u1F9D6\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFF"|🧖🏿
+MAN_IN_STEAMY_ROOM|"\u1F9D6\u200D\u2642\uFE0F"|"\uD83E\uDDD6"|🧖
+MAN_IN_STEAMY_ROOM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFB"|🧖🏻
+MAN_IN_STEAMY_ROOM_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D6\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFC"|🧖🏼
+MAN_IN_STEAMY_ROOM_MEDIUM_SKIN_TONE|"\u1F9D6\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFD"|🧖🏽
+MAN_IN_STEAMY_ROOM_MEDIUM_DARK_SKIN_TONE|"\u1F9D6\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFE"|🧖🏾
+MAN_IN_STEAMY_ROOM_DARK_SKIN_TONE|"\u1F9D6\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDD6\uD83C\uDFFF"|🧖🏿
+PERSON_CLIMBING|"\u1F9D7"|"\uD83E\uDDD7"|🧗
+PERSON_CLIMBING_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FB"|"\uD83E\uDDD7\uD83C\uDFFB"|🧗🏻
+PERSON_CLIMBING_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FC"|"\uD83E\uDDD7\uD83C\uDFFC"|🧗🏼
+PERSON_CLIMBING_MEDIUM_SKIN_TONE|"\u1F9D7\u1F3FD"|"\uD83E\uDDD7\uD83C\uDFFD"|🧗🏽
+PERSON_CLIMBING_MEDIUM_DARK_SKIN_TONE|"\u1F9D7\u1F3FE"|"\uD83E\uDDD7\uD83C\uDFFE"|🧗🏾
+PERSON_CLIMBING_DARK_SKIN_TONE|"\u1F9D7\u1F3FF"|"\uD83E\uDDD7\uD83C\uDFFF"|🧗🏿
+WOMAN_CLIMBING|"\u1F9D7\u200D\u2640\uFE0F"|"\uD83E\uDDD7"|🧗
+WOMAN_CLIMBING_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFB"|🧗🏻
+WOMAN_CLIMBING_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFC"|🧗🏼
+WOMAN_CLIMBING_MEDIUM_SKIN_TONE|"\u1F9D7\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFD"|🧗🏽
+WOMAN_CLIMBING_MEDIUM_DARK_SKIN_TONE|"\u1F9D7\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFE"|🧗🏾
+WOMAN_CLIMBING_DARK_SKIN_TONE|"\u1F9D7\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFF"|🧗🏿
+MAN_CLIMBING|"\u1F9D7\u200D\u2642\uFE0F"|"\uD83E\uDDD7"|🧗
+MAN_CLIMBING_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFB"|🧗🏻
+MAN_CLIMBING_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D7\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFC"|🧗🏼
+MAN_CLIMBING_MEDIUM_SKIN_TONE|"\u1F9D7\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFD"|🧗🏽
+MAN_CLIMBING_MEDIUM_DARK_SKIN_TONE|"\u1F9D7\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFE"|🧗🏾
+MAN_CLIMBING_DARK_SKIN_TONE|"\u1F9D7\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDD7\uD83C\uDFFF"|🧗🏿
+PERSON_IN_LOTUS_POSITION|"\u1F9D8"|"\uD83E\uDDD8"|🧘
+PERSON_IN_LOTUS_POSITION_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FB"|"\uD83E\uDDD8\uD83C\uDFFB"|🧘🏻
+PERSON_IN_LOTUS_POSITION_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FC"|"\uD83E\uDDD8\uD83C\uDFFC"|🧘🏼
+PERSON_IN_LOTUS_POSITION_MEDIUM_SKIN_TONE|"\u1F9D8\u1F3FD"|"\uD83E\uDDD8\uD83C\uDFFD"|🧘🏽
+PERSON_IN_LOTUS_POSITION_MEDIUM_DARK_SKIN_TONE|"\u1F9D8\u1F3FE"|"\uD83E\uDDD8\uD83C\uDFFE"|🧘🏾
+PERSON_IN_LOTUS_POSITION_DARK_SKIN_TONE|"\u1F9D8\u1F3FF"|"\uD83E\uDDD8\uD83C\uDFFF"|🧘🏿
+WOMAN_IN_LOTUS_POSITION|"\u1F9D8\u200D\u2640\uFE0F"|"\uD83E\uDDD8"|🧘
+WOMAN_IN_LOTUS_POSITION_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFB"|🧘🏻
+WOMAN_IN_LOTUS_POSITION_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFC"|🧘🏼
+WOMAN_IN_LOTUS_POSITION_MEDIUM_SKIN_TONE|"\u1F9D8\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFD"|🧘🏽
+WOMAN_IN_LOTUS_POSITION_MEDIUM_DARK_SKIN_TONE|"\u1F9D8\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFE"|🧘🏾
+WOMAN_IN_LOTUS_POSITION_DARK_SKIN_TONE|"\u1F9D8\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFF"|🧘🏿
+MAN_IN_LOTUS_POSITION|"\u1F9D8\u200D\u2642\uFE0F"|"\uD83E\uDDD8"|🧘
+MAN_IN_LOTUS_POSITION_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFB"|🧘🏻
+MAN_IN_LOTUS_POSITION_MEDIUM_LIGHT_SKIN_TONE|"\u1F9D8\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFC"|🧘🏼
+MAN_IN_LOTUS_POSITION_MEDIUM_SKIN_TONE|"\u1F9D8\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFD"|🧘🏽
+MAN_IN_LOTUS_POSITION_MEDIUM_DARK_SKIN_TONE|"\u1F9D8\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFE"|🧘🏾
+MAN_IN_LOTUS_POSITION_DARK_SKIN_TONE|"\u1F9D8\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDDD8\uD83C\uDFFF"|🧘🏿
+PERSON_TAKING_BATH|"\u1F6C0"|"\uD83D\uDEC0"|🛀
+PERSON_TAKING_BATH_LIGHT_SKIN_TONE|"\u1F6C0\u1F3FB"|"\uD83D\uDEC0\uD83C\uDFFB"|🛀🏻
+PERSON_TAKING_BATH_MEDIUM_LIGHT_SKIN_TONE|"\u1F6C0\u1F3FC"|"\uD83D\uDEC0\uD83C\uDFFC"|🛀🏼
+PERSON_TAKING_BATH_MEDIUM_SKIN_TONE|"\u1F6C0\u1F3FD"|"\uD83D\uDEC0\uD83C\uDFFD"|🛀🏽
+PERSON_TAKING_BATH_MEDIUM_DARK_SKIN_TONE|"\u1F6C0\u1F3FE"|"\uD83D\uDEC0\uD83C\uDFFE"|🛀🏾
+PERSON_TAKING_BATH_DARK_SKIN_TONE|"\u1F6C0\u1F3FF"|"\uD83D\uDEC0\uD83C\uDFFF"|🛀🏿
+PERSON_IN_BED|"\u1F6CC"|"\uD83D\uDECC"|🛌
+PERSON_IN_BED_LIGHT_SKIN_TONE|"\u1F6CC\u1F3FB"|"\uD83D\uDECC\uD83C\uDFFB"|🛌🏻
+PERSON_IN_BED_MEDIUM_LIGHT_SKIN_TONE|"\u1F6CC\u1F3FC"|"\uD83D\uDECC\uD83C\uDFFC"|🛌🏼
+PERSON_IN_BED_MEDIUM_SKIN_TONE|"\u1F6CC\u1F3FD"|"\uD83D\uDECC\uD83C\uDFFD"|🛌🏽
+PERSON_IN_BED_MEDIUM_DARK_SKIN_TONE|"\u1F6CC\u1F3FE"|"\uD83D\uDECC\uD83C\uDFFE"|🛌🏾
+PERSON_IN_BED_DARK_SKIN_TONE|"\u1F6CC\u1F3FF"|"\uD83D\uDECC\uD83C\uDFFF"|🛌🏿
+MAN_IN_SUIT_LEVITATING|"\u1F574\uFE0F"|"\uD83D\uDD74"|🕴
+MAN_IN_SUIT_LEVITATING_LIGHT_SKIN_TONE|"\u1F574\u1F3FB"|"\uD83D\uDD74\uD83C\uDFFB"|🕴🏻
+MAN_IN_SUIT_LEVITATING_MEDIUM_LIGHT_SKIN_TONE|"\u1F574\u1F3FC"|"\uD83D\uDD74\uD83C\uDFFC"|🕴🏼
+MAN_IN_SUIT_LEVITATING_MEDIUM_SKIN_TONE|"\u1F574\u1F3FD"|"\uD83D\uDD74\uD83C\uDFFD"|🕴🏽
+MAN_IN_SUIT_LEVITATING_MEDIUM_DARK_SKIN_TONE|"\u1F574\u1F3FE"|"\uD83D\uDD74\uD83C\uDFFE"|🕴🏾
+MAN_IN_SUIT_LEVITATING_DARK_SKIN_TONE|"\u1F574\u1F3FF"|"\uD83D\uDD74\uD83C\uDFFF"|🕴🏿
+SPEAKING_HEAD|"\u1F5E3\uFE0F"|"\uD83D\uDDE3"|🗣
+BUST_IN_SILHOUETTE|"\u1F464"|"\uD83D\uDC64"|👤
+BUSTS_IN_SILHOUETTE|"\u1F465"|"\uD83D\uDC65"|👥
+PERSON_FENCING|"\u1F93A"|"\uD83E\uDD3A"|🤺
+HORSE_RACING|"\u1F3C7"|"\uD83C\uDFC7"|🏇
+HORSE_RACING_LIGHT_SKIN_TONE|"\u1F3C7\u1F3FB"|"\uD83C\uDFC7\uD83C\uDFFB"|🏇🏻
+HORSE_RACING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C7\u1F3FC"|"\uD83C\uDFC7\uD83C\uDFFC"|🏇🏼
+HORSE_RACING_MEDIUM_SKIN_TONE|"\u1F3C7\u1F3FD"|"\uD83C\uDFC7\uD83C\uDFFD"|🏇🏽
+HORSE_RACING_MEDIUM_DARK_SKIN_TONE|"\u1F3C7\u1F3FE"|"\uD83C\uDFC7\uD83C\uDFFE"|🏇🏾
+HORSE_RACING_DARK_SKIN_TONE|"\u1F3C7\u1F3FF"|"\uD83C\uDFC7\uD83C\uDFFF"|🏇🏿
+SNOWBOARDER|"\u1F3C2"|"\uD83C\uDFC2"|🏂
+SNOWBOARDER_LIGHT_SKIN_TONE|"\u1F3C2\u1F3FB"|"\uD83C\uDFC2\uD83C\uDFFB"|🏂🏻
+SNOWBOARDER_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C2\u1F3FC"|"\uD83C\uDFC2\uD83C\uDFFC"|🏂🏼
+SNOWBOARDER_MEDIUM_SKIN_TONE|"\u1F3C2\u1F3FD"|"\uD83C\uDFC2\uD83C\uDFFD"|🏂🏽
+SNOWBOARDER_MEDIUM_DARK_SKIN_TONE|"\u1F3C2\u1F3FE"|"\uD83C\uDFC2\uD83C\uDFFE"|🏂🏾
+SNOWBOARDER_DARK_SKIN_TONE|"\u1F3C2\u1F3FF"|"\uD83C\uDFC2\uD83C\uDFFF"|🏂🏿
+PERSON_GOLFING|"\u1F3CC\uFE0F"|"\uD83C\uDFCC"|🏌
+PERSON_GOLFING_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FB"|"\uD83C\uDFCC\uD83C\uDFFB"|🏌🏻
+PERSON_GOLFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FC"|"\uD83C\uDFCC\uD83C\uDFFC"|🏌🏼
+PERSON_GOLFING_MEDIUM_SKIN_TONE|"\u1F3CC\u1F3FD"|"\uD83C\uDFCC\uD83C\uDFFD"|🏌🏽
+PERSON_GOLFING_MEDIUM_DARK_SKIN_TONE|"\u1F3CC\u1F3FE"|"\uD83C\uDFCC\uD83C\uDFFE"|🏌🏾
+PERSON_GOLFING_DARK_SKIN_TONE|"\u1F3CC\u1F3FF"|"\uD83C\uDFCC\uD83C\uDFFF"|🏌🏿
+MAN_GOLFING|"\u1F3CC\uFE0F\u200D\u2642\uFE0F"|"\uD83C\uDFCC"|🏌
+MAN_GOLFING_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFB"|🏌🏻
+MAN_GOLFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFC"|🏌🏼
+MAN_GOLFING_MEDIUM_SKIN_TONE|"\u1F3CC\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFD"|🏌🏽
+MAN_GOLFING_MEDIUM_DARK_SKIN_TONE|"\u1F3CC\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFE"|🏌🏾
+MAN_GOLFING_DARK_SKIN_TONE|"\u1F3CC\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFF"|🏌🏿
+WOMAN_GOLFING|"\u1F3CC\uFE0F\u200D\u2640\uFE0F"|"\uD83C\uDFCC"|🏌
+WOMAN_GOLFING_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFB"|🏌🏻
+WOMAN_GOLFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CC\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFC"|🏌🏼
+WOMAN_GOLFING_MEDIUM_SKIN_TONE|"\u1F3CC\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFD"|🏌🏽
+WOMAN_GOLFING_MEDIUM_DARK_SKIN_TONE|"\u1F3CC\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFE"|🏌🏾
+WOMAN_GOLFING_DARK_SKIN_TONE|"\u1F3CC\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFCC\uD83C\uDFFF"|🏌🏿
+PERSON_SURFING|"\u1F3C4"|"\uD83C\uDFC4"|🏄
+PERSON_SURFING_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FB"|"\uD83C\uDFC4\uD83C\uDFFB"|🏄🏻
+PERSON_SURFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FC"|"\uD83C\uDFC4\uD83C\uDFFC"|🏄🏼
+PERSON_SURFING_MEDIUM_SKIN_TONE|"\u1F3C4\u1F3FD"|"\uD83C\uDFC4\uD83C\uDFFD"|🏄🏽
+PERSON_SURFING_MEDIUM_DARK_SKIN_TONE|"\u1F3C4\u1F3FE"|"\uD83C\uDFC4\uD83C\uDFFE"|🏄🏾
+PERSON_SURFING_DARK_SKIN_TONE|"\u1F3C4\u1F3FF"|"\uD83C\uDFC4\uD83C\uDFFF"|🏄🏿
+MAN_SURFING|"\u1F3C4\u200D\u2642\uFE0F"|"\uD83C\uDFC4"|🏄
+MAN_SURFING_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFB"|🏄🏻
+MAN_SURFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFC"|🏄🏼
+MAN_SURFING_MEDIUM_SKIN_TONE|"\u1F3C4\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFD"|🏄🏽
+MAN_SURFING_MEDIUM_DARK_SKIN_TONE|"\u1F3C4\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFE"|🏄🏾
+MAN_SURFING_DARK_SKIN_TONE|"\u1F3C4\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFF"|🏄🏿
+WOMAN_SURFING|"\u1F3C4\u200D\u2640\uFE0F"|"\uD83C\uDFC4"|🏄
+WOMAN_SURFING_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFB"|🏄🏻
+WOMAN_SURFING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3C4\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFC"|🏄🏼
+WOMAN_SURFING_MEDIUM_SKIN_TONE|"\u1F3C4\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFD"|🏄🏽
+WOMAN_SURFING_MEDIUM_DARK_SKIN_TONE|"\u1F3C4\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFE"|🏄🏾
+WOMAN_SURFING_DARK_SKIN_TONE|"\u1F3C4\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFC4\uD83C\uDFFF"|🏄🏿
+PERSON_ROWING_BOAT|"\u1F6A3"|"\uD83D\uDEA3"|🚣
+PERSON_ROWING_BOAT_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FB"|"\uD83D\uDEA3\uD83C\uDFFB"|🚣🏻
+PERSON_ROWING_BOAT_MEDIUM_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FC"|"\uD83D\uDEA3\uD83C\uDFFC"|🚣🏼
+PERSON_ROWING_BOAT_MEDIUM_SKIN_TONE|"\u1F6A3\u1F3FD"|"\uD83D\uDEA3\uD83C\uDFFD"|🚣🏽
+PERSON_ROWING_BOAT_MEDIUM_DARK_SKIN_TONE|"\u1F6A3\u1F3FE"|"\uD83D\uDEA3\uD83C\uDFFE"|🚣🏾
+PERSON_ROWING_BOAT_DARK_SKIN_TONE|"\u1F6A3\u1F3FF"|"\uD83D\uDEA3\uD83C\uDFFF"|🚣🏿
+MAN_ROWING_BOAT|"\u1F6A3\u200D\u2642\uFE0F"|"\uD83D\uDEA3"|🚣
+MAN_ROWING_BOAT_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFB"|🚣🏻
+MAN_ROWING_BOAT_MEDIUM_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFC"|🚣🏼
+MAN_ROWING_BOAT_MEDIUM_SKIN_TONE|"\u1F6A3\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFD"|🚣🏽
+MAN_ROWING_BOAT_MEDIUM_DARK_SKIN_TONE|"\u1F6A3\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFE"|🚣🏾
+MAN_ROWING_BOAT_DARK_SKIN_TONE|"\u1F6A3\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFF"|🚣🏿
+WOMAN_ROWING_BOAT|"\u1F6A3\u200D\u2640\uFE0F"|"\uD83D\uDEA3"|🚣
+WOMAN_ROWING_BOAT_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFB"|🚣🏻
+WOMAN_ROWING_BOAT_MEDIUM_LIGHT_SKIN_TONE|"\u1F6A3\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFC"|🚣🏼
+WOMAN_ROWING_BOAT_MEDIUM_SKIN_TONE|"\u1F6A3\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFD"|🚣🏽
+WOMAN_ROWING_BOAT_MEDIUM_DARK_SKIN_TONE|"\u1F6A3\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFE"|🚣🏾
+WOMAN_ROWING_BOAT_DARK_SKIN_TONE|"\u1F6A3\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDEA3\uD83C\uDFFF"|🚣🏿
+PERSON_SWIMMING|"\u1F3CA"|"\uD83C\uDFCA"|🏊
+PERSON_SWIMMING_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FB"|"\uD83C\uDFCA\uD83C\uDFFB"|🏊🏻
+PERSON_SWIMMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FC"|"\uD83C\uDFCA\uD83C\uDFFC"|🏊🏼
+PERSON_SWIMMING_MEDIUM_SKIN_TONE|"\u1F3CA\u1F3FD"|"\uD83C\uDFCA\uD83C\uDFFD"|🏊🏽
+PERSON_SWIMMING_MEDIUM_DARK_SKIN_TONE|"\u1F3CA\u1F3FE"|"\uD83C\uDFCA\uD83C\uDFFE"|🏊🏾
+PERSON_SWIMMING_DARK_SKIN_TONE|"\u1F3CA\u1F3FF"|"\uD83C\uDFCA\uD83C\uDFFF"|🏊🏿
+MAN_SWIMMING|"\u1F3CA\u200D\u2642\uFE0F"|"\uD83C\uDFCA"|🏊
+MAN_SWIMMING_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFB"|🏊🏻
+MAN_SWIMMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFC"|🏊🏼
+MAN_SWIMMING_MEDIUM_SKIN_TONE|"\u1F3CA\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFD"|🏊🏽
+MAN_SWIMMING_MEDIUM_DARK_SKIN_TONE|"\u1F3CA\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFE"|🏊🏾
+MAN_SWIMMING_DARK_SKIN_TONE|"\u1F3CA\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFF"|🏊🏿
+WOMAN_SWIMMING|"\u1F3CA\u200D\u2640\uFE0F"|"\uD83C\uDFCA"|🏊
+WOMAN_SWIMMING_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFB"|🏊🏻
+WOMAN_SWIMMING_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CA\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFC"|🏊🏼
+WOMAN_SWIMMING_MEDIUM_SKIN_TONE|"\u1F3CA\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFD"|🏊🏽
+WOMAN_SWIMMING_MEDIUM_DARK_SKIN_TONE|"\u1F3CA\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFE"|🏊🏾
+WOMAN_SWIMMING_DARK_SKIN_TONE|"\u1F3CA\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFCA\uD83C\uDFFF"|🏊🏿
+PERSON_BOUNCING_BALL_LIGHT_SKIN_TONE|"\u26F9\u1F3FB"|"\uD83C\uDFFB"|🏻
+PERSON_BOUNCING_BALL_MEDIUM_LIGHT_SKIN_TONE|"\u26F9\u1F3FC"|"\uD83C\uDFFC"|🏼
+PERSON_BOUNCING_BALL_MEDIUM_SKIN_TONE|"\u26F9\u1F3FD"|"\uD83C\uDFFD"|🏽
+PERSON_BOUNCING_BALL_MEDIUM_DARK_SKIN_TONE|"\u26F9\u1F3FE"|"\uD83C\uDFFE"|🏾
+PERSON_BOUNCING_BALL_DARK_SKIN_TONE|"\u26F9\u1F3FF"|"\uD83C\uDFFF"|🏿
+MAN_BOUNCING_BALL_LIGHT_SKIN_TONE|"\u26F9\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFFB"|🏻
+MAN_BOUNCING_BALL_MEDIUM_LIGHT_SKIN_TONE|"\u26F9\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFFC"|🏼
+MAN_BOUNCING_BALL_MEDIUM_SKIN_TONE|"\u26F9\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFFD"|🏽
+MAN_BOUNCING_BALL_MEDIUM_DARK_SKIN_TONE|"\u26F9\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFFE"|🏾
+MAN_BOUNCING_BALL_DARK_SKIN_TONE|"\u26F9\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFFF"|🏿
+WOMAN_BOUNCING_BALL_LIGHT_SKIN_TONE|"\u26F9\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFFB"|🏻
+WOMAN_BOUNCING_BALL_MEDIUM_LIGHT_SKIN_TONE|"\u26F9\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFFC"|🏼
+WOMAN_BOUNCING_BALL_MEDIUM_SKIN_TONE|"\u26F9\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFFD"|🏽
+WOMAN_BOUNCING_BALL_MEDIUM_DARK_SKIN_TONE|"\u26F9\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFFE"|🏾
+WOMAN_BOUNCING_BALL_DARK_SKIN_TONE|"\u26F9\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFFF"|🏿
+PERSON_LIFTING_WEIGHTS|"\u1F3CB\uFE0F"|"\uD83C\uDFCB"|🏋
+PERSON_LIFTING_WEIGHTS_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FB"|"\uD83C\uDFCB\uD83C\uDFFB"|🏋🏻
+PERSON_LIFTING_WEIGHTS_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FC"|"\uD83C\uDFCB\uD83C\uDFFC"|🏋🏼
+PERSON_LIFTING_WEIGHTS_MEDIUM_SKIN_TONE|"\u1F3CB\u1F3FD"|"\uD83C\uDFCB\uD83C\uDFFD"|🏋🏽
+PERSON_LIFTING_WEIGHTS_MEDIUM_DARK_SKIN_TONE|"\u1F3CB\u1F3FE"|"\uD83C\uDFCB\uD83C\uDFFE"|🏋🏾
+PERSON_LIFTING_WEIGHTS_DARK_SKIN_TONE|"\u1F3CB\u1F3FF"|"\uD83C\uDFCB\uD83C\uDFFF"|🏋🏿
+MAN_LIFTING_WEIGHTS|"\u1F3CB\uFE0F\u200D\u2642\uFE0F"|"\uD83C\uDFCB"|🏋
+MAN_LIFTING_WEIGHTS_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FB\u200D\u2642\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFB"|🏋🏻
+MAN_LIFTING_WEIGHTS_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FC\u200D\u2642\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFC"|🏋🏼
+MAN_LIFTING_WEIGHTS_MEDIUM_SKIN_TONE|"\u1F3CB\u1F3FD\u200D\u2642\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFD"|🏋🏽
+MAN_LIFTING_WEIGHTS_MEDIUM_DARK_SKIN_TONE|"\u1F3CB\u1F3FE\u200D\u2642\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFE"|🏋🏾
+MAN_LIFTING_WEIGHTS_DARK_SKIN_TONE|"\u1F3CB\u1F3FF\u200D\u2642\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFF"|🏋🏿
+WOMAN_LIFTING_WEIGHTS|"\u1F3CB\uFE0F\u200D\u2640\uFE0F"|"\uD83C\uDFCB"|🏋
+WOMAN_LIFTING_WEIGHTS_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FB\u200D\u2640\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFB"|🏋🏻
+WOMAN_LIFTING_WEIGHTS_MEDIUM_LIGHT_SKIN_TONE|"\u1F3CB\u1F3FC\u200D\u2640\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFC"|🏋🏼
+WOMAN_LIFTING_WEIGHTS_MEDIUM_SKIN_TONE|"\u1F3CB\u1F3FD\u200D\u2640\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFD"|🏋🏽
+WOMAN_LIFTING_WEIGHTS_MEDIUM_DARK_SKIN_TONE|"\u1F3CB\u1F3FE\u200D\u2640\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFE"|🏋🏾
+WOMAN_LIFTING_WEIGHTS_DARK_SKIN_TONE|"\u1F3CB\u1F3FF\u200D\u2640\uFE0F"|"\uD83C\uDFCB\uD83C\uDFFF"|🏋🏿
+PERSON_BIKING|"\u1F6B4"|"\uD83D\uDEB4"|🚴
+PERSON_BIKING_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FB"|"\uD83D\uDEB4\uD83C\uDFFB"|🚴🏻
+PERSON_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FC"|"\uD83D\uDEB4\uD83C\uDFFC"|🚴🏼
+PERSON_BIKING_MEDIUM_SKIN_TONE|"\u1F6B4\u1F3FD"|"\uD83D\uDEB4\uD83C\uDFFD"|🚴🏽
+PERSON_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B4\u1F3FE"|"\uD83D\uDEB4\uD83C\uDFFE"|🚴🏾
+PERSON_BIKING_DARK_SKIN_TONE|"\u1F6B4\u1F3FF"|"\uD83D\uDEB4\uD83C\uDFFF"|🚴🏿
+MAN_BIKING|"\u1F6B4\u200D\u2642\uFE0F"|"\uD83D\uDEB4"|🚴
+MAN_BIKING_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFB"|🚴🏻
+MAN_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFC"|🚴🏼
+MAN_BIKING_MEDIUM_SKIN_TONE|"\u1F6B4\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFD"|🚴🏽
+MAN_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B4\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFE"|🚴🏾
+MAN_BIKING_DARK_SKIN_TONE|"\u1F6B4\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFF"|🚴🏿
+WOMAN_BIKING|"\u1F6B4\u200D\u2640\uFE0F"|"\uD83D\uDEB4"|🚴
+WOMAN_BIKING_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFB"|🚴🏻
+WOMAN_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B4\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFC"|🚴🏼
+WOMAN_BIKING_MEDIUM_SKIN_TONE|"\u1F6B4\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFD"|🚴🏽
+WOMAN_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B4\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFE"|🚴🏾
+WOMAN_BIKING_DARK_SKIN_TONE|"\u1F6B4\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDEB4\uD83C\uDFFF"|🚴🏿
+PERSON_MOUNTAIN_BIKING|"\u1F6B5"|"\uD83D\uDEB5"|🚵
+PERSON_MOUNTAIN_BIKING_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FB"|"\uD83D\uDEB5\uD83C\uDFFB"|🚵🏻
+PERSON_MOUNTAIN_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FC"|"\uD83D\uDEB5\uD83C\uDFFC"|🚵🏼
+PERSON_MOUNTAIN_BIKING_MEDIUM_SKIN_TONE|"\u1F6B5\u1F3FD"|"\uD83D\uDEB5\uD83C\uDFFD"|🚵🏽
+PERSON_MOUNTAIN_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B5\u1F3FE"|"\uD83D\uDEB5\uD83C\uDFFE"|🚵🏾
+PERSON_MOUNTAIN_BIKING_DARK_SKIN_TONE|"\u1F6B5\u1F3FF"|"\uD83D\uDEB5\uD83C\uDFFF"|🚵🏿
+MAN_MOUNTAIN_BIKING|"\u1F6B5\u200D\u2642\uFE0F"|"\uD83D\uDEB5"|🚵
+MAN_MOUNTAIN_BIKING_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FB\u200D\u2642\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFB"|🚵🏻
+MAN_MOUNTAIN_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FC\u200D\u2642\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFC"|🚵🏼
+MAN_MOUNTAIN_BIKING_MEDIUM_SKIN_TONE|"\u1F6B5\u1F3FD\u200D\u2642\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFD"|🚵🏽
+MAN_MOUNTAIN_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B5\u1F3FE\u200D\u2642\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFE"|🚵🏾
+MAN_MOUNTAIN_BIKING_DARK_SKIN_TONE|"\u1F6B5\u1F3FF\u200D\u2642\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFF"|🚵🏿
+WOMAN_MOUNTAIN_BIKING|"\u1F6B5\u200D\u2640\uFE0F"|"\uD83D\uDEB5"|🚵
+WOMAN_MOUNTAIN_BIKING_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FB\u200D\u2640\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFB"|🚵🏻
+WOMAN_MOUNTAIN_BIKING_MEDIUM_LIGHT_SKIN_TONE|"\u1F6B5\u1F3FC\u200D\u2640\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFC"|🚵🏼
+WOMAN_MOUNTAIN_BIKING_MEDIUM_SKIN_TONE|"\u1F6B5\u1F3FD\u200D\u2640\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFD"|🚵🏽
+WOMAN_MOUNTAIN_BIKING_MEDIUM_DARK_SKIN_TONE|"\u1F6B5\u1F3FE\u200D\u2640\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFE"|🚵🏾
+WOMAN_MOUNTAIN_BIKING_DARK_SKIN_TONE|"\u1F6B5\u1F3FF\u200D\u2640\uFE0F"|"\uD83D\uDEB5\uD83C\uDFFF"|🚵🏿
+RACING_CAR|"\u1F3CE\uFE0F"|"\uD83C\uDFCE"|🏎
+MOTORCYCLE|"\u1F3CD\uFE0F"|"\uD83C\uDFCD"|🏍
+PERSON_CARTWHEELING|"\u1F938"|"\uD83E\uDD38"|🤸
+PERSON_CARTWHEELING_LIGHT_SKIN_TONE|"\u1F938\u1F3FB"|"\uD83E\uDD38\uD83C\uDFFB"|🤸🏻
+PERSON_CARTWHEELING_MEDIUM_LIGHT_SKIN_TONE|"\u1F938\u1F3FC"|"\uD83E\uDD38\uD83C\uDFFC"|🤸🏼
+PERSON_CARTWHEELING_MEDIUM_SKIN_TONE|"\u1F938\u1F3FD"|"\uD83E\uDD38\uD83C\uDFFD"|🤸🏽
+PERSON_CARTWHEELING_MEDIUM_DARK_SKIN_TONE|"\u1F938\u1F3FE"|"\uD83E\uDD38\uD83C\uDFFE"|🤸🏾
+PERSON_CARTWHEELING_DARK_SKIN_TONE|"\u1F938\u1F3FF"|"\uD83E\uDD38\uD83C\uDFFF"|🤸🏿
+MAN_CARTWHEELING|"\u1F938\u200D\u2642\uFE0F"|"\uD83E\uDD38"|🤸
+MAN_CARTWHEELING_LIGHT_SKIN_TONE|"\u1F938\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD38\uD83C\uDFFB"|🤸🏻
+MAN_CARTWHEELING_MEDIUM_LIGHT_SKIN_TONE|"\u1F938\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD38\uD83C\uDFFC"|🤸🏼
+MAN_CARTWHEELING_MEDIUM_SKIN_TONE|"\u1F938\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD38\uD83C\uDFFD"|🤸🏽
+MAN_CARTWHEELING_MEDIUM_DARK_SKIN_TONE|"\u1F938\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD38\uD83C\uDFFE"|🤸🏾
+MAN_CARTWHEELING_DARK_SKIN_TONE|"\u1F938\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD38\uD83C\uDFFF"|🤸🏿
+WOMAN_CARTWHEELING|"\u1F938\u200D\u2640\uFE0F"|"\uD83E\uDD38"|🤸
+WOMAN_CARTWHEELING_LIGHT_SKIN_TONE|"\u1F938\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD38\uD83C\uDFFB"|🤸🏻
+WOMAN_CARTWHEELING_MEDIUM_LIGHT_SKIN_TONE|"\u1F938\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD38\uD83C\uDFFC"|🤸🏼
+WOMAN_CARTWHEELING_MEDIUM_SKIN_TONE|"\u1F938\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD38\uD83C\uDFFD"|🤸🏽
+WOMAN_CARTWHEELING_MEDIUM_DARK_SKIN_TONE|"\u1F938\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD38\uD83C\uDFFE"|🤸🏾
+WOMAN_CARTWHEELING_DARK_SKIN_TONE|"\u1F938\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD38\uD83C\uDFFF"|🤸🏿
+PEOPLE_WRESTLING|"\u1F93C"|"\uD83E\uDD3C"|🤼
+MEN_WRESTLING|"\u1F93C\u200D\u2642\uFE0F"|"\uD83E\uDD3C"|🤼
+WOMEN_WRESTLING|"\u1F93C\u200D\u2640\uFE0F"|"\uD83E\uDD3C"|🤼
+PERSON_PLAYING_WATER_POLO|"\u1F93D"|"\uD83E\uDD3D"|🤽
+PERSON_PLAYING_WATER_POLO_LIGHT_SKIN_TONE|"\u1F93D\u1F3FB"|"\uD83E\uDD3D\uD83C\uDFFB"|🤽🏻
+PERSON_PLAYING_WATER_POLO_MEDIUM_LIGHT_SKIN_TONE|"\u1F93D\u1F3FC"|"\uD83E\uDD3D\uD83C\uDFFC"|🤽🏼
+PERSON_PLAYING_WATER_POLO_MEDIUM_SKIN_TONE|"\u1F93D\u1F3FD"|"\uD83E\uDD3D\uD83C\uDFFD"|🤽🏽
+PERSON_PLAYING_WATER_POLO_MEDIUM_DARK_SKIN_TONE|"\u1F93D\u1F3FE"|"\uD83E\uDD3D\uD83C\uDFFE"|🤽🏾
+PERSON_PLAYING_WATER_POLO_DARK_SKIN_TONE|"\u1F93D\u1F3FF"|"\uD83E\uDD3D\uD83C\uDFFF"|🤽🏿
+MAN_PLAYING_WATER_POLO|"\u1F93D\u200D\u2642\uFE0F"|"\uD83E\uDD3D"|🤽
+MAN_PLAYING_WATER_POLO_LIGHT_SKIN_TONE|"\u1F93D\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFB"|🤽🏻
+MAN_PLAYING_WATER_POLO_MEDIUM_LIGHT_SKIN_TONE|"\u1F93D\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFC"|🤽🏼
+MAN_PLAYING_WATER_POLO_MEDIUM_SKIN_TONE|"\u1F93D\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFD"|🤽🏽
+MAN_PLAYING_WATER_POLO_MEDIUM_DARK_SKIN_TONE|"\u1F93D\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFE"|🤽🏾
+MAN_PLAYING_WATER_POLO_DARK_SKIN_TONE|"\u1F93D\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFF"|🤽🏿
+WOMAN_PLAYING_WATER_POLO|"\u1F93D\u200D\u2640\uFE0F"|"\uD83E\uDD3D"|🤽
+WOMAN_PLAYING_WATER_POLO_LIGHT_SKIN_TONE|"\u1F93D\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFB"|🤽🏻
+WOMAN_PLAYING_WATER_POLO_MEDIUM_LIGHT_SKIN_TONE|"\u1F93D\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFC"|🤽🏼
+WOMAN_PLAYING_WATER_POLO_MEDIUM_SKIN_TONE|"\u1F93D\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFD"|🤽🏽
+WOMAN_PLAYING_WATER_POLO_MEDIUM_DARK_SKIN_TONE|"\u1F93D\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFE"|🤽🏾
+WOMAN_PLAYING_WATER_POLO_DARK_SKIN_TONE|"\u1F93D\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD3D\uD83C\uDFFF"|🤽🏿
+PERSON_PLAYING_HANDBALL|"\u1F93E"|"\uD83E\uDD3E"|🤾
+PERSON_PLAYING_HANDBALL_LIGHT_SKIN_TONE|"\u1F93E\u1F3FB"|"\uD83E\uDD3E\uD83C\uDFFB"|🤾🏻
+PERSON_PLAYING_HANDBALL_MEDIUM_LIGHT_SKIN_TONE|"\u1F93E\u1F3FC"|"\uD83E\uDD3E\uD83C\uDFFC"|🤾🏼
+PERSON_PLAYING_HANDBALL_MEDIUM_SKIN_TONE|"\u1F93E\u1F3FD"|"\uD83E\uDD3E\uD83C\uDFFD"|🤾🏽
+PERSON_PLAYING_HANDBALL_MEDIUM_DARK_SKIN_TONE|"\u1F93E\u1F3FE"|"\uD83E\uDD3E\uD83C\uDFFE"|🤾🏾
+PERSON_PLAYING_HANDBALL_DARK_SKIN_TONE|"\u1F93E\u1F3FF"|"\uD83E\uDD3E\uD83C\uDFFF"|🤾🏿
+MAN_PLAYING_HANDBALL|"\u1F93E\u200D\u2642\uFE0F"|"\uD83E\uDD3E"|🤾
+MAN_PLAYING_HANDBALL_LIGHT_SKIN_TONE|"\u1F93E\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFB"|🤾🏻
+MAN_PLAYING_HANDBALL_MEDIUM_LIGHT_SKIN_TONE|"\u1F93E\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFC"|🤾🏼
+MAN_PLAYING_HANDBALL_MEDIUM_SKIN_TONE|"\u1F93E\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFD"|🤾🏽
+MAN_PLAYING_HANDBALL_MEDIUM_DARK_SKIN_TONE|"\u1F93E\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFE"|🤾🏾
+MAN_PLAYING_HANDBALL_DARK_SKIN_TONE|"\u1F93E\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFF"|🤾🏿
+WOMAN_PLAYING_HANDBALL|"\u1F93E\u200D\u2640\uFE0F"|"\uD83E\uDD3E"|🤾
+WOMAN_PLAYING_HANDBALL_LIGHT_SKIN_TONE|"\u1F93E\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFB"|🤾🏻
+WOMAN_PLAYING_HANDBALL_MEDIUM_LIGHT_SKIN_TONE|"\u1F93E\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFC"|🤾🏼
+WOMAN_PLAYING_HANDBALL_MEDIUM_SKIN_TONE|"\u1F93E\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFD"|🤾🏽
+WOMAN_PLAYING_HANDBALL_MEDIUM_DARK_SKIN_TONE|"\u1F93E\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFE"|🤾🏾
+WOMAN_PLAYING_HANDBALL_DARK_SKIN_TONE|"\u1F93E\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD3E\uD83C\uDFFF"|🤾🏿
+PERSON_JUGGLING|"\u1F939"|"\uD83E\uDD39"|🤹
+PERSON_JUGGLING_LIGHT_SKIN_TONE|"\u1F939\u1F3FB"|"\uD83E\uDD39\uD83C\uDFFB"|🤹🏻
+PERSON_JUGGLING_MEDIUM_LIGHT_SKIN_TONE|"\u1F939\u1F3FC"|"\uD83E\uDD39\uD83C\uDFFC"|🤹🏼
+PERSON_JUGGLING_MEDIUM_SKIN_TONE|"\u1F939\u1F3FD"|"\uD83E\uDD39\uD83C\uDFFD"|🤹🏽
+PERSON_JUGGLING_MEDIUM_DARK_SKIN_TONE|"\u1F939\u1F3FE"|"\uD83E\uDD39\uD83C\uDFFE"|🤹🏾
+PERSON_JUGGLING_DARK_SKIN_TONE|"\u1F939\u1F3FF"|"\uD83E\uDD39\uD83C\uDFFF"|🤹🏿
+MAN_JUGGLING|"\u1F939\u200D\u2642\uFE0F"|"\uD83E\uDD39"|🤹
+MAN_JUGGLING_LIGHT_SKIN_TONE|"\u1F939\u1F3FB\u200D\u2642\uFE0F"|"\uD83E\uDD39\uD83C\uDFFB"|🤹🏻
+MAN_JUGGLING_MEDIUM_LIGHT_SKIN_TONE|"\u1F939\u1F3FC\u200D\u2642\uFE0F"|"\uD83E\uDD39\uD83C\uDFFC"|🤹🏼
+MAN_JUGGLING_MEDIUM_SKIN_TONE|"\u1F939\u1F3FD\u200D\u2642\uFE0F"|"\uD83E\uDD39\uD83C\uDFFD"|🤹🏽
+MAN_JUGGLING_MEDIUM_DARK_SKIN_TONE|"\u1F939\u1F3FE\u200D\u2642\uFE0F"|"\uD83E\uDD39\uD83C\uDFFE"|🤹🏾
+MAN_JUGGLING_DARK_SKIN_TONE|"\u1F939\u1F3FF\u200D\u2642\uFE0F"|"\uD83E\uDD39\uD83C\uDFFF"|🤹🏿
+WOMAN_JUGGLING|"\u1F939\u200D\u2640\uFE0F"|"\uD83E\uDD39"|🤹
+WOMAN_JUGGLING_LIGHT_SKIN_TONE|"\u1F939\u1F3FB\u200D\u2640\uFE0F"|"\uD83E\uDD39\uD83C\uDFFB"|🤹🏻
+WOMAN_JUGGLING_MEDIUM_LIGHT_SKIN_TONE|"\u1F939\u1F3FC\u200D\u2640\uFE0F"|"\uD83E\uDD39\uD83C\uDFFC"|🤹🏼
+WOMAN_JUGGLING_MEDIUM_SKIN_TONE|"\u1F939\u1F3FD\u200D\u2640\uFE0F"|"\uD83E\uDD39\uD83C\uDFFD"|🤹🏽
+WOMAN_JUGGLING_MEDIUM_DARK_SKIN_TONE|"\u1F939\u1F3FE\u200D\u2640\uFE0F"|"\uD83E\uDD39\uD83C\uDFFE"|🤹🏾
+WOMAN_JUGGLING_DARK_SKIN_TONE|"\u1F939\u1F3FF\u200D\u2640\uFE0F"|"\uD83E\uDD39\uD83C\uDFFF"|🤹🏿
+MAN_AND_WOMAN_HOLDING_HANDS|"\u1F46B"|"\uD83D\uDC6B"|👫
+TWO_MEN_HOLDING_HANDS|"\u1F46C"|"\uD83D\uDC6C"|👬
+TWO_WOMEN_HOLDING_HANDS|"\u1F46D"|"\uD83D\uDC6D"|👭
+KISS|"\u1F48F"|"\uD83D\uDC8F"|💏
+KISS_WOMAN_MAN|"\u1F469\u200D\u2764\uFE0F\u200D\u1F48B\u200D\u1F468"|"\uD83D\uDC69\uD83D\uDC8B\uD83D\uDC68"|👩💋👨
+KISS_MAN_MAN|"\u1F468\u200D\u2764\uFE0F\u200D\u1F48B\u200D\u1F468"|"\uD83D\uDC68\uD83D\uDC8B\uD83D\uDC68"|👨💋👨
+KISS_WOMAN_WOMAN|"\u1F469\u200D\u2764\uFE0F\u200D\u1F48B\u200D\u1F469"|"\uD83D\uDC69\uD83D\uDC8B\uD83D\uDC69"|👩💋👩
+COUPLE_WITH_HEART|"\u1F491"|"\uD83D\uDC91"|💑
+COUPLE_WITH_HEART_WOMAN_MAN|"\u1F469\u200D\u2764\uFE0F\u200D\u1F468"|"\uD83D\uDC69\uD83D\uDC68"|👩👨
+COUPLE_WITH_HEART_MAN_MAN|"\u1F468\u200D\u2764\uFE0F\u200D\u1F468"|"\uD83D\uDC68\uD83D\uDC68"|👨👨
+COUPLE_WITH_HEART_WOMAN_WOMAN|"\u1F469\u200D\u2764\uFE0F\u200D\u1F469"|"\uD83D\uDC69\uD83D\uDC69"|👩👩
+FAMILY|"\u1F46A"|"\uD83D\uDC6A"|👪
+FAMILY_MAN_WOMAN_BOY|"\u1F468\u200D\u1F469\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC69\uD83D\uDC66"|👨👩👦
+FAMILY_MAN_WOMAN_GIRL|"\u1F468\u200D\u1F469\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC69\uD83D\uDC67"|👨👩👧
+FAMILY_MAN_WOMAN_GIRL_BOY|"\u1F468\u200D\u1F469\u200D\u1F467\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC69\uD83D\uDC67\uD83D\uDC66"|👨👩👧👦
+FAMILY_MAN_WOMAN_BOY_BOY|"\u1F468\u200D\u1F469\u200D\u1F466\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC69\uD83D\uDC66\uD83D\uDC66"|👨👩👦👦
+FAMILY_MAN_WOMAN_GIRL_GIRL|"\u1F468\u200D\u1F469\u200D\u1F467\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC69\uD83D\uDC67\uD83D\uDC67"|👨👩👧👧
+FAMILY_MAN_MAN_BOY|"\u1F468\u200D\u1F468\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC68\uD83D\uDC66"|👨👨👦
+FAMILY_MAN_MAN_GIRL|"\u1F468\u200D\u1F468\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC68\uD83D\uDC67"|👨👨👧
+FAMILY_MAN_MAN_GIRL_BOY|"\u1F468\u200D\u1F468\u200D\u1F467\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC68\uD83D\uDC67\uD83D\uDC66"|👨👨👧👦
+FAMILY_MAN_MAN_BOY_BOY|"\u1F468\u200D\u1F468\u200D\u1F466\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC68\uD83D\uDC66\uD83D\uDC66"|👨👨👦👦
+FAMILY_MAN_MAN_GIRL_GIRL|"\u1F468\u200D\u1F468\u200D\u1F467\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC68\uD83D\uDC67\uD83D\uDC67"|👨👨👧👧
+FAMILY_WOMAN_WOMAN_BOY|"\u1F469\u200D\u1F469\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC69\uD83D\uDC66"|👩👩👦
+FAMILY_WOMAN_WOMAN_GIRL|"\u1F469\u200D\u1F469\u200D\u1F467"|"\uD83D\uDC69\uD83D\uDC69\uD83D\uDC67"|👩👩👧
+FAMILY_WOMAN_WOMAN_GIRL_BOY|"\u1F469\u200D\u1F469\u200D\u1F467\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC69\uD83D\uDC67\uD83D\uDC66"|👩👩👧👦
+FAMILY_WOMAN_WOMAN_BOY_BOY|"\u1F469\u200D\u1F469\u200D\u1F466\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC69\uD83D\uDC66\uD83D\uDC66"|👩👩👦👦
+FAMILY_WOMAN_WOMAN_GIRL_GIRL|"\u1F469\u200D\u1F469\u200D\u1F467\u200D\u1F467"|"\uD83D\uDC69\uD83D\uDC69\uD83D\uDC67\uD83D\uDC67"|👩👩👧👧
+FAMILY_MAN_BOY|"\u1F468\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC66"|👨👦
+FAMILY_MAN_BOY_BOY|"\u1F468\u200D\u1F466\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC66\uD83D\uDC66"|👨👦👦
+FAMILY_MAN_GIRL|"\u1F468\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC67"|👨👧
+FAMILY_MAN_GIRL_BOY|"\u1F468\u200D\u1F467\u200D\u1F466"|"\uD83D\uDC68\uD83D\uDC67\uD83D\uDC66"|👨👧👦
+FAMILY_MAN_GIRL_GIRL|"\u1F468\u200D\u1F467\u200D\u1F467"|"\uD83D\uDC68\uD83D\uDC67\uD83D\uDC67"|👨👧👧
+FAMILY_WOMAN_BOY|"\u1F469\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC66"|👩👦
+FAMILY_WOMAN_BOY_BOY|"\u1F469\u200D\u1F466\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC66\uD83D\uDC66"|👩👦👦
+FAMILY_WOMAN_GIRL|"\u1F469\u200D\u1F467"|"\uD83D\uDC69\uD83D\uDC67"|👩👧
+FAMILY_WOMAN_GIRL_BOY|"\u1F469\u200D\u1F467\u200D\u1F466"|"\uD83D\uDC69\uD83D\uDC67\uD83D\uDC66"|👩👧👦
+FAMILY_WOMAN_GIRL_GIRL|"\u1F469\u200D\u1F467\u200D\u1F467"|"\uD83D\uDC69\uD83D\uDC67\uD83D\uDC67"|👩👧👧
+SELFIE|"\u1F933"|"\uD83E\uDD33"|🤳
+SELFIE_LIGHT_SKIN_TONE|"\u1F933\u1F3FB"|"\uD83E\uDD33\uD83C\uDFFB"|🤳🏻
+SELFIE_MEDIUM_LIGHT_SKIN_TONE|"\u1F933\u1F3FC"|"\uD83E\uDD33\uD83C\uDFFC"|🤳🏼
+SELFIE_MEDIUM_SKIN_TONE|"\u1F933\u1F3FD"|"\uD83E\uDD33\uD83C\uDFFD"|🤳🏽
+SELFIE_MEDIUM_DARK_SKIN_TONE|"\u1F933\u1F3FE"|"\uD83E\uDD33\uD83C\uDFFE"|🤳🏾
+SELFIE_DARK_SKIN_TONE|"\u1F933\u1F3FF"|"\uD83E\uDD33\uD83C\uDFFF"|🤳🏿
+FLEXED_BICEPS|"\u1F4AA"|"\uD83D\uDCAA"|💪
+FLEXED_BICEPS_LIGHT_SKIN_TONE|"\u1F4AA\u1F3FB"|"\uD83D\uDCAA\uD83C\uDFFB"|💪🏻
+FLEXED_BICEPS_MEDIUM_LIGHT_SKIN_TONE|"\u1F4AA\u1F3FC"|"\uD83D\uDCAA\uD83C\uDFFC"|💪🏼
+FLEXED_BICEPS_MEDIUM_SKIN_TONE|"\u1F4AA\u1F3FD"|"\uD83D\uDCAA\uD83C\uDFFD"|💪🏽
+FLEXED_BICEPS_MEDIUM_DARK_SKIN_TONE|"\u1F4AA\u1F3FE"|"\uD83D\uDCAA\uD83C\uDFFE"|💪🏾
+FLEXED_BICEPS_DARK_SKIN_TONE|"\u1F4AA\u1F3FF"|"\uD83D\uDCAA\uD83C\uDFFF"|💪🏿
+LEG|"\u1F9B5"|"\uD83E\uDDB5"|🦵
+LEG_LIGHT_SKIN_TONE|"\u1F9B5\u1F3FB"|"\uD83E\uDDB5\uD83C\uDFFB"|🦵🏻
+LEG_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B5\u1F3FC"|"\uD83E\uDDB5\uD83C\uDFFC"|🦵🏼
+LEG_MEDIUM_SKIN_TONE|"\u1F9B5\u1F3FD"|"\uD83E\uDDB5\uD83C\uDFFD"|🦵🏽
+LEG_MEDIUM_DARK_SKIN_TONE|"\u1F9B5\u1F3FE"|"\uD83E\uDDB5\uD83C\uDFFE"|🦵🏾
+LEG_DARK_SKIN_TONE|"\u1F9B5\u1F3FF"|"\uD83E\uDDB5\uD83C\uDFFF"|🦵🏿
+FOOT|"\u1F9B6"|"\uD83E\uDDB6"|🦶
+FOOT_LIGHT_SKIN_TONE|"\u1F9B6\u1F3FB"|"\uD83E\uDDB6\uD83C\uDFFB"|🦶🏻
+FOOT_MEDIUM_LIGHT_SKIN_TONE|"\u1F9B6\u1F3FC"|"\uD83E\uDDB6\uD83C\uDFFC"|🦶🏼
+FOOT_MEDIUM_SKIN_TONE|"\u1F9B6\u1F3FD"|"\uD83E\uDDB6\uD83C\uDFFD"|🦶🏽
+FOOT_MEDIUM_DARK_SKIN_TONE|"\u1F9B6\u1F3FE"|"\uD83E\uDDB6\uD83C\uDFFE"|🦶🏾
+FOOT_DARK_SKIN_TONE|"\u1F9B6\u1F3FF"|"\uD83E\uDDB6\uD83C\uDFFF"|🦶🏿
+BACKHAND_INDEX_POINTING_LEFT|"\u1F448"|"\uD83D\uDC48"|👈
+BACKHAND_INDEX_POINTING_LEFT_LIGHT_SKIN_TONE|"\u1F448\u1F3FB"|"\uD83D\uDC48\uD83C\uDFFB"|👈🏻
+BACKHAND_INDEX_POINTING_LEFT_MEDIUM_LIGHT_SKIN_TONE|"\u1F448\u1F3FC"|"\uD83D\uDC48\uD83C\uDFFC"|👈🏼
+BACKHAND_INDEX_POINTING_LEFT_MEDIUM_SKIN_TONE|"\u1F448\u1F3FD"|"\uD83D\uDC48\uD83C\uDFFD"|👈🏽
+BACKHAND_INDEX_POINTING_LEFT_MEDIUM_DARK_SKIN_TONE|"\u1F448\u1F3FE"|"\uD83D\uDC48\uD83C\uDFFE"|👈🏾
+BACKHAND_INDEX_POINTING_LEFT_DARK_SKIN_TONE|"\u1F448\u1F3FF"|"\uD83D\uDC48\uD83C\uDFFF"|👈🏿
+BACKHAND_INDEX_POINTING_RIGHT|"\u1F449"|"\uD83D\uDC49"|👉
+BACKHAND_INDEX_POINTING_RIGHT_LIGHT_SKIN_TONE|"\u1F449\u1F3FB"|"\uD83D\uDC49\uD83C\uDFFB"|👉🏻
+BACKHAND_INDEX_POINTING_RIGHT_MEDIUM_LIGHT_SKIN_TONE|"\u1F449\u1F3FC"|"\uD83D\uDC49\uD83C\uDFFC"|👉🏼
+BACKHAND_INDEX_POINTING_RIGHT_MEDIUM_SKIN_TONE|"\u1F449\u1F3FD"|"\uD83D\uDC49\uD83C\uDFFD"|👉🏽
+BACKHAND_INDEX_POINTING_RIGHT_MEDIUM_DARK_SKIN_TONE|"\u1F449\u1F3FE"|"\uD83D\uDC49\uD83C\uDFFE"|👉🏾
+BACKHAND_INDEX_POINTING_RIGHT_DARK_SKIN_TONE|"\u1F449\u1F3FF"|"\uD83D\uDC49\uD83C\uDFFF"|👉🏿
+INDEX_POINTING_UP_LIGHT_SKIN_TONE|"\u261D\u1F3FB"|"\uD83C\uDFFB"|🏻
+INDEX_POINTING_UP_MEDIUM_LIGHT_SKIN_TONE|"\u261D\u1F3FC"|"\uD83C\uDFFC"|🏼
+INDEX_POINTING_UP_MEDIUM_SKIN_TONE|"\u261D\u1F3FD"|"\uD83C\uDFFD"|🏽
+INDEX_POINTING_UP_MEDIUM_DARK_SKIN_TONE|"\u261D\u1F3FE"|"\uD83C\uDFFE"|🏾
+INDEX_POINTING_UP_DARK_SKIN_TONE|"\u261D\u1F3FF"|"\uD83C\uDFFF"|🏿
+BACKHAND_INDEX_POINTING_UP|"\u1F446"|"\uD83D\uDC46"|👆
+BACKHAND_INDEX_POINTING_UP_LIGHT_SKIN_TONE|"\u1F446\u1F3FB"|"\uD83D\uDC46\uD83C\uDFFB"|👆🏻
+BACKHAND_INDEX_POINTING_UP_MEDIUM_LIGHT_SKIN_TONE|"\u1F446\u1F3FC"|"\uD83D\uDC46\uD83C\uDFFC"|👆🏼
+BACKHAND_INDEX_POINTING_UP_MEDIUM_SKIN_TONE|"\u1F446\u1F3FD"|"\uD83D\uDC46\uD83C\uDFFD"|👆🏽
+BACKHAND_INDEX_POINTING_UP_MEDIUM_DARK_SKIN_TONE|"\u1F446\u1F3FE"|"\uD83D\uDC46\uD83C\uDFFE"|👆🏾
+BACKHAND_INDEX_POINTING_UP_DARK_SKIN_TONE|"\u1F446\u1F3FF"|"\uD83D\uDC46\uD83C\uDFFF"|👆🏿
+MIDDLE_FINGER|"\u1F595"|"\uD83D\uDD95"|🖕
+MIDDLE_FINGER_LIGHT_SKIN_TONE|"\u1F595\u1F3FB"|"\uD83D\uDD95\uD83C\uDFFB"|🖕🏻
+MIDDLE_FINGER_MEDIUM_LIGHT_SKIN_TONE|"\u1F595\u1F3FC"|"\uD83D\uDD95\uD83C\uDFFC"|🖕🏼
+MIDDLE_FINGER_MEDIUM_SKIN_TONE|"\u1F595\u1F3FD"|"\uD83D\uDD95\uD83C\uDFFD"|🖕🏽
+MIDDLE_FINGER_MEDIUM_DARK_SKIN_TONE|"\u1F595\u1F3FE"|"\uD83D\uDD95\uD83C\uDFFE"|🖕🏾
+MIDDLE_FINGER_DARK_SKIN_TONE|"\u1F595\u1F3FF"|"\uD83D\uDD95\uD83C\uDFFF"|🖕🏿
+BACKHAND_INDEX_POINTING_DOWN|"\u1F447"|"\uD83D\uDC47"|👇
+BACKHAND_INDEX_POINTING_DOWN_LIGHT_SKIN_TONE|"\u1F447\u1F3FB"|"\uD83D\uDC47\uD83C\uDFFB"|👇🏻
+BACKHAND_INDEX_POINTING_DOWN_MEDIUM_LIGHT_SKIN_TONE|"\u1F447\u1F3FC"|"\uD83D\uDC47\uD83C\uDFFC"|👇🏼
+BACKHAND_INDEX_POINTING_DOWN_MEDIUM_SKIN_TONE|"\u1F447\u1F3FD"|"\uD83D\uDC47\uD83C\uDFFD"|👇🏽
+BACKHAND_INDEX_POINTING_DOWN_MEDIUM_DARK_SKIN_TONE|"\u1F447\u1F3FE"|"\uD83D\uDC47\uD83C\uDFFE"|👇🏾
+BACKHAND_INDEX_POINTING_DOWN_DARK_SKIN_TONE|"\u1F447\u1F3FF"|"\uD83D\uDC47\uD83C\uDFFF"|👇🏿
+VICTORY_HAND_LIGHT_SKIN_TONE|"\u270C\u1F3FB"|"\uD83C\uDFFB"|🏻
+VICTORY_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u270C\u1F3FC"|"\uD83C\uDFFC"|🏼
+VICTORY_HAND_MEDIUM_SKIN_TONE|"\u270C\u1F3FD"|"\uD83C\uDFFD"|🏽
+VICTORY_HAND_MEDIUM_DARK_SKIN_TONE|"\u270C\u1F3FE"|"\uD83C\uDFFE"|🏾
+VICTORY_HAND_DARK_SKIN_TONE|"\u270C\u1F3FF"|"\uD83C\uDFFF"|🏿
+CROSSED_FINGERS|"\u1F91E"|"\uD83E\uDD1E"|🤞
+CROSSED_FINGERS_LIGHT_SKIN_TONE|"\u1F91E\u1F3FB"|"\uD83E\uDD1E\uD83C\uDFFB"|🤞🏻
+CROSSED_FINGERS_MEDIUM_LIGHT_SKIN_TONE|"\u1F91E\u1F3FC"|"\uD83E\uDD1E\uD83C\uDFFC"|🤞🏼
+CROSSED_FINGERS_MEDIUM_SKIN_TONE|"\u1F91E\u1F3FD"|"\uD83E\uDD1E\uD83C\uDFFD"|🤞🏽
+CROSSED_FINGERS_MEDIUM_DARK_SKIN_TONE|"\u1F91E\u1F3FE"|"\uD83E\uDD1E\uD83C\uDFFE"|🤞🏾
+CROSSED_FINGERS_DARK_SKIN_TONE|"\u1F91E\u1F3FF"|"\uD83E\uDD1E\uD83C\uDFFF"|🤞🏿
+VULCAN_SALUTE|"\u1F596"|"\uD83D\uDD96"|🖖
+VULCAN_SALUTE_LIGHT_SKIN_TONE|"\u1F596\u1F3FB"|"\uD83D\uDD96\uD83C\uDFFB"|🖖🏻
+VULCAN_SALUTE_MEDIUM_LIGHT_SKIN_TONE|"\u1F596\u1F3FC"|"\uD83D\uDD96\uD83C\uDFFC"|🖖🏼
+VULCAN_SALUTE_MEDIUM_SKIN_TONE|"\u1F596\u1F3FD"|"\uD83D\uDD96\uD83C\uDFFD"|🖖🏽
+VULCAN_SALUTE_MEDIUM_DARK_SKIN_TONE|"\u1F596\u1F3FE"|"\uD83D\uDD96\uD83C\uDFFE"|🖖🏾
+VULCAN_SALUTE_DARK_SKIN_TONE|"\u1F596\u1F3FF"|"\uD83D\uDD96\uD83C\uDFFF"|🖖🏿
+SIGN_OF_THE_HORNS|"\u1F918"|"\uD83E\uDD18"|🤘
+SIGN_OF_THE_HORNS_LIGHT_SKIN_TONE|"\u1F918\u1F3FB"|"\uD83E\uDD18\uD83C\uDFFB"|🤘🏻
+SIGN_OF_THE_HORNS_MEDIUM_LIGHT_SKIN_TONE|"\u1F918\u1F3FC"|"\uD83E\uDD18\uD83C\uDFFC"|🤘🏼
+SIGN_OF_THE_HORNS_MEDIUM_SKIN_TONE|"\u1F918\u1F3FD"|"\uD83E\uDD18\uD83C\uDFFD"|🤘🏽
+SIGN_OF_THE_HORNS_MEDIUM_DARK_SKIN_TONE|"\u1F918\u1F3FE"|"\uD83E\uDD18\uD83C\uDFFE"|🤘🏾
+SIGN_OF_THE_HORNS_DARK_SKIN_TONE|"\u1F918\u1F3FF"|"\uD83E\uDD18\uD83C\uDFFF"|🤘🏿
+CALL_ME_HAND|"\u1F919"|"\uD83E\uDD19"|🤙
+CALL_ME_HAND_LIGHT_SKIN_TONE|"\u1F919\u1F3FB"|"\uD83E\uDD19\uD83C\uDFFB"|🤙🏻
+CALL_ME_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F919\u1F3FC"|"\uD83E\uDD19\uD83C\uDFFC"|🤙🏼
+CALL_ME_HAND_MEDIUM_SKIN_TONE|"\u1F919\u1F3FD"|"\uD83E\uDD19\uD83C\uDFFD"|🤙🏽
+CALL_ME_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F919\u1F3FE"|"\uD83E\uDD19\uD83C\uDFFE"|🤙🏾
+CALL_ME_HAND_DARK_SKIN_TONE|"\u1F919\u1F3FF"|"\uD83E\uDD19\uD83C\uDFFF"|🤙🏿
+HAND_WITH_FINGERS_SPLAYED|"\u1F590\uFE0F"|"\uD83D\uDD90"|🖐
+HAND_WITH_FINGERS_SPLAYED_LIGHT_SKIN_TONE|"\u1F590\u1F3FB"|"\uD83D\uDD90\uD83C\uDFFB"|🖐🏻
+HAND_WITH_FINGERS_SPLAYED_MEDIUM_LIGHT_SKIN_TONE|"\u1F590\u1F3FC"|"\uD83D\uDD90\uD83C\uDFFC"|🖐🏼
+HAND_WITH_FINGERS_SPLAYED_MEDIUM_SKIN_TONE|"\u1F590\u1F3FD"|"\uD83D\uDD90\uD83C\uDFFD"|🖐🏽
+HAND_WITH_FINGERS_SPLAYED_MEDIUM_DARK_SKIN_TONE|"\u1F590\u1F3FE"|"\uD83D\uDD90\uD83C\uDFFE"|🖐🏾
+HAND_WITH_FINGERS_SPLAYED_DARK_SKIN_TONE|"\u1F590\u1F3FF"|"\uD83D\uDD90\uD83C\uDFFF"|🖐🏿
+RAISED_HAND_LIGHT_SKIN_TONE|"\u270B\u1F3FB"|"\uD83C\uDFFB"|🏻
+RAISED_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u270B\u1F3FC"|"\uD83C\uDFFC"|🏼
+RAISED_HAND_MEDIUM_SKIN_TONE|"\u270B\u1F3FD"|"\uD83C\uDFFD"|🏽
+RAISED_HAND_MEDIUM_DARK_SKIN_TONE|"\u270B\u1F3FE"|"\uD83C\uDFFE"|🏾
+RAISED_HAND_DARK_SKIN_TONE|"\u270B\u1F3FF"|"\uD83C\uDFFF"|🏿
+OK_HAND|"\u1F44C"|"\uD83D\uDC4C"|👌
+OK_HAND_LIGHT_SKIN_TONE|"\u1F44C\u1F3FB"|"\uD83D\uDC4C\uD83C\uDFFB"|👌🏻
+OK_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F44C\u1F3FC"|"\uD83D\uDC4C\uD83C\uDFFC"|👌🏼
+OK_HAND_MEDIUM_SKIN_TONE|"\u1F44C\u1F3FD"|"\uD83D\uDC4C\uD83C\uDFFD"|👌🏽
+OK_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F44C\u1F3FE"|"\uD83D\uDC4C\uD83C\uDFFE"|👌🏾
+OK_HAND_DARK_SKIN_TONE|"\u1F44C\u1F3FF"|"\uD83D\uDC4C\uD83C\uDFFF"|👌🏿
+THUMBS_UP|"\u1F44D"|"\uD83D\uDC4D"|👍
+THUMBS_UP_LIGHT_SKIN_TONE|"\u1F44D\u1F3FB"|"\uD83D\uDC4D\uD83C\uDFFB"|👍🏻
+THUMBS_UP_MEDIUM_LIGHT_SKIN_TONE|"\u1F44D\u1F3FC"|"\uD83D\uDC4D\uD83C\uDFFC"|👍🏼
+THUMBS_UP_MEDIUM_SKIN_TONE|"\u1F44D\u1F3FD"|"\uD83D\uDC4D\uD83C\uDFFD"|👍🏽
+THUMBS_UP_MEDIUM_DARK_SKIN_TONE|"\u1F44D\u1F3FE"|"\uD83D\uDC4D\uD83C\uDFFE"|👍🏾
+THUMBS_UP_DARK_SKIN_TONE|"\u1F44D\u1F3FF"|"\uD83D\uDC4D\uD83C\uDFFF"|👍🏿
+THUMBS_DOWN|"\u1F44E"|"\uD83D\uDC4E"|👎
+THUMBS_DOWN_LIGHT_SKIN_TONE|"\u1F44E\u1F3FB"|"\uD83D\uDC4E\uD83C\uDFFB"|👎🏻
+THUMBS_DOWN_MEDIUM_LIGHT_SKIN_TONE|"\u1F44E\u1F3FC"|"\uD83D\uDC4E\uD83C\uDFFC"|👎🏼
+THUMBS_DOWN_MEDIUM_SKIN_TONE|"\u1F44E\u1F3FD"|"\uD83D\uDC4E\uD83C\uDFFD"|👎🏽
+THUMBS_DOWN_MEDIUM_DARK_SKIN_TONE|"\u1F44E\u1F3FE"|"\uD83D\uDC4E\uD83C\uDFFE"|👎🏾
+THUMBS_DOWN_DARK_SKIN_TONE|"\u1F44E\u1F3FF"|"\uD83D\uDC4E\uD83C\uDFFF"|👎🏿
+RAISED_FIST_LIGHT_SKIN_TONE|"\u270A\u1F3FB"|"\uD83C\uDFFB"|🏻
+RAISED_FIST_MEDIUM_LIGHT_SKIN_TONE|"\u270A\u1F3FC"|"\uD83C\uDFFC"|🏼
+RAISED_FIST_MEDIUM_SKIN_TONE|"\u270A\u1F3FD"|"\uD83C\uDFFD"|🏽
+RAISED_FIST_MEDIUM_DARK_SKIN_TONE|"\u270A\u1F3FE"|"\uD83C\uDFFE"|🏾
+RAISED_FIST_DARK_SKIN_TONE|"\u270A\u1F3FF"|"\uD83C\uDFFF"|🏿
+ONCOMING_FIST|"\u1F44A"|"\uD83D\uDC4A"|👊
+ONCOMING_FIST_LIGHT_SKIN_TONE|"\u1F44A\u1F3FB"|"\uD83D\uDC4A\uD83C\uDFFB"|👊🏻
+ONCOMING_FIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F44A\u1F3FC"|"\uD83D\uDC4A\uD83C\uDFFC"|👊🏼
+ONCOMING_FIST_MEDIUM_SKIN_TONE|"\u1F44A\u1F3FD"|"\uD83D\uDC4A\uD83C\uDFFD"|👊🏽
+ONCOMING_FIST_MEDIUM_DARK_SKIN_TONE|"\u1F44A\u1F3FE"|"\uD83D\uDC4A\uD83C\uDFFE"|👊🏾
+ONCOMING_FIST_DARK_SKIN_TONE|"\u1F44A\u1F3FF"|"\uD83D\uDC4A\uD83C\uDFFF"|👊🏿
+LEFT_FACING_FIST|"\u1F91B"|"\uD83E\uDD1B"|🤛
+LEFT_FACING_FIST_LIGHT_SKIN_TONE|"\u1F91B\u1F3FB"|"\uD83E\uDD1B\uD83C\uDFFB"|🤛🏻
+LEFT_FACING_FIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F91B\u1F3FC"|"\uD83E\uDD1B\uD83C\uDFFC"|🤛🏼
+LEFT_FACING_FIST_MEDIUM_SKIN_TONE|"\u1F91B\u1F3FD"|"\uD83E\uDD1B\uD83C\uDFFD"|🤛🏽
+LEFT_FACING_FIST_MEDIUM_DARK_SKIN_TONE|"\u1F91B\u1F3FE"|"\uD83E\uDD1B\uD83C\uDFFE"|🤛🏾
+LEFT_FACING_FIST_DARK_SKIN_TONE|"\u1F91B\u1F3FF"|"\uD83E\uDD1B\uD83C\uDFFF"|🤛🏿
+RIGHT_FACING_FIST|"\u1F91C"|"\uD83E\uDD1C"|🤜
+RIGHT_FACING_FIST_LIGHT_SKIN_TONE|"\u1F91C\u1F3FB"|"\uD83E\uDD1C\uD83C\uDFFB"|🤜🏻
+RIGHT_FACING_FIST_MEDIUM_LIGHT_SKIN_TONE|"\u1F91C\u1F3FC"|"\uD83E\uDD1C\uD83C\uDFFC"|🤜🏼
+RIGHT_FACING_FIST_MEDIUM_SKIN_TONE|"\u1F91C\u1F3FD"|"\uD83E\uDD1C\uD83C\uDFFD"|🤜🏽
+RIGHT_FACING_FIST_MEDIUM_DARK_SKIN_TONE|"\u1F91C\u1F3FE"|"\uD83E\uDD1C\uD83C\uDFFE"|🤜🏾
+RIGHT_FACING_FIST_DARK_SKIN_TONE|"\u1F91C\u1F3FF"|"\uD83E\uDD1C\uD83C\uDFFF"|🤜🏿
+RAISED_BACK_OF_HAND|"\u1F91A"|"\uD83E\uDD1A"|🤚
+RAISED_BACK_OF_HAND_LIGHT_SKIN_TONE|"\u1F91A\u1F3FB"|"\uD83E\uDD1A\uD83C\uDFFB"|🤚🏻
+RAISED_BACK_OF_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F91A\u1F3FC"|"\uD83E\uDD1A\uD83C\uDFFC"|🤚🏼
+RAISED_BACK_OF_HAND_MEDIUM_SKIN_TONE|"\u1F91A\u1F3FD"|"\uD83E\uDD1A\uD83C\uDFFD"|🤚🏽
+RAISED_BACK_OF_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F91A\u1F3FE"|"\uD83E\uDD1A\uD83C\uDFFE"|🤚🏾
+RAISED_BACK_OF_HAND_DARK_SKIN_TONE|"\u1F91A\u1F3FF"|"\uD83E\uDD1A\uD83C\uDFFF"|🤚🏿
+WAVING_HAND|"\u1F44B"|"\uD83D\uDC4B"|👋
+WAVING_HAND_LIGHT_SKIN_TONE|"\u1F44B\u1F3FB"|"\uD83D\uDC4B\uD83C\uDFFB"|👋🏻
+WAVING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u1F44B\u1F3FC"|"\uD83D\uDC4B\uD83C\uDFFC"|👋🏼
+WAVING_HAND_MEDIUM_SKIN_TONE|"\u1F44B\u1F3FD"|"\uD83D\uDC4B\uD83C\uDFFD"|👋🏽
+WAVING_HAND_MEDIUM_DARK_SKIN_TONE|"\u1F44B\u1F3FE"|"\uD83D\uDC4B\uD83C\uDFFE"|👋🏾
+WAVING_HAND_DARK_SKIN_TONE|"\u1F44B\u1F3FF"|"\uD83D\uDC4B\uD83C\uDFFF"|👋🏿
+LOVE_YOU_GESTURE|"\u1F91F"|"\uD83E\uDD1F"|🤟
+LOVE_YOU_GESTURE_LIGHT_SKIN_TONE|"\u1F91F\u1F3FB"|"\uD83E\uDD1F\uD83C\uDFFB"|🤟🏻
+LOVE_YOU_GESTURE_MEDIUM_LIGHT_SKIN_TONE|"\u1F91F\u1F3FC"|"\uD83E\uDD1F\uD83C\uDFFC"|🤟🏼
+LOVE_YOU_GESTURE_MEDIUM_SKIN_TONE|"\u1F91F\u1F3FD"|"\uD83E\uDD1F\uD83C\uDFFD"|🤟🏽
+LOVE_YOU_GESTURE_MEDIUM_DARK_SKIN_TONE|"\u1F91F\u1F3FE"|"\uD83E\uDD1F\uD83C\uDFFE"|🤟🏾
+LOVE_YOU_GESTURE_DARK_SKIN_TONE|"\u1F91F\u1F3FF"|"\uD83E\uDD1F\uD83C\uDFFF"|🤟🏿
+WRITING_HAND_LIGHT_SKIN_TONE|"\u270D\u1F3FB"|"\uD83C\uDFFB"|🏻
+WRITING_HAND_MEDIUM_LIGHT_SKIN_TONE|"\u270D\u1F3FC"|"\uD83C\uDFFC"|🏼
+WRITING_HAND_MEDIUM_SKIN_TONE|"\u270D\u1F3FD"|"\uD83C\uDFFD"|🏽
+WRITING_HAND_MEDIUM_DARK_SKIN_TONE|"\u270D\u1F3FE"|"\uD83C\uDFFE"|🏾
+WRITING_HAND_DARK_SKIN_TONE|"\u270D\u1F3FF"|"\uD83C\uDFFF"|🏿
+CLAPPING_HANDS|"\u1F44F"|"\uD83D\uDC4F"|👏
+CLAPPING_HANDS_LIGHT_SKIN_TONE|"\u1F44F\u1F3FB"|"\uD83D\uDC4F\uD83C\uDFFB"|👏🏻
+CLAPPING_HANDS_MEDIUM_LIGHT_SKIN_TONE|"\u1F44F\u1F3FC"|"\uD83D\uDC4F\uD83C\uDFFC"|👏🏼
+CLAPPING_HANDS_MEDIUM_SKIN_TONE|"\u1F44F\u1F3FD"|"\uD83D\uDC4F\uD83C\uDFFD"|👏🏽
+CLAPPING_HANDS_MEDIUM_DARK_SKIN_TONE|"\u1F44F\u1F3FE"|"\uD83D\uDC4F\uD83C\uDFFE"|👏🏾
+CLAPPING_HANDS_DARK_SKIN_TONE|"\u1F44F\u1F3FF"|"\uD83D\uDC4F\uD83C\uDFFF"|👏🏿
+OPEN_HANDS|"\u1F450"|"\uD83D\uDC50"|👐
+OPEN_HANDS_LIGHT_SKIN_TONE|"\u1F450\u1F3FB"|"\uD83D\uDC50\uD83C\uDFFB"|👐🏻
+OPEN_HANDS_MEDIUM_LIGHT_SKIN_TONE|"\u1F450\u1F3FC"|"\uD83D\uDC50\uD83C\uDFFC"|👐🏼
+OPEN_HANDS_MEDIUM_SKIN_TONE|"\u1F450\u1F3FD"|"\uD83D\uDC50\uD83C\uDFFD"|👐🏽
+OPEN_HANDS_MEDIUM_DARK_SKIN_TONE|"\u1F450\u1F3FE"|"\uD83D\uDC50\uD83C\uDFFE"|👐🏾
+OPEN_HANDS_DARK_SKIN_TONE|"\u1F450\u1F3FF"|"\uD83D\uDC50\uD83C\uDFFF"|👐🏿
+RAISING_HANDS|"\u1F64C"|"\uD83D\uDE4C"|🙌
+RAISING_HANDS_LIGHT_SKIN_TONE|"\u1F64C\u1F3FB"|"\uD83D\uDE4C\uD83C\uDFFB"|🙌🏻
+RAISING_HANDS_MEDIUM_LIGHT_SKIN_TONE|"\u1F64C\u1F3FC"|"\uD83D\uDE4C\uD83C\uDFFC"|🙌🏼
+RAISING_HANDS_MEDIUM_SKIN_TONE|"\u1F64C\u1F3FD"|"\uD83D\uDE4C\uD83C\uDFFD"|🙌🏽
+RAISING_HANDS_MEDIUM_DARK_SKIN_TONE|"\u1F64C\u1F3FE"|"\uD83D\uDE4C\uD83C\uDFFE"|🙌🏾
+RAISING_HANDS_DARK_SKIN_TONE|"\u1F64C\u1F3FF"|"\uD83D\uDE4C\uD83C\uDFFF"|🙌🏿
+PALMS_UP_TOGETHER|"\u1F932"|"\uD83E\uDD32"|🤲
+PALMS_UP_TOGETHER_LIGHT_SKIN_TONE|"\u1F932\u1F3FB"|"\uD83E\uDD32\uD83C\uDFFB"|🤲🏻
+PALMS_UP_TOGETHER_MEDIUM_LIGHT_SKIN_TONE|"\u1F932\u1F3FC"|"\uD83E\uDD32\uD83C\uDFFC"|🤲🏼
+PALMS_UP_TOGETHER_MEDIUM_SKIN_TONE|"\u1F932\u1F3FD"|"\uD83E\uDD32\uD83C\uDFFD"|🤲🏽
+PALMS_UP_TOGETHER_MEDIUM_DARK_SKIN_TONE|"\u1F932\u1F3FE"|"\uD83E\uDD32\uD83C\uDFFE"|🤲🏾
+PALMS_UP_TOGETHER_DARK_SKIN_TONE|"\u1F932\u1F3FF"|"\uD83E\uDD32\uD83C\uDFFF"|🤲🏿
+FOLDED_HANDS|"\u1F64F"|"\uD83D\uDE4F"|🙏
+FOLDED_HANDS_LIGHT_SKIN_TONE|"\u1F64F\u1F3FB"|"\uD83D\uDE4F\uD83C\uDFFB"|🙏🏻
+FOLDED_HANDS_MEDIUM_LIGHT_SKIN_TONE|"\u1F64F\u1F3FC"|"\uD83D\uDE4F\uD83C\uDFFC"|🙏🏼
+FOLDED_HANDS_MEDIUM_SKIN_TONE|"\u1F64F\u1F3FD"|"\uD83D\uDE4F\uD83C\uDFFD"|🙏🏽
+FOLDED_HANDS_MEDIUM_DARK_SKIN_TONE|"\u1F64F\u1F3FE"|"\uD83D\uDE4F\uD83C\uDFFE"|🙏🏾
+FOLDED_HANDS_DARK_SKIN_TONE|"\u1F64F\u1F3FF"|"\uD83D\uDE4F\uD83C\uDFFF"|🙏🏿
+HANDSHAKE|"\u1F91D"|"\uD83E\uDD1D"|🤝
+NAIL_POLISH|"\u1F485"|"\uD83D\uDC85"|💅
+NAIL_POLISH_LIGHT_SKIN_TONE|"\u1F485\u1F3FB"|"\uD83D\uDC85\uD83C\uDFFB"|💅🏻
+NAIL_POLISH_MEDIUM_LIGHT_SKIN_TONE|"\u1F485\u1F3FC"|"\uD83D\uDC85\uD83C\uDFFC"|💅🏼
+NAIL_POLISH_MEDIUM_SKIN_TONE|"\u1F485\u1F3FD"|"\uD83D\uDC85\uD83C\uDFFD"|💅🏽
+NAIL_POLISH_MEDIUM_DARK_SKIN_TONE|"\u1F485\u1F3FE"|"\uD83D\uDC85\uD83C\uDFFE"|💅🏾
+NAIL_POLISH_DARK_SKIN_TONE|"\u1F485\u1F3FF"|"\uD83D\uDC85\uD83C\uDFFF"|💅🏿
+EAR|"\u1F442"|"\uD83D\uDC42"|👂
+EAR_LIGHT_SKIN_TONE|"\u1F442\u1F3FB"|"\uD83D\uDC42\uD83C\uDFFB"|👂🏻
+EAR_MEDIUM_LIGHT_SKIN_TONE|"\u1F442\u1F3FC"|"\uD83D\uDC42\uD83C\uDFFC"|👂🏼
+EAR_MEDIUM_SKIN_TONE|"\u1F442\u1F3FD"|"\uD83D\uDC42\uD83C\uDFFD"|👂🏽
+EAR_MEDIUM_DARK_SKIN_TONE|"\u1F442\u1F3FE"|"\uD83D\uDC42\uD83C\uDFFE"|👂🏾
+EAR_DARK_SKIN_TONE|"\u1F442\u1F3FF"|"\uD83D\uDC42\uD83C\uDFFF"|👂🏿
+NOSE|"\u1F443"|"\uD83D\uDC43"|👃
+NOSE_LIGHT_SKIN_TONE|"\u1F443\u1F3FB"|"\uD83D\uDC43\uD83C\uDFFB"|👃🏻
+NOSE_MEDIUM_LIGHT_SKIN_TONE|"\u1F443\u1F3FC"|"\uD83D\uDC43\uD83C\uDFFC"|👃🏼
+NOSE_MEDIUM_SKIN_TONE|"\u1F443\u1F3FD"|"\uD83D\uDC43\uD83C\uDFFD"|👃🏽
+NOSE_MEDIUM_DARK_SKIN_TONE|"\u1F443\u1F3FE"|"\uD83D\uDC43\uD83C\uDFFE"|👃🏾
+NOSE_DARK_SKIN_TONE|"\u1F443\u1F3FF"|"\uD83D\uDC43\uD83C\uDFFF"|👃🏿
+RED_HAIRED|"\u1F9B0"|"\uD83E\uDDB0"|🦰
+CURLY_HAIRED|"\u1F9B1"|"\uD83E\uDDB1"|🦱
+BALD|"\u1F9B2"|"\uD83E\uDDB2"|🦲
+WHITE_HAIRED|"\u1F9B3"|"\uD83E\uDDB3"|🦳
+FOOTPRINTS|"\u1F463"|"\uD83D\uDC63"|👣
+EYES|"\u1F440"|"\uD83D\uDC40"|👀
+EYE|"\u1F441\uFE0F"|"\uD83D\uDC41"|👁
+EYE_IN_SPEECH_BUBBLE|"\u1F441\uFE0F\u200D\u1F5E8\uFE0F"|"\uD83D\uDC41\uD83D\uDDE8"|👁🗨
+BRAIN|"\u1F9E0"|"\uD83E\uDDE0"|🧠
+BONE|"\u1F9B4"|"\uD83E\uDDB4"|🦴
+TOOTH|"\u1F9B7"|"\uD83E\uDDB7"|🦷
+TONGUE|"\u1F445"|"\uD83D\uDC45"|👅
+MOUTH|"\u1F444"|"\uD83D\uDC44"|👄
+KISS_MARK|"\u1F48B"|"\uD83D\uDC8B"|💋
+HEART_WITH_ARROW|"\u1F498"|"\uD83D\uDC98"|💘
+BEATING_HEART|"\u1F493"|"\uD83D\uDC93"|💓
+BROKEN_HEART|"\u1F494"|"\uD83D\uDC94"|💔
+TWO_HEARTS|"\u1F495"|"\uD83D\uDC95"|💕
+SPARKLING_HEART|"\u1F496"|"\uD83D\uDC96"|💖
+GROWING_HEART|"\u1F497"|"\uD83D\uDC97"|💗
+BLUE_HEART|"\u1F499"|"\uD83D\uDC99"|💙
+GREEN_HEART|"\u1F49A"|"\uD83D\uDC9A"|💚
+YELLOW_HEART|"\u1F49B"|"\uD83D\uDC9B"|💛
+ORANGE_HEART|"\u1F9E1"|"\uD83E\uDDE1"|🧡
+PURPLE_HEART|"\u1F49C"|"\uD83D\uDC9C"|💜
+BLACK_HEART|"\u1F5A4"|"\uD83D\uDDA4"|🖤
+HEART_WITH_RIBBON|"\u1F49D"|"\uD83D\uDC9D"|💝
+REVOLVING_HEARTS|"\u1F49E"|"\uD83D\uDC9E"|💞
+HEART_DECORATION|"\u1F49F"|"\uD83D\uDC9F"|💟
+LOVE_LETTER|"\u1F48C"|"\uD83D\uDC8C"|💌
+ZZZ|"\u1F4A4"|"\uD83D\uDCA4"|💤
+ANGER_SYMBOL|"\u1F4A2"|"\uD83D\uDCA2"|💢
+BOMB|"\u1F4A3"|"\uD83D\uDCA3"|💣
+COLLISION|"\u1F4A5"|"\uD83D\uDCA5"|💥
+SWEAT_DROPLETS|"\u1F4A6"|"\uD83D\uDCA6"|💦
+DASHING_AWAY|"\u1F4A8"|"\uD83D\uDCA8"|💨
+DIZZY|"\u1F4AB"|"\uD83D\uDCAB"|💫
+SPEECH_BALLOON|"\u1F4AC"|"\uD83D\uDCAC"|💬
+LEFT_SPEECH_BUBBLE|"\u1F5E8\uFE0F"|"\uD83D\uDDE8"|🗨
+RIGHT_ANGER_BUBBLE|"\u1F5EF\uFE0F"|"\uD83D\uDDEF"|🗯
+THOUGHT_BALLOON|"\u1F4AD"|"\uD83D\uDCAD"|💭
+HOLE|"\u1F573\uFE0F"|"\uD83D\uDD73"|🕳
+GLASSES|"\u1F453"|"\uD83D\uDC53"|👓
+SUNGLASSES|"\u1F576\uFE0F"|"\uD83D\uDD76"|🕶
+GOGGLES|"\u1F97D"|"\uD83E\uDD7D"|🥽
+LAB_COAT|"\u1F97C"|"\uD83E\uDD7C"|🥼
+NECKTIE|"\u1F454"|"\uD83D\uDC54"|👔
+T_SHIRT|"\u1F455"|"\uD83D\uDC55"|👕
+JEANS|"\u1F456"|"\uD83D\uDC56"|👖
+SCARF|"\u1F9E3"|"\uD83E\uDDE3"|🧣
+GLOVES|"\u1F9E4"|"\uD83E\uDDE4"|🧤
+COAT|"\u1F9E5"|"\uD83E\uDDE5"|🧥
+SOCKS|"\u1F9E6"|"\uD83E\uDDE6"|🧦
+DRESS|"\u1F457"|"\uD83D\uDC57"|👗
+KIMONO|"\u1F458"|"\uD83D\uDC58"|👘
+BIKINI|"\u1F459"|"\uD83D\uDC59"|👙
+WOMAN_S_CLOTHES|"\u1F45A"|"\uD83D\uDC5A"|👚
+PURSE|"\u1F45B"|"\uD83D\uDC5B"|👛
+HANDBAG|"\u1F45C"|"\uD83D\uDC5C"|👜
+CLUTCH_BAG|"\u1F45D"|"\uD83D\uDC5D"|👝
+SHOPPING_BAGS|"\u1F6CD\uFE0F"|"\uD83D\uDECD"|🛍
+SCHOOL_BACKPACK|"\u1F392"|"\uD83C\uDF92"|🎒
+MAN_S_SHOE|"\u1F45E"|"\uD83D\uDC5E"|👞
+RUNNING_SHOE|"\u1F45F"|"\uD83D\uDC5F"|👟
+HIKING_BOOT|"\u1F97E"|"\uD83E\uDD7E"|🥾
+WOMAN_S_FLAT_SHOE|"\u1F97F"|"\uD83E\uDD7F"|🥿
+HIGH_HEELED_SHOE|"\u1F460"|"\uD83D\uDC60"|👠
+WOMAN_S_SANDAL|"\u1F461"|"\uD83D\uDC61"|👡
+WOMAN_S_BOOT|"\u1F462"|"\uD83D\uDC62"|👢
+CROWN|"\u1F451"|"\uD83D\uDC51"|👑
+WOMAN_S_HAT|"\u1F452"|"\uD83D\uDC52"|👒
+TOP_HAT|"\u1F3A9"|"\uD83C\uDFA9"|🎩
+GRADUATION_CAP|"\u1F393"|"\uD83C\uDF93"|🎓
+BILLED_CAP|"\u1F9E2"|"\uD83E\uDDE2"|🧢
+PRAYER_BEADS|"\u1F4FF"|"\uD83D\uDCFF"|📿
+LIPSTICK|"\u1F484"|"\uD83D\uDC84"|💄
+RING|"\u1F48D"|"\uD83D\uDC8D"|💍
+GEM_STONE|"\u1F48E"|"\uD83D\uDC8E"|💎
+MONKEY_FACE|"\u1F435"|"\uD83D\uDC35"|🐵
+MONKEY|"\u1F412"|"\uD83D\uDC12"|🐒
+GORILLA|"\u1F98D"|"\uD83E\uDD8D"|🦍
+DOG_FACE|"\u1F436"|"\uD83D\uDC36"|🐶
+DOG|"\u1F415"|"\uD83D\uDC15"|🐕
+POODLE|"\u1F429"|"\uD83D\uDC29"|🐩
+WOLF_FACE|"\u1F43A"|"\uD83D\uDC3A"|🐺
+FOX_FACE|"\u1F98A"|"\uD83E\uDD8A"|🦊
+RACCOON|"\u1F99D"|"\uD83E\uDD9D"|🦝
+CAT_FACE|"\u1F431"|"\uD83D\uDC31"|🐱
+CAT|"\u1F408"|"\uD83D\uDC08"|🐈
+LION_FACE|"\u1F981"|"\uD83E\uDD81"|🦁
+TIGER_FACE|"\u1F42F"|"\uD83D\uDC2F"|🐯
+TIGER|"\u1F405"|"\uD83D\uDC05"|🐅
+LEOPARD|"\u1F406"|"\uD83D\uDC06"|🐆
+HORSE_FACE|"\u1F434"|"\uD83D\uDC34"|🐴
+HORSE|"\u1F40E"|"\uD83D\uDC0E"|🐎
+UNICORN_FACE|"\u1F984"|"\uD83E\uDD84"|🦄
+ZEBRA|"\u1F993"|"\uD83E\uDD93"|🦓
+DEER|"\u1F98C"|"\uD83E\uDD8C"|🦌
+COW_FACE|"\u1F42E"|"\uD83D\uDC2E"|🐮
+OX|"\u1F402"|"\uD83D\uDC02"|🐂
+WATER_BUFFALO|"\u1F403"|"\uD83D\uDC03"|🐃
+COW|"\u1F404"|"\uD83D\uDC04"|🐄
+PIG_FACE|"\u1F437"|"\uD83D\uDC37"|🐷
+PIG|"\u1F416"|"\uD83D\uDC16"|🐖
+BOAR|"\u1F417"|"\uD83D\uDC17"|🐗
+PIG_NOSE|"\u1F43D"|"\uD83D\uDC3D"|🐽
+RAM|"\u1F40F"|"\uD83D\uDC0F"|🐏
+EWE|"\u1F411"|"\uD83D\uDC11"|🐑
+GOAT|"\u1F410"|"\uD83D\uDC10"|🐐
+CAMEL|"\u1F42A"|"\uD83D\uDC2A"|🐪
+TWO_HUMP_CAMEL|"\u1F42B"|"\uD83D\uDC2B"|🐫
+LLAMA|"\u1F999"|"\uD83E\uDD99"|🦙
+GIRAFFE|"\u1F992"|"\uD83E\uDD92"|🦒
+ELEPHANT|"\u1F418"|"\uD83D\uDC18"|🐘
+RHINOCEROS|"\u1F98F"|"\uD83E\uDD8F"|🦏
+HIPPOPOTAMUS|"\u1F99B"|"\uD83E\uDD9B"|🦛
+MOUSE_FACE|"\u1F42D"|"\uD83D\uDC2D"|🐭
+MOUSE|"\u1F401"|"\uD83D\uDC01"|🐁
+RAT|"\u1F400"|"\uD83D\uDC00"|🐀
+HAMSTER_FACE|"\u1F439"|"\uD83D\uDC39"|🐹
+RABBIT_FACE|"\u1F430"|"\uD83D\uDC30"|🐰
+RABBIT|"\u1F407"|"\uD83D\uDC07"|🐇
+CHIPMUNK|"\u1F43F\uFE0F"|"\uD83D\uDC3F"|🐿
+HEDGEHOG|"\u1F994"|"\uD83E\uDD94"|🦔
+BAT|"\u1F987"|"\uD83E\uDD87"|🦇
+BEAR_FACE|"\u1F43B"|"\uD83D\uDC3B"|🐻
+KOALA|"\u1F428"|"\uD83D\uDC28"|🐨
+PANDA_FACE|"\u1F43C"|"\uD83D\uDC3C"|🐼
+KANGAROO|"\u1F998"|"\uD83E\uDD98"|🦘
+BADGER|"\u1F9A1"|"\uD83E\uDDA1"|🦡
+PAW_PRINTS|"\u1F43E"|"\uD83D\uDC3E"|🐾
+TURKEY|"\u1F983"|"\uD83E\uDD83"|🦃
+CHICKEN|"\u1F414"|"\uD83D\uDC14"|🐔
+ROOSTER|"\u1F413"|"\uD83D\uDC13"|🐓
+HATCHING_CHICK|"\u1F423"|"\uD83D\uDC23"|🐣
+BABY_CHICK|"\u1F424"|"\uD83D\uDC24"|🐤
+FRONT_FACING_BABY_CHICK|"\u1F425"|"\uD83D\uDC25"|🐥
+BIRD|"\u1F426"|"\uD83D\uDC26"|🐦
+PENGUIN|"\u1F427"|"\uD83D\uDC27"|🐧
+DOVE|"\u1F54A\uFE0F"|"\uD83D\uDD4A"|🕊
+EAGLE|"\u1F985"|"\uD83E\uDD85"|🦅
+DUCK|"\u1F986"|"\uD83E\uDD86"|🦆
+SWAN|"\u1F9A2"|"\uD83E\uDDA2"|🦢
+OWL|"\u1F989"|"\uD83E\uDD89"|🦉
+PEACOCK|"\u1F99A"|"\uD83E\uDD9A"|🦚
+PARROT|"\u1F99C"|"\uD83E\uDD9C"|🦜
+FROG_FACE|"\u1F438"|"\uD83D\uDC38"|🐸
+CROCODILE|"\u1F40A"|"\uD83D\uDC0A"|🐊
+TURTLE|"\u1F422"|"\uD83D\uDC22"|🐢
+LIZARD|"\u1F98E"|"\uD83E\uDD8E"|🦎
+SNAKE|"\u1F40D"|"\uD83D\uDC0D"|🐍
+DRAGON_FACE|"\u1F432"|"\uD83D\uDC32"|🐲
+DRAGON|"\u1F409"|"\uD83D\uDC09"|🐉
+SAUROPOD|"\u1F995"|"\uD83E\uDD95"|🦕
+T_REX|"\u1F996"|"\uD83E\uDD96"|🦖
+SPOUTING_WHALE|"\u1F433"|"\uD83D\uDC33"|🐳
+WHALE|"\u1F40B"|"\uD83D\uDC0B"|🐋
+DOLPHIN|"\u1F42C"|"\uD83D\uDC2C"|🐬
+FISH|"\u1F41F"|"\uD83D\uDC1F"|🐟
+TROPICAL_FISH|"\u1F420"|"\uD83D\uDC20"|🐠
+BLOWFISH|"\u1F421"|"\uD83D\uDC21"|🐡
+SHARK|"\u1F988"|"\uD83E\uDD88"|🦈
+OCTOPUS|"\u1F419"|"\uD83D\uDC19"|🐙
+SPIRAL_SHELL|"\u1F41A"|"\uD83D\uDC1A"|🐚
+CRAB|"\u1F980"|"\uD83E\uDD80"|🦀
+LOBSTER|"\u1F99E"|"\uD83E\uDD9E"|🦞
+SHRIMP|"\u1F990"|"\uD83E\uDD90"|🦐
+SQUID|"\u1F991"|"\uD83E\uDD91"|🦑
+SNAIL|"\u1F40C"|"\uD83D\uDC0C"|🐌
+BUTTERFLY|"\u1F98B"|"\uD83E\uDD8B"|🦋
+BUG|"\u1F41B"|"\uD83D\uDC1B"|🐛
+ANT|"\u1F41C"|"\uD83D\uDC1C"|🐜
+HONEYBEE|"\u1F41D"|"\uD83D\uDC1D"|🐝
+LADY_BEETLE|"\u1F41E"|"\uD83D\uDC1E"|🐞
+CRICKET|"\u1F997"|"\uD83E\uDD97"|🦗
+SPIDER|"\u1F577\uFE0F"|"\uD83D\uDD77"|🕷
+SPIDER_WEB|"\u1F578\uFE0F"|"\uD83D\uDD78"|🕸
+SCORPION|"\u1F982"|"\uD83E\uDD82"|🦂
+MOSQUITO|"\u1F99F"|"\uD83E\uDD9F"|🦟
+MICROBE|"\u1F9A0"|"\uD83E\uDDA0"|🦠
+BOUQUET|"\u1F490"|"\uD83D\uDC90"|💐
+CHERRY_BLOSSOM|"\u1F338"|"\uD83C\uDF38"|🌸
+WHITE_FLOWER|"\u1F4AE"|"\uD83D\uDCAE"|💮
+ROSETTE|"\u1F3F5\uFE0F"|"\uD83C\uDFF5"|🏵
+ROSE|"\u1F339"|"\uD83C\uDF39"|🌹
+WILTED_FLOWER|"\u1F940"|"\uD83E\uDD40"|🥀
+HIBISCUS|"\u1F33A"|"\uD83C\uDF3A"|🌺
+SUNFLOWER|"\u1F33B"|"\uD83C\uDF3B"|🌻
+BLOSSOM|"\u1F33C"|"\uD83C\uDF3C"|🌼
+TULIP|"\u1F337"|"\uD83C\uDF37"|🌷
+SEEDLING|"\u1F331"|"\uD83C\uDF31"|🌱
+EVERGREEN_TREE|"\u1F332"|"\uD83C\uDF32"|🌲
+DECIDUOUS_TREE|"\u1F333"|"\uD83C\uDF33"|🌳
+PALM_TREE|"\u1F334"|"\uD83C\uDF34"|🌴
+CACTUS|"\u1F335"|"\uD83C\uDF35"|🌵
+SHEAF_OF_RICE|"\u1F33E"|"\uD83C\uDF3E"|🌾
+HERB|"\u1F33F"|"\uD83C\uDF3F"|🌿
+FOUR_LEAF_CLOVER|"\u1F340"|"\uD83C\uDF40"|🍀
+MAPLE_LEAF|"\u1F341"|"\uD83C\uDF41"|🍁
+FALLEN_LEAF|"\u1F342"|"\uD83C\uDF42"|🍂
+LEAF_FLUTTERING_IN_WIND|"\u1F343"|"\uD83C\uDF43"|🍃
+GRAPES|"\u1F347"|"\uD83C\uDF47"|🍇
+MELON|"\u1F348"|"\uD83C\uDF48"|🍈
+WATERMELON|"\u1F349"|"\uD83C\uDF49"|🍉
+TANGERINE|"\u1F34A"|"\uD83C\uDF4A"|🍊
+LEMON|"\u1F34B"|"\uD83C\uDF4B"|🍋
+BANANA|"\u1F34C"|"\uD83C\uDF4C"|🍌
+PINEAPPLE|"\u1F34D"|"\uD83C\uDF4D"|🍍
+MANGO|"\u1F96D"|"\uD83E\uDD6D"|🥭
+RED_APPLE|"\u1F34E"|"\uD83C\uDF4E"|🍎
+GREEN_APPLE|"\u1F34F"|"\uD83C\uDF4F"|🍏
+PEAR|"\u1F350"|"\uD83C\uDF50"|🍐
+PEACH|"\u1F351"|"\uD83C\uDF51"|🍑
+CHERRIES|"\u1F352"|"\uD83C\uDF52"|🍒
+STRAWBERRY|"\u1F353"|"\uD83C\uDF53"|🍓
+KIWI_FRUIT|"\u1F95D"|"\uD83E\uDD5D"|🥝
+TOMATO|"\u1F345"|"\uD83C\uDF45"|🍅
+COCONUT|"\u1F965"|"\uD83E\uDD65"|🥥
+AVOCADO|"\u1F951"|"\uD83E\uDD51"|🥑
+EGGPLANT|"\u1F346"|"\uD83C\uDF46"|🍆
+POTATO|"\u1F954"|"\uD83E\uDD54"|🥔
+CARROT|"\u1F955"|"\uD83E\uDD55"|🥕
+EAR_OF_CORN|"\u1F33D"|"\uD83C\uDF3D"|🌽
+HOT_PEPPER|"\u1F336\uFE0F"|"\uD83C\uDF36"|🌶
+CUCUMBER|"\u1F952"|"\uD83E\uDD52"|🥒
+LEAFY_GREEN|"\u1F96C"|"\uD83E\uDD6C"|🥬
+BROCCOLI|"\u1F966"|"\uD83E\uDD66"|🥦
+MUSHROOM|"\u1F344"|"\uD83C\uDF44"|🍄
+PEANUTS|"\u1F95C"|"\uD83E\uDD5C"|🥜
+CHESTNUT|"\u1F330"|"\uD83C\uDF30"|🌰
+BREAD|"\u1F35E"|"\uD83C\uDF5E"|🍞
+CROISSANT|"\u1F950"|"\uD83E\uDD50"|🥐
+BAGUETTE_BREAD|"\u1F956"|"\uD83E\uDD56"|🥖
+PRETZEL|"\u1F968"|"\uD83E\uDD68"|🥨
+BAGEL|"\u1F96F"|"\uD83E\uDD6F"|🥯
+PANCAKES|"\u1F95E"|"\uD83E\uDD5E"|🥞
+CHEESE_WEDGE|"\u1F9C0"|"\uD83E\uDDC0"|🧀
+MEAT_ON_BONE|"\u1F356"|"\uD83C\uDF56"|🍖
+POULTRY_LEG|"\u1F357"|"\uD83C\uDF57"|🍗
+CUT_OF_MEAT|"\u1F969"|"\uD83E\uDD69"|🥩
+BACON|"\u1F953"|"\uD83E\uDD53"|🥓
+HAMBURGER|"\u1F354"|"\uD83C\uDF54"|🍔
+FRENCH_FRIES|"\u1F35F"|"\uD83C\uDF5F"|🍟
+PIZZA|"\u1F355"|"\uD83C\uDF55"|🍕
+HOT_DOG|"\u1F32D"|"\uD83C\uDF2D"|🌭
+SANDWICH|"\u1F96A"|"\uD83E\uDD6A"|🥪
+TACO|"\u1F32E"|"\uD83C\uDF2E"|🌮
+BURRITO|"\u1F32F"|"\uD83C\uDF2F"|🌯
+STUFFED_FLATBREAD|"\u1F959"|"\uD83E\uDD59"|🥙
+EGG|"\u1F95A"|"\uD83E\uDD5A"|🥚
+COOKING|"\u1F373"|"\uD83C\uDF73"|🍳
+SHALLOW_PAN_OF_FOOD|"\u1F958"|"\uD83E\uDD58"|🥘
+POT_OF_FOOD|"\u1F372"|"\uD83C\uDF72"|🍲
+BOWL_WITH_SPOON|"\u1F963"|"\uD83E\uDD63"|🥣
+GREEN_SALAD|"\u1F957"|"\uD83E\uDD57"|🥗
+POPCORN|"\u1F37F"|"\uD83C\uDF7F"|🍿
+SALT|"\u1F9C2"|"\uD83E\uDDC2"|🧂
+CANNED_FOOD|"\u1F96B"|"\uD83E\uDD6B"|🥫
+BENTO_BOX|"\u1F371"|"\uD83C\uDF71"|🍱
+RICE_CRACKER|"\u1F358"|"\uD83C\uDF58"|🍘
+RICE_BALL|"\u1F359"|"\uD83C\uDF59"|🍙
+COOKED_RICE|"\u1F35A"|"\uD83C\uDF5A"|🍚
+CURRY_RICE|"\u1F35B"|"\uD83C\uDF5B"|🍛
+STEAMING_BOWL|"\u1F35C"|"\uD83C\uDF5C"|🍜
+SPAGHETTI|"\u1F35D"|"\uD83C\uDF5D"|🍝
+ROASTED_SWEET_POTATO|"\u1F360"|"\uD83C\uDF60"|🍠
+ODEN|"\u1F362"|"\uD83C\uDF62"|🍢
+SUSHI|"\u1F363"|"\uD83C\uDF63"|🍣
+FRIED_SHRIMP|"\u1F364"|"\uD83C\uDF64"|🍤
+FISH_CAKE_WITH_SWIRL|"\u1F365"|"\uD83C\uDF65"|🍥
+MOON_CAKE|"\u1F96E"|"\uD83E\uDD6E"|🥮
+DANGO|"\u1F361"|"\uD83C\uDF61"|🍡
+DUMPLING|"\u1F95F"|"\uD83E\uDD5F"|🥟
+FORTUNE_COOKIE|"\u1F960"|"\uD83E\uDD60"|🥠
+TAKEOUT_BOX|"\u1F961"|"\uD83E\uDD61"|🥡
+SOFT_ICE_CREAM|"\u1F366"|"\uD83C\uDF66"|🍦
+SHAVED_ICE|"\u1F367"|"\uD83C\uDF67"|🍧
+ICE_CREAM|"\u1F368"|"\uD83C\uDF68"|🍨
+DOUGHNUT|"\u1F369"|"\uD83C\uDF69"|🍩
+COOKIE|"\u1F36A"|"\uD83C\uDF6A"|🍪
+BIRTHDAY_CAKE|"\u1F382"|"\uD83C\uDF82"|🎂
+SHORTCAKE|"\u1F370"|"\uD83C\uDF70"|🍰
+CUPCAKE|"\u1F9C1"|"\uD83E\uDDC1"|🧁
+PIE|"\u1F967"|"\uD83E\uDD67"|🥧
+CHOCOLATE_BAR|"\u1F36B"|"\uD83C\uDF6B"|🍫
+CANDY|"\u1F36C"|"\uD83C\uDF6C"|🍬
+LOLLIPOP|"\u1F36D"|"\uD83C\uDF6D"|🍭
+CUSTARD|"\u1F36E"|"\uD83C\uDF6E"|🍮
+HONEY_POT|"\u1F36F"|"\uD83C\uDF6F"|🍯
+BABY_BOTTLE|"\u1F37C"|"\uD83C\uDF7C"|🍼
+GLASS_OF_MILK|"\u1F95B"|"\uD83E\uDD5B"|🥛
+TEACUP_WITHOUT_HANDLE|"\u1F375"|"\uD83C\uDF75"|🍵
+SAKE|"\u1F376"|"\uD83C\uDF76"|🍶
+BOTTLE_WITH_POPPING_CORK|"\u1F37E"|"\uD83C\uDF7E"|🍾
+WINE_GLASS|"\u1F377"|"\uD83C\uDF77"|🍷
+COCKTAIL_GLASS|"\u1F378"|"\uD83C\uDF78"|🍸
+TROPICAL_DRINK|"\u1F379"|"\uD83C\uDF79"|🍹
+BEER_MUG|"\u1F37A"|"\uD83C\uDF7A"|🍺
+CLINKING_BEER_MUGS|"\u1F37B"|"\uD83C\uDF7B"|🍻
+CLINKING_GLASSES|"\u1F942"|"\uD83E\uDD42"|🥂
+TUMBLER_GLASS|"\u1F943"|"\uD83E\uDD43"|🥃
+CUP_WITH_STRAW|"\u1F964"|"\uD83E\uDD64"|🥤
+CHOPSTICKS|"\u1F962"|"\uD83E\uDD62"|🥢
+FORK_AND_KNIFE_WITH_PLATE|"\u1F37D\uFE0F"|"\uD83C\uDF7D"|🍽
+FORK_AND_KNIFE|"\u1F374"|"\uD83C\uDF74"|🍴
+SPOON|"\u1F944"|"\uD83E\uDD44"|🥄
+KITCHEN_KNIFE|"\u1F52A"|"\uD83D\uDD2A"|🔪
+AMPHORA|"\u1F3FA"|"\uD83C\uDFFA"|🏺
+GLOBE_SHOWING_EUROPE_AFRICA|"\u1F30D"|"\uD83C\uDF0D"|🌍
+GLOBE_SHOWING_AMERICAS|"\u1F30E"|"\uD83C\uDF0E"|🌎
+GLOBE_SHOWING_ASIA_AUSTRALIA|"\u1F30F"|"\uD83C\uDF0F"|🌏
+GLOBE_WITH_MERIDIANS|"\u1F310"|"\uD83C\uDF10"|🌐
+WORLD_MAP|"\u1F5FA\uFE0F"|"\uD83D\uDDFA"|🗺
+MAP_OF_JAPAN|"\u1F5FE"|"\uD83D\uDDFE"|🗾
+COMPASS|"\u1F9ED"|"\uD83E\uDDED"|🧭
+SNOW_CAPPED_MOUNTAIN|"\u1F3D4\uFE0F"|"\uD83C\uDFD4"|🏔
+VOLCANO|"\u1F30B"|"\uD83C\uDF0B"|🌋
+MOUNT_FUJI|"\u1F5FB"|"\uD83D\uDDFB"|🗻
+CAMPING|"\u1F3D5\uFE0F"|"\uD83C\uDFD5"|🏕
+BEACH_WITH_UMBRELLA|"\u1F3D6\uFE0F"|"\uD83C\uDFD6"|🏖
+DESERT|"\u1F3DC\uFE0F"|"\uD83C\uDFDC"|🏜
+DESERT_ISLAND|"\u1F3DD\uFE0F"|"\uD83C\uDFDD"|🏝
+NATIONAL_PARK|"\u1F3DE\uFE0F"|"\uD83C\uDFDE"|🏞
+STADIUM|"\u1F3DF\uFE0F"|"\uD83C\uDFDF"|🏟
+CLASSICAL_BUILDING|"\u1F3DB\uFE0F"|"\uD83C\uDFDB"|🏛
+BUILDING_CONSTRUCTION|"\u1F3D7\uFE0F"|"\uD83C\uDFD7"|🏗
+BRICKS|"\u1F9F1"|"\uD83E\uDDF1"|🧱
+HOUSES|"\u1F3D8\uFE0F"|"\uD83C\uDFD8"|🏘
+DERELICT_HOUSE|"\u1F3DA\uFE0F"|"\uD83C\uDFDA"|🏚
+HOUSE|"\u1F3E0"|"\uD83C\uDFE0"|🏠
+HOUSE_WITH_GARDEN|"\u1F3E1"|"\uD83C\uDFE1"|🏡
+OFFICE_BUILDING|"\u1F3E2"|"\uD83C\uDFE2"|🏢
+JAPANESE_POST_OFFICE|"\u1F3E3"|"\uD83C\uDFE3"|🏣
+POST_OFFICE|"\u1F3E4"|"\uD83C\uDFE4"|🏤
+HOSPITAL|"\u1F3E5"|"\uD83C\uDFE5"|🏥
+BANK|"\u1F3E6"|"\uD83C\uDFE6"|🏦
+HOTEL|"\u1F3E8"|"\uD83C\uDFE8"|🏨
+LOVE_HOTEL|"\u1F3E9"|"\uD83C\uDFE9"|🏩
+CONVENIENCE_STORE|"\u1F3EA"|"\uD83C\uDFEA"|🏪
+SCHOOL|"\u1F3EB"|"\uD83C\uDFEB"|🏫
+DEPARTMENT_STORE|"\u1F3EC"|"\uD83C\uDFEC"|🏬
+FACTORY|"\u1F3ED"|"\uD83C\uDFED"|🏭
+JAPANESE_CASTLE|"\u1F3EF"|"\uD83C\uDFEF"|🏯
+CASTLE|"\u1F3F0"|"\uD83C\uDFF0"|🏰
+WEDDING|"\u1F492"|"\uD83D\uDC92"|💒
+TOKYO_TOWER|"\u1F5FC"|"\uD83D\uDDFC"|🗼
+STATUE_OF_LIBERTY|"\u1F5FD"|"\uD83D\uDDFD"|🗽
+MOSQUE|"\u1F54C"|"\uD83D\uDD4C"|🕌
+SYNAGOGUE|"\u1F54D"|"\uD83D\uDD4D"|🕍
+KAABA|"\u1F54B"|"\uD83D\uDD4B"|🕋
+FOGGY|"\u1F301"|"\uD83C\uDF01"|🌁
+NIGHT_WITH_STARS|"\u1F303"|"\uD83C\uDF03"|🌃
+CITYSCAPE|"\u1F3D9\uFE0F"|"\uD83C\uDFD9"|🏙
+SUNRISE_OVER_MOUNTAINS|"\u1F304"|"\uD83C\uDF04"|🌄
+SUNRISE|"\u1F305"|"\uD83C\uDF05"|🌅
+CITYSCAPE_AT_DUSK|"\u1F306"|"\uD83C\uDF06"|🌆
+SUNSET|"\u1F307"|"\uD83C\uDF07"|🌇
+BRIDGE_AT_NIGHT|"\u1F309"|"\uD83C\uDF09"|🌉
+MILKY_WAY|"\u1F30C"|"\uD83C\uDF0C"|🌌
+CAROUSEL_HORSE|"\u1F3A0"|"\uD83C\uDFA0"|🎠
+FERRIS_WHEEL|"\u1F3A1"|"\uD83C\uDFA1"|🎡
+ROLLER_COASTER|"\u1F3A2"|"\uD83C\uDFA2"|🎢
+BARBER_POLE|"\u1F488"|"\uD83D\uDC88"|💈
+CIRCUS_TENT|"\u1F3AA"|"\uD83C\uDFAA"|🎪
+LOCOMOTIVE|"\u1F682"|"\uD83D\uDE82"|🚂
+RAILWAY_CAR|"\u1F683"|"\uD83D\uDE83"|🚃
+HIGH_SPEED_TRAIN|"\u1F684"|"\uD83D\uDE84"|🚄
+BULLET_TRAIN|"\u1F685"|"\uD83D\uDE85"|🚅
+TRAIN|"\u1F686"|"\uD83D\uDE86"|🚆
+METRO|"\u1F687"|"\uD83D\uDE87"|🚇
+LIGHT_RAIL|"\u1F688"|"\uD83D\uDE88"|🚈
+STATION|"\u1F689"|"\uD83D\uDE89"|🚉
+TRAM|"\u1F68A"|"\uD83D\uDE8A"|🚊
+MONORAIL|"\u1F69D"|"\uD83D\uDE9D"|🚝
+MOUNTAIN_RAILWAY|"\u1F69E"|"\uD83D\uDE9E"|🚞
+TRAM_CAR|"\u1F68B"|"\uD83D\uDE8B"|🚋
+BUS|"\u1F68C"|"\uD83D\uDE8C"|🚌
+ONCOMING_BUS|"\u1F68D"|"\uD83D\uDE8D"|🚍
+TROLLEYBUS|"\u1F68E"|"\uD83D\uDE8E"|🚎
+MINIBUS|"\u1F690"|"\uD83D\uDE90"|🚐
+AMBULANCE|"\u1F691"|"\uD83D\uDE91"|🚑
+FIRE_ENGINE|"\u1F692"|"\uD83D\uDE92"|🚒
+POLICE_CAR|"\u1F693"|"\uD83D\uDE93"|🚓
+ONCOMING_POLICE_CAR|"\u1F694"|"\uD83D\uDE94"|🚔
+TAXI|"\u1F695"|"\uD83D\uDE95"|🚕
+ONCOMING_TAXI|"\u1F696"|"\uD83D\uDE96"|🚖
+AUTOMOBILE|"\u1F697"|"\uD83D\uDE97"|🚗
+ONCOMING_AUTOMOBILE|"\u1F698"|"\uD83D\uDE98"|🚘
+SPORT_UTILITY_VEHICLE|"\u1F699"|"\uD83D\uDE99"|🚙
+DELIVERY_TRUCK|"\u1F69A"|"\uD83D\uDE9A"|🚚
+ARTICULATED_LORRY|"\u1F69B"|"\uD83D\uDE9B"|🚛
+TRACTOR|"\u1F69C"|"\uD83D\uDE9C"|🚜
+BICYCLE|"\u1F6B2"|"\uD83D\uDEB2"|🚲
+KICK_SCOOTER|"\u1F6F4"|"\uD83D\uDEF4"|🛴
+SKATEBOARD|"\u1F6F9"|"\uD83D\uDEF9"|🛹
+MOTOR_SCOOTER|"\u1F6F5"|"\uD83D\uDEF5"|🛵
+BUS_STOP|"\u1F68F"|"\uD83D\uDE8F"|🚏
+MOTORWAY|"\u1F6E3\uFE0F"|"\uD83D\uDEE3"|🛣
+RAILWAY_TRACK|"\u1F6E4\uFE0F"|"\uD83D\uDEE4"|🛤
+OIL_DRUM|"\u1F6E2\uFE0F"|"\uD83D\uDEE2"|🛢
+POLICE_CAR_LIGHT|"\u1F6A8"|"\uD83D\uDEA8"|🚨
+HORIZONTAL_TRAFFIC_LIGHT|"\u1F6A5"|"\uD83D\uDEA5"|🚥
+VERTICAL_TRAFFIC_LIGHT|"\u1F6A6"|"\uD83D\uDEA6"|🚦
+STOP_SIGN|"\u1F6D1"|"\uD83D\uDED1"|🛑
+CONSTRUCTION|"\u1F6A7"|"\uD83D\uDEA7"|🚧
+CANOE|"\u1F6F6"|"\uD83D\uDEF6"|🛶
+SPEEDBOAT|"\u1F6A4"|"\uD83D\uDEA4"|🚤
+PASSENGER_SHIP|"\u1F6F3\uFE0F"|"\uD83D\uDEF3"|🛳
+MOTOR_BOAT|"\u1F6E5\uFE0F"|"\uD83D\uDEE5"|🛥
+SHIP|"\u1F6A2"|"\uD83D\uDEA2"|🚢
+SMALL_AIRPLANE|"\u1F6E9\uFE0F"|"\uD83D\uDEE9"|🛩
+AIRPLANE_DEPARTURE|"\u1F6EB"|"\uD83D\uDEEB"|🛫
+AIRPLANE_ARRIVAL|"\u1F6EC"|"\uD83D\uDEEC"|🛬
+SEAT|"\u1F4BA"|"\uD83D\uDCBA"|💺
+HELICOPTER|"\u1F681"|"\uD83D\uDE81"|🚁
+SUSPENSION_RAILWAY|"\u1F69F"|"\uD83D\uDE9F"|🚟
+MOUNTAIN_CABLEWAY|"\u1F6A0"|"\uD83D\uDEA0"|🚠
+AERIAL_TRAMWAY|"\u1F6A1"|"\uD83D\uDEA1"|🚡
+SATELLITE|"\u1F6F0\uFE0F"|"\uD83D\uDEF0"|🛰
+ROCKET|"\u1F680"|"\uD83D\uDE80"|🚀
+FLYING_SAUCER|"\u1F6F8"|"\uD83D\uDEF8"|🛸
+BELLHOP_BELL|"\u1F6CE\uFE0F"|"\uD83D\uDECE"|🛎
+LUGGAGE|"\u1F9F3"|"\uD83E\uDDF3"|🧳
+MANTELPIECE_CLOCK|"\u1F570\uFE0F"|"\uD83D\uDD70"|🕰
+TWELVE_O_CLOCK|"\u1F55B"|"\uD83D\uDD5B"|🕛
+TWELVE_THIRTY|"\u1F567"|"\uD83D\uDD67"|🕧
+ONE_O_CLOCK|"\u1F550"|"\uD83D\uDD50"|🕐
+ONE_THIRTY|"\u1F55C"|"\uD83D\uDD5C"|🕜
+TWO_O_CLOCK|"\u1F551"|"\uD83D\uDD51"|🕑
+TWO_THIRTY|"\u1F55D"|"\uD83D\uDD5D"|🕝
+THREE_O_CLOCK|"\u1F552"|"\uD83D\uDD52"|🕒
+THREE_THIRTY|"\u1F55E"|"\uD83D\uDD5E"|🕞
+FOUR_O_CLOCK|"\u1F553"|"\uD83D\uDD53"|🕓
+FOUR_THIRTY|"\u1F55F"|"\uD83D\uDD5F"|🕟
+FIVE_O_CLOCK|"\u1F554"|"\uD83D\uDD54"|🕔
+FIVE_THIRTY|"\u1F560"|"\uD83D\uDD60"|🕠
+SIX_O_CLOCK|"\u1F555"|"\uD83D\uDD55"|🕕
+SIX_THIRTY|"\u1F561"|"\uD83D\uDD61"|🕡
+SEVEN_O_CLOCK|"\u1F556"|"\uD83D\uDD56"|🕖
+SEVEN_THIRTY|"\u1F562"|"\uD83D\uDD62"|🕢
+EIGHT_O_CLOCK|"\u1F557"|"\uD83D\uDD57"|🕗
+EIGHT_THIRTY|"\u1F563"|"\uD83D\uDD63"|🕣
+NINE_O_CLOCK|"\u1F558"|"\uD83D\uDD58"|🕘
+NINE_THIRTY|"\u1F564"|"\uD83D\uDD64"|🕤
+TEN_O_CLOCK|"\u1F559"|"\uD83D\uDD59"|🕙
+TEN_THIRTY|"\u1F565"|"\uD83D\uDD65"|🕥
+ELEVEN_O_CLOCK|"\u1F55A"|"\uD83D\uDD5A"|🕚
+ELEVEN_THIRTY|"\u1F566"|"\uD83D\uDD66"|🕦
+NEW_MOON|"\u1F311"|"\uD83C\uDF11"|🌑
+WAXING_CRESCENT_MOON|"\u1F312"|"\uD83C\uDF12"|🌒
+FIRST_QUARTER_MOON|"\u1F313"|"\uD83C\uDF13"|🌓
+WAXING_GIBBOUS_MOON|"\u1F314"|"\uD83C\uDF14"|🌔
+FULL_MOON|"\u1F315"|"\uD83C\uDF15"|🌕
+WANING_GIBBOUS_MOON|"\u1F316"|"\uD83C\uDF16"|🌖
+LAST_QUARTER_MOON|"\u1F317"|"\uD83C\uDF17"|🌗
+WANING_CRESCENT_MOON|"\u1F318"|"\uD83C\uDF18"|🌘
+CRESCENT_MOON|"\u1F319"|"\uD83C\uDF19"|🌙
+NEW_MOON_FACE|"\u1F31A"|"\uD83C\uDF1A"|🌚
+FIRST_QUARTER_MOON_FACE|"\u1F31B"|"\uD83C\uDF1B"|🌛
+LAST_QUARTER_MOON_FACE|"\u1F31C"|"\uD83C\uDF1C"|🌜
+THERMOMETER|"\u1F321\uFE0F"|"\uD83C\uDF21"|🌡
+FULL_MOON_FACE|"\u1F31D"|"\uD83C\uDF1D"|🌝
+SUN_WITH_FACE|"\u1F31E"|"\uD83C\uDF1E"|🌞
+GLOWING_STAR|"\u1F31F"|"\uD83C\uDF1F"|🌟
+SHOOTING_STAR|"\u1F320"|"\uD83C\uDF20"|🌠
+SUN_BEHIND_SMALL_CLOUD|"\u1F324\uFE0F"|"\uD83C\uDF24"|🌤
+SUN_BEHIND_LARGE_CLOUD|"\u1F325\uFE0F"|"\uD83C\uDF25"|🌥
+SUN_BEHIND_RAIN_CLOUD|"\u1F326\uFE0F"|"\uD83C\uDF26"|🌦
+CLOUD_WITH_RAIN|"\u1F327\uFE0F"|"\uD83C\uDF27"|🌧
+CLOUD_WITH_SNOW|"\u1F328\uFE0F"|"\uD83C\uDF28"|🌨
+CLOUD_WITH_LIGHTNING|"\u1F329\uFE0F"|"\uD83C\uDF29"|🌩
+TORNADO|"\u1F32A\uFE0F"|"\uD83C\uDF2A"|🌪
+FOG|"\u1F32B\uFE0F"|"\uD83C\uDF2B"|🌫
+WIND_FACE|"\u1F32C\uFE0F"|"\uD83C\uDF2C"|🌬
+CYCLONE|"\u1F300"|"\uD83C\uDF00"|🌀
+RAINBOW|"\u1F308"|"\uD83C\uDF08"|🌈
+CLOSED_UMBRELLA|"\u1F302"|"\uD83C\uDF02"|🌂
+FIRE|"\u1F525"|"\uD83D\uDD25"|🔥
+DROPLET|"\u1F4A7"|"\uD83D\uDCA7"|💧
+WATER_WAVE|"\u1F30A"|"\uD83C\uDF0A"|🌊
+JACK_O_LANTERN|"\u1F383"|"\uD83C\uDF83"|🎃
+CHRISTMAS_TREE|"\u1F384"|"\uD83C\uDF84"|🎄
+FIREWORKS|"\u1F386"|"\uD83C\uDF86"|🎆
+SPARKLER|"\u1F387"|"\uD83C\uDF87"|🎇
+FIRECRACKER|"\u1F9E8"|"\uD83E\uDDE8"|🧨
+BALLOON|"\u1F388"|"\uD83C\uDF88"|🎈
+PARTY_POPPER|"\u1F389"|"\uD83C\uDF89"|🎉
+CONFETTI_BALL|"\u1F38A"|"\uD83C\uDF8A"|🎊
+TANABATA_TREE|"\u1F38B"|"\uD83C\uDF8B"|🎋
+PINE_DECORATION|"\u1F38D"|"\uD83C\uDF8D"|🎍
+JAPANESE_DOLLS|"\u1F38E"|"\uD83C\uDF8E"|🎎
+CARP_STREAMER|"\u1F38F"|"\uD83C\uDF8F"|🎏
+WIND_CHIME|"\u1F390"|"\uD83C\uDF90"|🎐
+MOON_VIEWING_CEREMONY|"\u1F391"|"\uD83C\uDF91"|🎑
+RED_ENVELOPE|"\u1F9E7"|"\uD83E\uDDE7"|🧧
+RIBBON|"\u1F380"|"\uD83C\uDF80"|🎀
+WRAPPED_GIFT|"\u1F381"|"\uD83C\uDF81"|🎁
+REMINDER_RIBBON|"\u1F397\uFE0F"|"\uD83C\uDF97"|🎗
+ADMISSION_TICKETS|"\u1F39F\uFE0F"|"\uD83C\uDF9F"|🎟
+TICKET|"\u1F3AB"|"\uD83C\uDFAB"|🎫
+MILITARY_MEDAL|"\u1F396\uFE0F"|"\uD83C\uDF96"|🎖
+TROPHY|"\u1F3C6"|"\uD83C\uDFC6"|🏆
+SPORTS_MEDAL|"\u1F3C5"|"\uD83C\uDFC5"|🏅
+1ST_PLACE_MEDAL|"\u1F947"|"\uD83E\uDD47"|🥇
+2ND_PLACE_MEDAL|"\u1F948"|"\uD83E\uDD48"|🥈
+3RD_PLACE_MEDAL|"\u1F949"|"\uD83E\uDD49"|🥉
+SOFTBALL|"\u1F94E"|"\uD83E\uDD4E"|🥎
+BASKETBALL|"\u1F3C0"|"\uD83C\uDFC0"|🏀
+VOLLEYBALL|"\u1F3D0"|"\uD83C\uDFD0"|🏐
+AMERICAN_FOOTBALL|"\u1F3C8"|"\uD83C\uDFC8"|🏈
+RUGBY_FOOTBALL|"\u1F3C9"|"\uD83C\uDFC9"|🏉
+TENNIS|"\u1F3BE"|"\uD83C\uDFBE"|🎾
+FLYING_DISC|"\u1F94F"|"\uD83E\uDD4F"|🥏
+BOWLING|"\u1F3B3"|"\uD83C\uDFB3"|🎳
+CRICKET_GAME|"\u1F3CF"|"\uD83C\uDFCF"|🏏
+FIELD_HOCKEY|"\u1F3D1"|"\uD83C\uDFD1"|🏑
+ICE_HOCKEY|"\u1F3D2"|"\uD83C\uDFD2"|🏒
+LACROSSE|"\u1F94D"|"\uD83E\uDD4D"|🥍
+PING_PONG|"\u1F3D3"|"\uD83C\uDFD3"|🏓
+BADMINTON|"\u1F3F8"|"\uD83C\uDFF8"|🏸
+BOXING_GLOVE|"\u1F94A"|"\uD83E\uDD4A"|🥊
+MARTIAL_ARTS_UNIFORM|"\u1F94B"|"\uD83E\uDD4B"|🥋
+GOAL_NET|"\u1F945"|"\uD83E\uDD45"|🥅
+FISHING_POLE|"\u1F3A3"|"\uD83C\uDFA3"|🎣
+RUNNING_SHIRT|"\u1F3BD"|"\uD83C\uDFBD"|🎽
+SKIS|"\u1F3BF"|"\uD83C\uDFBF"|🎿
+SLED|"\u1F6F7"|"\uD83D\uDEF7"|🛷
+CURLING_STONE|"\u1F94C"|"\uD83E\uDD4C"|🥌
+DIRECT_HIT|"\u1F3AF"|"\uD83C\uDFAF"|🎯
+POOL_8_BALL|"\u1F3B1"|"\uD83C\uDFB1"|🎱
+CRYSTAL_BALL|"\u1F52E"|"\uD83D\uDD2E"|🔮
+NAZAR_AMULET|"\u1F9FF"|"\uD83E\uDDFF"|🧿
+VIDEO_GAME|"\u1F3AE"|"\uD83C\uDFAE"|🎮
+JOYSTICK|"\u1F579\uFE0F"|"\uD83D\uDD79"|🕹
+SLOT_MACHINE|"\u1F3B0"|"\uD83C\uDFB0"|🎰
+GAME_DIE|"\u1F3B2"|"\uD83C\uDFB2"|🎲
+JIGSAW|"\u1F9E9"|"\uD83E\uDDE9"|🧩
+TEDDY_BEAR|"\u1F9F8"|"\uD83E\uDDF8"|🧸
+JOKER|"\u1F0CF"|"\uD83C\uDCCF"|🃏
+MAHJONG_RED_DRAGON|"\u1F004"|"\uD83C\uDC04"|🀄
+FLOWER_PLAYING_CARDS|"\u1F3B4"|"\uD83C\uDFB4"|🎴
+PERFORMING_ARTS|"\u1F3AD"|"\uD83C\uDFAD"|🎭
+FRAMED_PICTURE|"\u1F5BC\uFE0F"|"\uD83D\uDDBC"|🖼
+ARTIST_PALETTE|"\u1F3A8"|"\uD83C\uDFA8"|🎨
+THREAD|"\u1F9F5"|"\uD83E\uDDF5"|🧵
+YARN|"\u1F9F6"|"\uD83E\uDDF6"|🧶
+MUTED_SPEAKER|"\u1F507"|"\uD83D\uDD07"|🔇
+SPEAKER_LOW_VOLUME|"\u1F508"|"\uD83D\uDD08"|🔈
+SPEAKER_MEDIUM_VOLUME|"\u1F509"|"\uD83D\uDD09"|🔉
+SPEAKER_HIGH_VOLUME|"\u1F50A"|"\uD83D\uDD0A"|🔊
+LOUDSPEAKER|"\u1F4E2"|"\uD83D\uDCE2"|📢
+MEGAPHONE|"\u1F4E3"|"\uD83D\uDCE3"|📣
+POSTAL_HORN|"\u1F4EF"|"\uD83D\uDCEF"|📯
+BELL|"\u1F514"|"\uD83D\uDD14"|🔔
+BELL_WITH_SLASH|"\u1F515"|"\uD83D\uDD15"|🔕
+MUSICAL_SCORE|"\u1F3BC"|"\uD83C\uDFBC"|🎼
+MUSICAL_NOTE|"\u1F3B5"|"\uD83C\uDFB5"|🎵
+MUSICAL_NOTES|"\u1F3B6"|"\uD83C\uDFB6"|🎶
+STUDIO_MICROPHONE|"\u1F399\uFE0F"|"\uD83C\uDF99"|🎙
+LEVEL_SLIDER|"\u1F39A\uFE0F"|"\uD83C\uDF9A"|🎚
+CONTROL_KNOBS|"\u1F39B\uFE0F"|"\uD83C\uDF9B"|🎛
+MICROPHONE|"\u1F3A4"|"\uD83C\uDFA4"|🎤
+HEADPHONE|"\u1F3A7"|"\uD83C\uDFA7"|🎧
+RADIO|"\u1F4FB"|"\uD83D\uDCFB"|📻
+SAXOPHONE|"\u1F3B7"|"\uD83C\uDFB7"|🎷
+GUITAR|"\u1F3B8"|"\uD83C\uDFB8"|🎸
+MUSICAL_KEYBOARD|"\u1F3B9"|"\uD83C\uDFB9"|🎹
+TRUMPET|"\u1F3BA"|"\uD83C\uDFBA"|🎺
+VIOLIN|"\u1F3BB"|"\uD83C\uDFBB"|🎻
+DRUM|"\u1F941"|"\uD83E\uDD41"|🥁
+MOBILE_PHONE|"\u1F4F1"|"\uD83D\uDCF1"|📱
+MOBILE_PHONE_WITH_ARROW|"\u1F4F2"|"\uD83D\uDCF2"|📲
+TELEPHONE_RECEIVER|"\u1F4DE"|"\uD83D\uDCDE"|📞
+PAGER|"\u1F4DF"|"\uD83D\uDCDF"|📟
+FAX_MACHINE|"\u1F4E0"|"\uD83D\uDCE0"|📠
+BATTERY|"\u1F50B"|"\uD83D\uDD0B"|🔋
+ELECTRIC_PLUG|"\u1F50C"|"\uD83D\uDD0C"|🔌
+LAPTOP_COMPUTER|"\u1F4BB"|"\uD83D\uDCBB"|💻
+DESKTOP_COMPUTER|"\u1F5A5\uFE0F"|"\uD83D\uDDA5"|🖥
+PRINTER|"\u1F5A8\uFE0F"|"\uD83D\uDDA8"|🖨
+COMPUTER_MOUSE|"\u1F5B1\uFE0F"|"\uD83D\uDDB1"|🖱
+TRACKBALL|"\u1F5B2\uFE0F"|"\uD83D\uDDB2"|🖲
+COMPUTER_DISK|"\u1F4BD"|"\uD83D\uDCBD"|💽
+FLOPPY_DISK|"\u1F4BE"|"\uD83D\uDCBE"|💾
+OPTICAL_DISK|"\u1F4BF"|"\uD83D\uDCBF"|💿
+DVD|"\u1F4C0"|"\uD83D\uDCC0"|📀
+ABACUS|"\u1F9EE"|"\uD83E\uDDEE"|🧮
+MOVIE_CAMERA|"\u1F3A5"|"\uD83C\uDFA5"|🎥
+FILM_FRAMES|"\u1F39E\uFE0F"|"\uD83C\uDF9E"|🎞
+FILM_PROJECTOR|"\u1F4FD\uFE0F"|"\uD83D\uDCFD"|📽
+CLAPPER_BOARD|"\u1F3AC"|"\uD83C\uDFAC"|🎬
+TELEVISION|"\u1F4FA"|"\uD83D\uDCFA"|📺
+CAMERA|"\u1F4F7"|"\uD83D\uDCF7"|📷
+CAMERA_WITH_FLASH|"\u1F4F8"|"\uD83D\uDCF8"|📸
+VIDEO_CAMERA|"\u1F4F9"|"\uD83D\uDCF9"|📹
+VIDEOCASSETTE|"\u1F4FC"|"\uD83D\uDCFC"|📼
+MAGNIFYING_GLASS_TILTED_LEFT|"\u1F50D"|"\uD83D\uDD0D"|🔍
+MAGNIFYING_GLASS_TILTED_RIGHT|"\u1F50E"|"\uD83D\uDD0E"|🔎
+CANDLE|"\u1F56F\uFE0F"|"\uD83D\uDD6F"|🕯
+LIGHT_BULB|"\u1F4A1"|"\uD83D\uDCA1"|💡
+FLASHLIGHT|"\u1F526"|"\uD83D\uDD26"|🔦
+RED_PAPER_LANTERN|"\u1F3EE"|"\uD83C\uDFEE"|🏮
+NOTEBOOK_WITH_DECORATIVE_COVER|"\u1F4D4"|"\uD83D\uDCD4"|📔
+CLOSED_BOOK|"\u1F4D5"|"\uD83D\uDCD5"|📕
+OPEN_BOOK|"\u1F4D6"|"\uD83D\uDCD6"|📖
+GREEN_BOOK|"\u1F4D7"|"\uD83D\uDCD7"|📗
+BLUE_BOOK|"\u1F4D8"|"\uD83D\uDCD8"|📘
+ORANGE_BOOK|"\u1F4D9"|"\uD83D\uDCD9"|📙
+BOOKS|"\u1F4DA"|"\uD83D\uDCDA"|📚
+NOTEBOOK|"\u1F4D3"|"\uD83D\uDCD3"|📓
+LEDGER|"\u1F4D2"|"\uD83D\uDCD2"|📒
+PAGE_WITH_CURL|"\u1F4C3"|"\uD83D\uDCC3"|📃
+SCROLL|"\u1F4DC"|"\uD83D\uDCDC"|📜
+PAGE_FACING_UP|"\u1F4C4"|"\uD83D\uDCC4"|📄
+NEWSPAPER|"\u1F4F0"|"\uD83D\uDCF0"|📰
+ROLLED_UP_NEWSPAPER|"\u1F5DE\uFE0F"|"\uD83D\uDDDE"|🗞
+BOOKMARK_TABS|"\u1F4D1"|"\uD83D\uDCD1"|📑
+BOOKMARK|"\u1F516"|"\uD83D\uDD16"|🔖
+LABEL|"\u1F3F7\uFE0F"|"\uD83C\uDFF7"|🏷
+MONEY_BAG|"\u1F4B0"|"\uD83D\uDCB0"|💰
+YEN_BANKNOTE|"\u1F4B4"|"\uD83D\uDCB4"|💴
+DOLLAR_BANKNOTE|"\u1F4B5"|"\uD83D\uDCB5"|💵
+EURO_BANKNOTE|"\u1F4B6"|"\uD83D\uDCB6"|💶
+POUND_BANKNOTE|"\u1F4B7"|"\uD83D\uDCB7"|💷
+MONEY_WITH_WINGS|"\u1F4B8"|"\uD83D\uDCB8"|💸
+CREDIT_CARD|"\u1F4B3"|"\uD83D\uDCB3"|💳
+RECEIPT|"\u1F9FE"|"\uD83E\uDDFE"|🧾
+CHART_INCREASING_WITH_YEN|"\u1F4B9"|"\uD83D\uDCB9"|💹
+CURRENCY_EXCHANGE|"\u1F4B1"|"\uD83D\uDCB1"|💱
+HEAVY_DOLLAR_SIGN|"\u1F4B2"|"\uD83D\uDCB2"|💲
+E_MAIL|"\u1F4E7"|"\uD83D\uDCE7"|📧
+INCOMING_ENVELOPE|"\u1F4E8"|"\uD83D\uDCE8"|📨
+ENVELOPE_WITH_ARROW|"\u1F4E9"|"\uD83D\uDCE9"|📩
+OUTBOX_TRAY|"\u1F4E4"|"\uD83D\uDCE4"|📤
+INBOX_TRAY|"\u1F4E5"|"\uD83D\uDCE5"|📥
+PACKAGE|"\u1F4E6"|"\uD83D\uDCE6"|📦
+CLOSED_MAILBOX_WITH_RAISED_FLAG|"\u1F4EB"|"\uD83D\uDCEB"|📫
+CLOSED_MAILBOX_WITH_LOWERED_FLAG|"\u1F4EA"|"\uD83D\uDCEA"|📪
+OPEN_MAILBOX_WITH_RAISED_FLAG|"\u1F4EC"|"\uD83D\uDCEC"|📬
+OPEN_MAILBOX_WITH_LOWERED_FLAG|"\u1F4ED"|"\uD83D\uDCED"|📭
+POSTBOX|"\u1F4EE"|"\uD83D\uDCEE"|📮
+BALLOT_BOX_WITH_BALLOT|"\u1F5F3\uFE0F"|"\uD83D\uDDF3"|🗳
+FOUNTAIN_PEN|"\u1F58B\uFE0F"|"\uD83D\uDD8B"|🖋
+PEN|"\u1F58A\uFE0F"|"\uD83D\uDD8A"|🖊
+PAINTBRUSH|"\u1F58C\uFE0F"|"\uD83D\uDD8C"|🖌
+CRAYON|"\u1F58D\uFE0F"|"\uD83D\uDD8D"|🖍
+MEMO|"\u1F4DD"|"\uD83D\uDCDD"|📝
+BRIEFCASE|"\u1F4BC"|"\uD83D\uDCBC"|💼
+FILE_FOLDER|"\u1F4C1"|"\uD83D\uDCC1"|📁
+OPEN_FILE_FOLDER|"\u1F4C2"|"\uD83D\uDCC2"|📂
+CARD_INDEX_DIVIDERS|"\u1F5C2\uFE0F"|"\uD83D\uDDC2"|🗂
+CALENDAR|"\u1F4C5"|"\uD83D\uDCC5"|📅
+TEAR_OFF_CALENDAR|"\u1F4C6"|"\uD83D\uDCC6"|📆
+SPIRAL_NOTEPAD|"\u1F5D2\uFE0F"|"\uD83D\uDDD2"|🗒
+SPIRAL_CALENDAR|"\u1F5D3\uFE0F"|"\uD83D\uDDD3"|🗓
+CARD_INDEX|"\u1F4C7"|"\uD83D\uDCC7"|📇
+CHART_INCREASING|"\u1F4C8"|"\uD83D\uDCC8"|📈
+CHART_DECREASING|"\u1F4C9"|"\uD83D\uDCC9"|📉
+BAR_CHART|"\u1F4CA"|"\uD83D\uDCCA"|📊
+CLIPBOARD|"\u1F4CB"|"\uD83D\uDCCB"|📋
+PUSHPIN|"\u1F4CC"|"\uD83D\uDCCC"|📌
+ROUND_PUSHPIN|"\u1F4CD"|"\uD83D\uDCCD"|📍
+PAPERCLIP|"\u1F4CE"|"\uD83D\uDCCE"|📎
+LINKED_PAPERCLIPS|"\u1F587\uFE0F"|"\uD83D\uDD87"|🖇
+STRAIGHT_RULER|"\u1F4CF"|"\uD83D\uDCCF"|📏
+TRIANGULAR_RULER|"\u1F4D0"|"\uD83D\uDCD0"|📐
+CARD_FILE_BOX|"\u1F5C3\uFE0F"|"\uD83D\uDDC3"|🗃
+FILE_CABINET|"\u1F5C4\uFE0F"|"\uD83D\uDDC4"|🗄
+WASTEBASKET|"\u1F5D1\uFE0F"|"\uD83D\uDDD1"|🗑
+LOCKED|"\u1F512"|"\uD83D\uDD12"|🔒
+UNLOCKED|"\u1F513"|"\uD83D\uDD13"|🔓
+LOCKED_WITH_PEN|"\u1F50F"|"\uD83D\uDD0F"|🔏
+LOCKED_WITH_KEY|"\u1F510"|"\uD83D\uDD10"|🔐
+KEY|"\u1F511"|"\uD83D\uDD11"|🔑
+OLD_KEY|"\u1F5DD\uFE0F"|"\uD83D\uDDDD"|🗝
+HAMMER|"\u1F528"|"\uD83D\uDD28"|🔨
+
+HAMMER_AND_WRENCH|"\u1F6E0\uFE0F"|"\uD83D\uDEE0"|🛠
+DAGGER|"\u1F5E1\uFE0F"|"\uD83D\uDDE1"|🗡
+PISTOL|"\u1F52B"|"\uD83D\uDD2B"|🔫
+BOW_AND_ARROW|"\u1F3F9"|"\uD83C\uDFF9"|🏹
+SHIELD|"\u1F6E1\uFE0F"|"\uD83D\uDEE1"|🛡
+WRENCH|"\u1F527"|"\uD83D\uDD27"|🔧
+NUT_AND_BOLT|"\u1F529"|"\uD83D\uDD29"|🔩
+CLAMP|"\u1F5DC\uFE0F"|"\uD83D\uDDDC"|🗜
+LINK|"\u1F517"|"\uD83D\uDD17"|🔗
+TOOLBOX|"\u1F9F0"|"\uD83E\uDDF0"|🧰
+MAGNET|"\u1F9F2"|"\uD83E\uDDF2"|🧲
+TEST_TUBE|"\u1F9EA"|"\uD83E\uDDEA"|🧪
+PETRI_DISH|"\u1F9EB"|"\uD83E\uDDEB"|🧫
+DNA|"\u1F9EC"|"\uD83E\uDDEC"|🧬
+MICROSCOPE|"\u1F52C"|"\uD83D\uDD2C"|🔬
+TELESCOPE|"\u1F52D"|"\uD83D\uDD2D"|🔭
+SATELLITE_ANTENNA|"\u1F4E1"|"\uD83D\uDCE1"|📡
+SYRINGE|"\u1F489"|"\uD83D\uDC89"|💉
+PILL|"\u1F48A"|"\uD83D\uDC8A"|💊
+DOOR|"\u1F6AA"|"\uD83D\uDEAA"|🚪
+BED|"\u1F6CF\uFE0F"|"\uD83D\uDECF"|🛏
+COUCH_AND_LAMP|"\u1F6CB\uFE0F"|"\uD83D\uDECB"|🛋
+TOILET|"\u1F6BD"|"\uD83D\uDEBD"|🚽
+SHOWER|"\u1F6BF"|"\uD83D\uDEBF"|🚿
+BATHTUB|"\u1F6C1"|"\uD83D\uDEC1"|🛁
+LOTION_BOTTLE|"\u1F9F4"|"\uD83E\uDDF4"|🧴
+SAFETY_PIN|"\u1F9F7"|"\uD83E\uDDF7"|🧷
+BROOM|"\u1F9F9"|"\uD83E\uDDF9"|🧹
+BASKET|"\u1F9FA"|"\uD83E\uDDFA"|🧺
+ROLL_OF_PAPER|"\u1F9FB"|"\uD83E\uDDFB"|🧻
+SOAP|"\u1F9FC"|"\uD83E\uDDFC"|🧼
+SPONGE|"\u1F9FD"|"\uD83E\uDDFD"|🧽
+FIRE_EXTINGUISHER|"\u1F9EF"|"\uD83E\uDDEF"|🧯
+SHOPPING_CART|"\u1F6D2"|"\uD83D\uDED2"|🛒
+CIGARETTE|"\u1F6AC"|"\uD83D\uDEAC"|🚬
+
+MOAI|"\u1F5FF"|"\uD83D\uDDFF"|🗿
+ATM_SIGN|"\u1F3E7"|"\uD83C\uDFE7"|🏧
+LITTER_IN_BIN_SIGN|"\u1F6AE"|"\uD83D\uDEAE"|🚮
+POTABLE_WATER|"\u1F6B0"|"\uD83D\uDEB0"|🚰
+MEN_S_ROOM|"\u1F6B9"|"\uD83D\uDEB9"|🚹
+WOMEN_S_ROOM|"\u1F6BA"|"\uD83D\uDEBA"|🚺
+RESTROOM|"\u1F6BB"|"\uD83D\uDEBB"|🚻
+BABY_SYMBOL|"\u1F6BC"|"\uD83D\uDEBC"|🚼
+WATER_CLOSET|"\u1F6BE"|"\uD83D\uDEBE"|🚾
+PASSPORT_CONTROL|"\u1F6C2"|"\uD83D\uDEC2"|🛂
+CUSTOMS|"\u1F6C3"|"\uD83D\uDEC3"|🛃
+BAGGAGE_CLAIM|"\u1F6C4"|"\uD83D\uDEC4"|🛄
+LEFT_LUGGAGE|"\u1F6C5"|"\uD83D\uDEC5"|🛅
+CHILDREN_CROSSING|"\u1F6B8"|"\uD83D\uDEB8"|🚸
+PROHIBITED|"\u1F6AB"|"\uD83D\uDEAB"|🚫
+NO_BICYCLES|"\u1F6B3"|"\uD83D\uDEB3"|🚳
+NO_SMOKING|"\u1F6AD"|"\uD83D\uDEAD"|🚭
+NO_LITTERING|"\u1F6AF"|"\uD83D\uDEAF"|🚯
+NON_POTABLE_WATER|"\u1F6B1"|"\uD83D\uDEB1"|🚱
+NO_PEDESTRIANS|"\u1F6B7"|"\uD83D\uDEB7"|🚷
+NO_MOBILE_PHONES|"\u1F4F5"|"\uD83D\uDCF5"|📵
+NO_ONE_UNDER_EIGHTEEN|"\u1F51E"|"\uD83D\uDD1E"|🔞
+
+CLOCKWISE_VERTICAL_ARROWS|"\u1F503"|"\uD83D\uDD03"|🔃
+COUNTERCLOCKWISE_ARROWS_BUTTON|"\u1F504"|"\uD83D\uDD04"|🔄
+BACK_ARROW|"\u1F519"|"\uD83D\uDD19"|🔙
+END_ARROW|"\u1F51A"|"\uD83D\uDD1A"|🔚
+ON_ARROW|"\u1F51B"|"\uD83D\uDD1B"|🔛
+SOON_ARROW|"\u1F51C"|"\uD83D\uDD1C"|🔜
+TOP_ARROW|"\u1F51D"|"\uD83D\uDD1D"|🔝
+PLACE_OF_WORSHIP|"\u1F6D0"|"\uD83D\uDED0"|🛐
+OM|"\u1F549\uFE0F"|"\uD83D\uDD49"|🕉
+
+MENORAH|"\u1F54E"|"\uD83D\uDD4E"|🕎
+DOTTED_SIX_POINTED_STAR|"\u1F52F"|"\uD83D\uDD2F"|🔯
+
+SHUFFLE_TRACKS_BUTTON|"\u1F500"|"\uD83D\uDD00"|🔀
+REPEAT_BUTTON|"\u1F501"|"\uD83D\uDD01"|🔁
+REPEAT_SINGLE_BUTTON|"\u1F502"|"\uD83D\uDD02"|🔂
+
+UPWARDS_BUTTON|"\u1F53C"|"\uD83D\uDD3C"|🔼
+DOWNWARDS_BUTTON|"\u1F53D"|"\uD83D\uDD3D"|🔽
+
+CINEMA|"\u1F3A6"|"\uD83C\uDFA6"|🎦
+DIM_BUTTON|"\u1F505"|"\uD83D\uDD05"|🔅
+BRIGHT_BUTTON|"\u1F506"|"\uD83D\uDD06"|🔆
+ANTENNA_BARS|"\u1F4F6"|"\uD83D\uDCF6"|📶
+VIBRATION_MODE|"\u1F4F3"|"\uD83D\uDCF3"|📳
+MOBILE_PHONE_OFF|"\u1F4F4"|"\uD83D\uDCF4"|📴
+
+TRIDENT_EMBLEM|"\u1F531"|"\uD83D\uDD31"|🔱
+NAME_BADGE|"\u1F4DB"|"\uD83D\uDCDB"|📛
+JAPANESE_SYMBOL_FOR_BEGINNER|"\u1F530"|"\uD83D\uDD30"|🔰
+
+KEYCAP_10|"\u1F51F"|"\uD83D\uDD1F"|🔟
+HUNDRED_POINTS|"\u1F4AF"|"\uD83D\uDCAF"|💯
+INPUT_LATIN_UPPERCASE|"\u1F520"|"\uD83D\uDD20"|🔠
+INPUT_LATIN_LOWERCASE|"\u1F521"|"\uD83D\uDD21"|🔡
+INPUT_NUMBERS|"\u1F522"|"\uD83D\uDD22"|🔢
+INPUT_SYMBOLS|"\u1F523"|"\uD83D\uDD23"|🔣
+INPUT_LATIN_LETTERS|"\u1F524"|"\uD83D\uDD24"|🔤
+A_BUTTON_BLOOD_TYPE|"\u1F170\uFE0F"|"\uD83C\uDD70"|🅰
+AB_BUTTON_BLOOD_TYPE|"\u1F18E"|"\uD83C\uDD8E"|🆎
+B_BUTTON_BLOOD_TYPE|"\u1F171\uFE0F"|"\uD83C\uDD71"|🅱
+CL_BUTTON|"\u1F191"|"\uD83C\uDD91"|🆑
+COOL_BUTTON|"\u1F192"|"\uD83C\uDD92"|🆒
+FREE_BUTTON|"\u1F193"|"\uD83C\uDD93"|🆓
+ID_BUTTON|"\u1F194"|"\uD83C\uDD94"|🆔
+NEW_BUTTON|"\u1F195"|"\uD83C\uDD95"|🆕
+NG_BUTTON|"\u1F196"|"\uD83C\uDD96"|🆖
+O_BUTTON_BLOOD_TYPE|"\u1F17E\uFE0F"|"\uD83C\uDD7E"|🅾
+OK_BUTTON|"\u1F197"|"\uD83C\uDD97"|🆗
+P_BUTTON|"\u1F17F\uFE0F"|"\uD83C\uDD7F"|🅿
+SOS_BUTTON|"\u1F198"|"\uD83C\uDD98"|🆘
+UP_BUTTON|"\u1F199"|"\uD83C\uDD99"|🆙
+VS_BUTTON|"\u1F19A"|"\uD83C\uDD9A"|🆚
+JAPANESE_HERE_BUTTON|"\u1F201"|"\uD83C\uDE01"|🈁
+JAPANESE_SERVICE_CHARGE_BUTTON|"\u1F202\uFE0F"|"\uD83C\uDE02"|🈂
+JAPANESE_MONTHLY_AMOUNT_BUTTON|"\u1F237\uFE0F"|"\uD83C\uDE37"|🈷
+JAPANESE_NOT_FREE_OF_CHARGE_BUTTON|"\u1F236"|"\uD83C\uDE36"|🈶
+JAPANESE_RESERVED_BUTTON|"\u1F22F"|"\uD83C\uDE2F"|🈯
+JAPANESE_BARGAIN_BUTTON|"\u1F250"|"\uD83C\uDE50"|🉐
+JAPANESE_DISCOUNT_BUTTON|"\u1F239"|"\uD83C\uDE39"|🈹
+JAPANESE_FREE_OF_CHARGE_BUTTON|"\u1F21A"|"\uD83C\uDE1A"|🈚
+JAPANESE_PROHIBITED_BUTTON|"\u1F232"|"\uD83C\uDE32"|🈲
+JAPANESE_ACCEPTABLE_BUTTON|"\u1F251"|"\uD83C\uDE51"|🉑
+JAPANESE_APPLICATION_BUTTON|"\u1F238"|"\uD83C\uDE38"|🈸
+JAPANESE_PASSING_GRADE_BUTTON|"\u1F234"|"\uD83C\uDE34"|🈴
+JAPANESE_VACANCY_BUTTON|"\u1F233"|"\uD83C\uDE33"|🈳
+JAPANESE_OPEN_FOR_BUSINESS_BUTTON|"\u1F23A"|"\uD83C\uDE3A"|🈺
+JAPANESE_NO_VACANCY_BUTTON|"\u1F235"|"\uD83C\uDE35"|🈵
+LARGE_ORANGE_DIAMOND|"\u1F536"|"\uD83D\uDD36"|🔶
+LARGE_BLUE_DIAMOND|"\u1F537"|"\uD83D\uDD37"|🔷
+SMALL_ORANGE_DIAMOND|"\u1F538"|"\uD83D\uDD38"|🔸
+SMALL_BLUE_DIAMOND|"\u1F539"|"\uD83D\uDD39"|🔹
+RED_TRIANGLE_POINTED_UP|"\u1F53A"|"\uD83D\uDD3A"|🔺
+RED_TRIANGLE_POINTED_DOWN|"\u1F53B"|"\uD83D\uDD3B"|🔻
+DIAMOND_WITH_A_DOT|"\u1F4A0"|"\uD83D\uDCA0"|💠
+RADIO_BUTTON|"\u1F518"|"\uD83D\uDD18"|🔘
+BLACK_SQUARE_BUTTON|"\u1F532"|"\uD83D\uDD32"|🔲
+WHITE_SQUARE_BUTTON|"\u1F533"|"\uD83D\uDD33"|🔳
+RED_CIRCLE|"\u1F534"|"\uD83D\uDD34"|🔴
+BLUE_CIRCLE|"\u1F535"|"\uD83D\uDD35"|🔵
+CHEQUERED_FLAG|"\u1F3C1"|"\uD83C\uDFC1"|🏁
+TRIANGULAR_FLAG|"\u1F6A9"|"\uD83D\uDEA9"|🚩
+CROSSED_FLAGS|"\u1F38C"|"\uD83C\uDF8C"|🎌
+BLACK_FLAG|"\u1F3F4"|"\uD83C\uDFF4"|🏴
+WHITE_FLAG|"\u1F3F3\uFE0F"|"\uD83C\uDFF3"|🏳
+RAINBOW_FLAG|"\u1F3F3\uFE0F\u200D\u1F308"|"\uD83C\uDFF3\uD83C\uDF08"|🏳🌈
+PIRATE_FLAG|"\u1F3F4\u200D\u2620\uFE0F"|"\uD83C\uDFF4"|🏴
+FLAGS_FOR_ASCENSION_ISLAND|"\u1F1E6\u1F1E8"|"\uD83C\uDDE6\uD83C\uDDE8"|🇦🇨
+FLAGS_FOR_ANDORRA|"\u1F1E6\u1F1E9"|"\uD83C\uDDE6\uD83C\uDDE9"|🇦🇩
+FLAGS_FOR_UNITED_ARAB_EMIRATES|"\u1F1E6\u1F1EA"|"\uD83C\uDDE6\uD83C\uDDEA"|🇦🇪
+FLAGS_FOR_AFGHANISTAN|"\u1F1E6\u1F1EB"|"\uD83C\uDDE6\uD83C\uDDEB"|🇦🇫
+FLAGS_FOR_ANTIGUA_AND_BARBUDA|"\u1F1E6\u1F1EC"|"\uD83C\uDDE6\uD83C\uDDEC"|🇦🇬
+FLAGS_FOR_ANGUILLA|"\u1F1E6\u1F1EE"|"\uD83C\uDDE6\uD83C\uDDEE"|🇦🇮
+FLAGS_FOR_ALBANIA|"\u1F1E6\u1F1F1"|"\uD83C\uDDE6\uD83C\uDDF1"|🇦🇱
+FLAGS_FOR_ARMENIA|"\u1F1E6\u1F1F2"|"\uD83C\uDDE6\uD83C\uDDF2"|🇦🇲
+FLAGS_FOR_ANGOLA|"\u1F1E6\u1F1F4"|"\uD83C\uDDE6\uD83C\uDDF4"|🇦🇴
+FLAGS_FOR_ANTARCTICA|"\u1F1E6\u1F1F6"|"\uD83C\uDDE6\uD83C\uDDF6"|🇦🇶
+FLAGS_FOR_ARGENTINA|"\u1F1E6\u1F1F7"|"\uD83C\uDDE6\uD83C\uDDF7"|🇦🇷
+FLAGS_FOR_AMERICAN_SAMOA|"\u1F1E6\u1F1F8"|"\uD83C\uDDE6\uD83C\uDDF8"|🇦🇸
+FLAGS_FOR_AUSTRIA|"\u1F1E6\u1F1F9"|"\uD83C\uDDE6\uD83C\uDDF9"|🇦🇹
+FLAGS_FOR_AUSTRALIA|"\u1F1E6\u1F1FA"|"\uD83C\uDDE6\uD83C\uDDFA"|🇦🇺
+FLAGS_FOR_ARUBA|"\u1F1E6\u1F1FC"|"\uD83C\uDDE6\uD83C\uDDFC"|🇦🇼
+FLAGS_FOR_ALAND_ISLANDS|"\u1F1E6\u1F1FD"|"\uD83C\uDDE6\uD83C\uDDFD"|🇦🇽
+FLAGS_FOR_AZERBAIJAN|"\u1F1E6\u1F1FF"|"\uD83C\uDDE6\uD83C\uDDFF"|🇦🇿
+FLAGS_FOR_BOSNIA_AND_HERZEGOVINA|"\u1F1E7\u1F1E6"|"\uD83C\uDDE7\uD83C\uDDE6"|🇧🇦
+FLAGS_FOR_BARBADOS|"\u1F1E7\u1F1E7"|"\uD83C\uDDE7\uD83C\uDDE7"|🇧🇧
+FLAGS_FOR_BANGLADESH|"\u1F1E7\u1F1E9"|"\uD83C\uDDE7\uD83C\uDDE9"|🇧🇩
+FLAGS_FOR_BELGIUM|"\u1F1E7\u1F1EA"|"\uD83C\uDDE7\uD83C\uDDEA"|🇧🇪
+FLAGS_FOR_BURKINA_FASO|"\u1F1E7\u1F1EB"|"\uD83C\uDDE7\uD83C\uDDEB"|🇧🇫
+FLAGS_FOR_BULGARIA|"\u1F1E7\u1F1EC"|"\uD83C\uDDE7\uD83C\uDDEC"|🇧🇬
+FLAGS_FOR_BAHRAIN|"\u1F1E7\u1F1ED"|"\uD83C\uDDE7\uD83C\uDDED"|🇧🇭
+FLAGS_FOR_BURUNDI|"\u1F1E7\u1F1EE"|"\uD83C\uDDE7\uD83C\uDDEE"|🇧🇮
+FLAGS_FOR_BENIN|"\u1F1E7\u1F1EF"|"\uD83C\uDDE7\uD83C\uDDEF"|🇧🇯
+FLAGS_FOR_ST_BARTHELEMY|"\u1F1E7\u1F1F1"|"\uD83C\uDDE7\uD83C\uDDF1"|🇧🇱
+FLAGS_FOR_BERMUDA|"\u1F1E7\u1F1F2"|"\uD83C\uDDE7\uD83C\uDDF2"|🇧🇲
+FLAGS_FOR_BRUNEI|"\u1F1E7\u1F1F3"|"\uD83C\uDDE7\uD83C\uDDF3"|🇧🇳
+FLAGS_FOR_BOLIVIA|"\u1F1E7\u1F1F4"|"\uD83C\uDDE7\uD83C\uDDF4"|🇧🇴
+FLAGS_FOR_CARIBBEAN_NETHERLANDS|"\u1F1E7\u1F1F6"|"\uD83C\uDDE7\uD83C\uDDF6"|🇧🇶
+FLAGS_FOR_BRAZIL|"\u1F1E7\u1F1F7"|"\uD83C\uDDE7\uD83C\uDDF7"|🇧🇷
+FLAGS_FOR_BAHAMAS|"\u1F1E7\u1F1F8"|"\uD83C\uDDE7\uD83C\uDDF8"|🇧🇸
+FLAGS_FOR_BHUTAN|"\u1F1E7\u1F1F9"|"\uD83C\uDDE7\uD83C\uDDF9"|🇧🇹
+FLAGS_FOR_BOUVET_ISLAND|"\u1F1E7\u1F1FB"|"\uD83C\uDDE7\uD83C\uDDFB"|🇧🇻
+FLAGS_FOR_BOTSWANA|"\u1F1E7\u1F1FC"|"\uD83C\uDDE7\uD83C\uDDFC"|🇧🇼
+FLAGS_FOR_BELARUS|"\u1F1E7\u1F1FE"|"\uD83C\uDDE7\uD83C\uDDFE"|🇧🇾
+FLAGS_FOR_BELIZE|"\u1F1E7\u1F1FF"|"\uD83C\uDDE7\uD83C\uDDFF"|🇧🇿
+FLAGS_FOR_CANADA|"\u1F1E8\u1F1E6"|"\uD83C\uDDE8\uD83C\uDDE6"|🇨🇦
+FLAGS_FOR_COCOS_KEELING_ISLANDS|"\u1F1E8\u1F1E8"|"\uD83C\uDDE8\uD83C\uDDE8"|🇨🇨
+FLAGS_FOR_CONGO_KINSHASA|"\u1F1E8\u1F1E9"|"\uD83C\uDDE8\uD83C\uDDE9"|🇨🇩
+FLAGS_FOR_CENTRAL_AFRICAN_REPUBLIC|"\u1F1E8\u1F1EB"|"\uD83C\uDDE8\uD83C\uDDEB"|🇨🇫
+FLAGS_FOR_CONGO_BRAZZAVILLE|"\u1F1E8\u1F1EC"|"\uD83C\uDDE8\uD83C\uDDEC"|🇨🇬
+FLAGS_FOR_SWITZERLAND|"\u1F1E8\u1F1ED"|"\uD83C\uDDE8\uD83C\uDDED"|🇨🇭
+FLAGS_FOR_COTE_D_IVOIRE|"\u1F1E8\u1F1EE"|"\uD83C\uDDE8\uD83C\uDDEE"|🇨🇮
+FLAGS_FOR_COOK_ISLANDS|"\u1F1E8\u1F1F0"|"\uD83C\uDDE8\uD83C\uDDF0"|🇨🇰
+FLAGS_FOR_CHILE|"\u1F1E8\u1F1F1"|"\uD83C\uDDE8\uD83C\uDDF1"|🇨🇱
+FLAGS_FOR_CAMEROON|"\u1F1E8\u1F1F2"|"\uD83C\uDDE8\uD83C\uDDF2"|🇨🇲
+FLAGS_FOR_CHINA|"\u1F1E8\u1F1F3"|"\uD83C\uDDE8\uD83C\uDDF3"|🇨🇳
+FLAGS_FOR_COLOMBIA|"\u1F1E8\u1F1F4"|"\uD83C\uDDE8\uD83C\uDDF4"|🇨🇴
+FLAGS_FOR_CLIPPERTON_ISLAND|"\u1F1E8\u1F1F5"|"\uD83C\uDDE8\uD83C\uDDF5"|🇨🇵
+FLAGS_FOR_COSTA_RICA|"\u1F1E8\u1F1F7"|"\uD83C\uDDE8\uD83C\uDDF7"|🇨🇷
+FLAGS_FOR_CUBA|"\u1F1E8\u1F1FA"|"\uD83C\uDDE8\uD83C\uDDFA"|🇨🇺
+FLAGS_FOR_CAPE_VERDE|"\u1F1E8\u1F1FB"|"\uD83C\uDDE8\uD83C\uDDFB"|🇨🇻
+FLAGS_FOR_CURACAO|"\u1F1E8\u1F1FC"|"\uD83C\uDDE8\uD83C\uDDFC"|🇨🇼
+FLAGS_FOR_CHRISTMAS_ISLAND|"\u1F1E8\u1F1FD"|"\uD83C\uDDE8\uD83C\uDDFD"|🇨🇽
+FLAGS_FOR_CYPRUS|"\u1F1E8\u1F1FE"|"\uD83C\uDDE8\uD83C\uDDFE"|🇨🇾
+FLAGS_FOR_CZECHIA|"\u1F1E8\u1F1FF"|"\uD83C\uDDE8\uD83C\uDDFF"|🇨🇿
+FLAGS_FOR_GERMANY|"\u1F1E9\u1F1EA"|"\uD83C\uDDE9\uD83C\uDDEA"|🇩🇪
+FLAGS_FOR_DIEGO_GARCIA|"\u1F1E9\u1F1EC"|"\uD83C\uDDE9\uD83C\uDDEC"|🇩🇬
+FLAGS_FOR_DJIBOUTI|"\u1F1E9\u1F1EF"|"\uD83C\uDDE9\uD83C\uDDEF"|🇩🇯
+FLAGS_FOR_DENMARK|"\u1F1E9\u1F1F0"|"\uD83C\uDDE9\uD83C\uDDF0"|🇩🇰
+FLAGS_FOR_DOMINICA|"\u1F1E9\u1F1F2"|"\uD83C\uDDE9\uD83C\uDDF2"|🇩🇲
+FLAGS_FOR_DOMINICAN_REPUBLIC|"\u1F1E9\u1F1F4"|"\uD83C\uDDE9\uD83C\uDDF4"|🇩🇴
+FLAGS_FOR_ALGERIA|"\u1F1E9\u1F1FF"|"\uD83C\uDDE9\uD83C\uDDFF"|🇩🇿
+FLAGS_FOR_CEUTA_AND_MELILLA|"\u1F1EA\u1F1E6"|"\uD83C\uDDEA\uD83C\uDDE6"|🇪🇦
+FLAGS_FOR_ECUADOR|"\u1F1EA\u1F1E8"|"\uD83C\uDDEA\uD83C\uDDE8"|🇪🇨
+FLAGS_FOR_ESTONIA|"\u1F1EA\u1F1EA"|"\uD83C\uDDEA\uD83C\uDDEA"|🇪🇪
+FLAGS_FOR_EGYPT|"\u1F1EA\u1F1EC"|"\uD83C\uDDEA\uD83C\uDDEC"|🇪🇬
+FLAGS_FOR_WESTERN_SAHARA|"\u1F1EA\u1F1ED"|"\uD83C\uDDEA\uD83C\uDDED"|🇪🇭
+FLAGS_FOR_ERITREA|"\u1F1EA\u1F1F7"|"\uD83C\uDDEA\uD83C\uDDF7"|🇪🇷
+FLAGS_FOR_SPAIN|"\u1F1EA\u1F1F8"|"\uD83C\uDDEA\uD83C\uDDF8"|🇪🇸
+FLAGS_FOR_ETHIOPIA|"\u1F1EA\u1F1F9"|"\uD83C\uDDEA\uD83C\uDDF9"|🇪🇹
+FLAGS_FOR_EUROPEAN_UNION|"\u1F1EA\u1F1FA"|"\uD83C\uDDEA\uD83C\uDDFA"|🇪🇺
+FLAGS_FOR_FINLAND|"\u1F1EB\u1F1EE"|"\uD83C\uDDEB\uD83C\uDDEE"|🇫🇮
+FLAGS_FOR_FIJI|"\u1F1EB\u1F1EF"|"\uD83C\uDDEB\uD83C\uDDEF"|🇫🇯
+FLAGS_FOR_FALKLAND_ISLANDS|"\u1F1EB\u1F1F0"|"\uD83C\uDDEB\uD83C\uDDF0"|🇫🇰
+FLAGS_FOR_MICRONESIA|"\u1F1EB\u1F1F2"|"\uD83C\uDDEB\uD83C\uDDF2"|🇫🇲
+FLAGS_FOR_FAROE_ISLANDS|"\u1F1EB\u1F1F4"|"\uD83C\uDDEB\uD83C\uDDF4"|🇫🇴
+FLAGS_FOR_FRANCE|"\u1F1EB\u1F1F7"|"\uD83C\uDDEB\uD83C\uDDF7"|🇫🇷
+FLAGS_FOR_GABON|"\u1F1EC\u1F1E6"|"\uD83C\uDDEC\uD83C\uDDE6"|🇬🇦
+FLAGS_FOR_UNITED_KINGDOM|"\u1F1EC\u1F1E7"|"\uD83C\uDDEC\uD83C\uDDE7"|🇬🇧
+FLAGS_FOR_GRENADA|"\u1F1EC\u1F1E9"|"\uD83C\uDDEC\uD83C\uDDE9"|🇬🇩
+FLAGS_FOR_GEORGIA|"\u1F1EC\u1F1EA"|"\uD83C\uDDEC\uD83C\uDDEA"|🇬🇪
+FLAGS_FOR_FRENCH_GUIANA|"\u1F1EC\u1F1EB"|"\uD83C\uDDEC\uD83C\uDDEB"|🇬🇫
+FLAGS_FOR_GUERNSEY|"\u1F1EC\u1F1EC"|"\uD83C\uDDEC\uD83C\uDDEC"|🇬🇬
+FLAGS_FOR_GHANA|"\u1F1EC\u1F1ED"|"\uD83C\uDDEC\uD83C\uDDED"|🇬🇭
+FLAGS_FOR_GIBRALTAR|"\u1F1EC\u1F1EE"|"\uD83C\uDDEC\uD83C\uDDEE"|🇬🇮
+FLAGS_FOR_GREENLAND|"\u1F1EC\u1F1F1"|"\uD83C\uDDEC\uD83C\uDDF1"|🇬🇱
+FLAGS_FOR_GAMBIA|"\u1F1EC\u1F1F2"|"\uD83C\uDDEC\uD83C\uDDF2"|🇬🇲
+FLAGS_FOR_GUINEA|"\u1F1EC\u1F1F3"|"\uD83C\uDDEC\uD83C\uDDF3"|🇬🇳
+FLAGS_FOR_GUADELOUPE|"\u1F1EC\u1F1F5"|"\uD83C\uDDEC\uD83C\uDDF5"|🇬🇵
+FLAGS_FOR_EQUATORIAL_GUINEA|"\u1F1EC\u1F1F6"|"\uD83C\uDDEC\uD83C\uDDF6"|🇬🇶
+FLAGS_FOR_GREECE|"\u1F1EC\u1F1F7"|"\uD83C\uDDEC\uD83C\uDDF7"|🇬🇷
+FLAGS_FOR_SOUTH_GEORGIA_AND_SOUTH_SANDWICH_ISLANDS|"\u1F1EC\u1F1F8"|"\uD83C\uDDEC\uD83C\uDDF8"|🇬🇸
+FLAGS_FOR_GUATEMALA|"\u1F1EC\u1F1F9"|"\uD83C\uDDEC\uD83C\uDDF9"|🇬🇹
+FLAGS_FOR_GUAM|"\u1F1EC\u1F1FA"|"\uD83C\uDDEC\uD83C\uDDFA"|🇬🇺
+FLAGS_FOR_GUINEA_BISSAU|"\u1F1EC\u1F1FC"|"\uD83C\uDDEC\uD83C\uDDFC"|🇬🇼
+FLAGS_FOR_GUYANA|"\u1F1EC\u1F1FE"|"\uD83C\uDDEC\uD83C\uDDFE"|🇬🇾
+FLAGS_FOR_HONG_KONG_SAR_CHINA|"\u1F1ED\u1F1F0"|"\uD83C\uDDED\uD83C\uDDF0"|🇭🇰
+FLAGS_FOR_HEARD_AND_MCDONALD_ISLANDS|"\u1F1ED\u1F1F2"|"\uD83C\uDDED\uD83C\uDDF2"|🇭🇲
+FLAGS_FOR_HONDURAS|"\u1F1ED\u1F1F3"|"\uD83C\uDDED\uD83C\uDDF3"|🇭🇳
+FLAGS_FOR_CROATIA|"\u1F1ED\u1F1F7"|"\uD83C\uDDED\uD83C\uDDF7"|🇭🇷
+FLAGS_FOR_HAITI|"\u1F1ED\u1F1F9"|"\uD83C\uDDED\uD83C\uDDF9"|🇭🇹
+FLAGS_FOR_HUNGARY|"\u1F1ED\u1F1FA"|"\uD83C\uDDED\uD83C\uDDFA"|🇭🇺
+FLAGS_FOR_CANARY_ISLANDS|"\u1F1EE\u1F1E8"|"\uD83C\uDDEE\uD83C\uDDE8"|🇮🇨
+FLAGS_FOR_INDONESIA|"\u1F1EE\u1F1E9"|"\uD83C\uDDEE\uD83C\uDDE9"|🇮🇩
+FLAGS_FOR_IRELAND|"\u1F1EE\u1F1EA"|"\uD83C\uDDEE\uD83C\uDDEA"|🇮🇪
+FLAGS_FOR_ISRAEL|"\u1F1EE\u1F1F1"|"\uD83C\uDDEE\uD83C\uDDF1"|🇮🇱
+FLAGS_FOR_ISLE_OF_MAN|"\u1F1EE\u1F1F2"|"\uD83C\uDDEE\uD83C\uDDF2"|🇮🇲
+FLAGS_FOR_INDIA|"\u1F1EE\u1F1F3"|"\uD83C\uDDEE\uD83C\uDDF3"|🇮🇳
+FLAGS_FOR_BRITISH_INDIAN_OCEAN_TERRITORY|"\u1F1EE\u1F1F4"|"\uD83C\uDDEE\uD83C\uDDF4"|🇮🇴
+FLAGS_FOR_IRAQ|"\u1F1EE\u1F1F6"|"\uD83C\uDDEE\uD83C\uDDF6"|🇮🇶
+FLAGS_FOR_IRAN|"\u1F1EE\u1F1F7"|"\uD83C\uDDEE\uD83C\uDDF7"|🇮🇷
+FLAGS_FOR_ICELAND|"\u1F1EE\u1F1F8"|"\uD83C\uDDEE\uD83C\uDDF8"|🇮🇸
+FLAGS_FOR_ITALY|"\u1F1EE\u1F1F9"|"\uD83C\uDDEE\uD83C\uDDF9"|🇮🇹
+FLAGS_FOR_JERSEY|"\u1F1EF\u1F1EA"|"\uD83C\uDDEF\uD83C\uDDEA"|🇯🇪
+FLAGS_FOR_JAMAICA|"\u1F1EF\u1F1F2"|"\uD83C\uDDEF\uD83C\uDDF2"|🇯🇲
+FLAGS_FOR_JORDAN|"\u1F1EF\u1F1F4"|"\uD83C\uDDEF\uD83C\uDDF4"|🇯🇴
+FLAGS_FOR_JAPAN|"\u1F1EF\u1F1F5"|"\uD83C\uDDEF\uD83C\uDDF5"|🇯🇵
+FLAGS_FOR_KENYA|"\u1F1F0\u1F1EA"|"\uD83C\uDDF0\uD83C\uDDEA"|🇰🇪
+FLAGS_FOR_KYRGYZSTAN|"\u1F1F0\u1F1EC"|"\uD83C\uDDF0\uD83C\uDDEC"|🇰🇬
+FLAGS_FOR_CAMBODIA|"\u1F1F0\u1F1ED"|"\uD83C\uDDF0\uD83C\uDDED"|🇰🇭
+FLAGS_FOR_KIRIBATI|"\u1F1F0\u1F1EE"|"\uD83C\uDDF0\uD83C\uDDEE"|🇰🇮
+FLAGS_FOR_COMOROS|"\u1F1F0\u1F1F2"|"\uD83C\uDDF0\uD83C\uDDF2"|🇰🇲
+FLAGS_FOR_ST_KITTS_AND_NEVIS|"\u1F1F0\u1F1F3"|"\uD83C\uDDF0\uD83C\uDDF3"|🇰🇳
+FLAGS_FOR_NORTH_KOREA|"\u1F1F0\u1F1F5"|"\uD83C\uDDF0\uD83C\uDDF5"|🇰🇵
+FLAGS_FOR_SOUTH_KOREA|"\u1F1F0\u1F1F7"|"\uD83C\uDDF0\uD83C\uDDF7"|🇰🇷
+FLAGS_FOR_KUWAIT|"\u1F1F0\u1F1FC"|"\uD83C\uDDF0\uD83C\uDDFC"|🇰🇼
+FLAGS_FOR_CAYMAN_ISLANDS|"\u1F1F0\u1F1FE"|"\uD83C\uDDF0\uD83C\uDDFE"|🇰🇾
+FLAGS_FOR_KAZAKHSTAN|"\u1F1F0\u1F1FF"|"\uD83C\uDDF0\uD83C\uDDFF"|🇰🇿
+FLAGS_FOR_LAOS|"\u1F1F1\u1F1E6"|"\uD83C\uDDF1\uD83C\uDDE6"|🇱🇦
+FLAGS_FOR_LEBANON|"\u1F1F1\u1F1E7"|"\uD83C\uDDF1\uD83C\uDDE7"|🇱🇧
+FLAGS_FOR_ST_LUCIA|"\u1F1F1\u1F1E8"|"\uD83C\uDDF1\uD83C\uDDE8"|🇱🇨
+FLAGS_FOR_LIECHTENSTEIN|"\u1F1F1\u1F1EE"|"\uD83C\uDDF1\uD83C\uDDEE"|🇱🇮
+FLAGS_FOR_SRI_LANKA|"\u1F1F1\u1F1F0"|"\uD83C\uDDF1\uD83C\uDDF0"|🇱🇰
+FLAGS_FOR_LIBERIA|"\u1F1F1\u1F1F7"|"\uD83C\uDDF1\uD83C\uDDF7"|🇱🇷
+FLAGS_FOR_LESOTHO|"\u1F1F1\u1F1F8"|"\uD83C\uDDF1\uD83C\uDDF8"|🇱🇸
+FLAGS_FOR_LITHUANIA|"\u1F1F1\u1F1F9"|"\uD83C\uDDF1\uD83C\uDDF9"|🇱🇹
+FLAGS_FOR_LUXEMBOURG|"\u1F1F1\u1F1FA"|"\uD83C\uDDF1\uD83C\uDDFA"|🇱🇺
+FLAGS_FOR_LATVIA|"\u1F1F1\u1F1FB"|"\uD83C\uDDF1\uD83C\uDDFB"|🇱🇻
+FLAGS_FOR_LIBYA|"\u1F1F1\u1F1FE"|"\uD83C\uDDF1\uD83C\uDDFE"|🇱🇾
+FLAGS_FOR_MOROCCO|"\u1F1F2\u1F1E6"|"\uD83C\uDDF2\uD83C\uDDE6"|🇲🇦
+FLAGS_FOR_MONACO|"\u1F1F2\u1F1E8"|"\uD83C\uDDF2\uD83C\uDDE8"|🇲🇨
+FLAGS_FOR_MOLDOVA|"\u1F1F2\u1F1E9"|"\uD83C\uDDF2\uD83C\uDDE9"|🇲🇩
+FLAGS_FOR_MONTENEGRO|"\u1F1F2\u1F1EA"|"\uD83C\uDDF2\uD83C\uDDEA"|🇲🇪
+FLAGS_FOR_ST_MARTIN|"\u1F1F2\u1F1EB"|"\uD83C\uDDF2\uD83C\uDDEB"|🇲🇫
+FLAGS_FOR_MADAGASCAR|"\u1F1F2\u1F1EC"|"\uD83C\uDDF2\uD83C\uDDEC"|🇲🇬
+FLAGS_FOR_MARSHALL_ISLANDS|"\u1F1F2\u1F1ED"|"\uD83C\uDDF2\uD83C\uDDED"|🇲🇭
+FLAGS_FOR_MACEDONIA|"\u1F1F2\u1F1F0"|"\uD83C\uDDF2\uD83C\uDDF0"|🇲🇰
+FLAGS_FOR_MALI|"\u1F1F2\u1F1F1"|"\uD83C\uDDF2\uD83C\uDDF1"|🇲🇱
+FLAGS_FOR_MYANMAR_BURMA|"\u1F1F2\u1F1F2"|"\uD83C\uDDF2\uD83C\uDDF2"|🇲🇲
+FLAGS_FOR_MONGOLIA|"\u1F1F2\u1F1F3"|"\uD83C\uDDF2\uD83C\uDDF3"|🇲🇳
+FLAGS_FOR_MACAU_SAR_CHINA|"\u1F1F2\u1F1F4"|"\uD83C\uDDF2\uD83C\uDDF4"|🇲🇴
+FLAGS_FOR_NORTHERN_MARIANA_ISLANDS|"\u1F1F2\u1F1F5"|"\uD83C\uDDF2\uD83C\uDDF5"|🇲🇵
+FLAGS_FOR_MARTINIQUE|"\u1F1F2\u1F1F6"|"\uD83C\uDDF2\uD83C\uDDF6"|🇲🇶
+FLAGS_FOR_MAURITANIA|"\u1F1F2\u1F1F7"|"\uD83C\uDDF2\uD83C\uDDF7"|🇲🇷
+FLAGS_FOR_MONTSERRAT|"\u1F1F2\u1F1F8"|"\uD83C\uDDF2\uD83C\uDDF8"|🇲🇸
+FLAGS_FOR_MALTA|"\u1F1F2\u1F1F9"|"\uD83C\uDDF2\uD83C\uDDF9"|🇲🇹
+FLAGS_FOR_MAURITIUS|"\u1F1F2\u1F1FA"|"\uD83C\uDDF2\uD83C\uDDFA"|🇲🇺
+FLAGS_FOR_MALDIVES|"\u1F1F2\u1F1FB"|"\uD83C\uDDF2\uD83C\uDDFB"|🇲🇻
+FLAGS_FOR_MALAWI|"\u1F1F2\u1F1FC"|"\uD83C\uDDF2\uD83C\uDDFC"|🇲🇼
+FLAGS_FOR_MEXICO|"\u1F1F2\u1F1FD"|"\uD83C\uDDF2\uD83C\uDDFD"|🇲🇽
+FLAGS_FOR_MALAYSIA|"\u1F1F2\u1F1FE"|"\uD83C\uDDF2\uD83C\uDDFE"|🇲🇾
+FLAGS_FOR_MOZAMBIQUE|"\u1F1F2\u1F1FF"|"\uD83C\uDDF2\uD83C\uDDFF"|🇲🇿
+FLAGS_FOR_NAMIBIA|"\u1F1F3\u1F1E6"|"\uD83C\uDDF3\uD83C\uDDE6"|🇳🇦
+FLAGS_FOR_NEW_CALEDONIA|"\u1F1F3\u1F1E8"|"\uD83C\uDDF3\uD83C\uDDE8"|🇳🇨
+FLAGS_FOR_NIGER|"\u1F1F3\u1F1EA"|"\uD83C\uDDF3\uD83C\uDDEA"|🇳🇪
+FLAGS_FOR_NORFOLK_ISLAND|"\u1F1F3\u1F1EB"|"\uD83C\uDDF3\uD83C\uDDEB"|🇳🇫
+FLAGS_FOR_NIGERIA|"\u1F1F3\u1F1EC"|"\uD83C\uDDF3\uD83C\uDDEC"|🇳🇬
+FLAGS_FOR_NICARAGUA|"\u1F1F3\u1F1EE"|"\uD83C\uDDF3\uD83C\uDDEE"|🇳🇮
+FLAGS_FOR_NETHERLANDS|"\u1F1F3\u1F1F1"|"\uD83C\uDDF3\uD83C\uDDF1"|🇳🇱
+FLAGS_FOR_NORWAY|"\u1F1F3\u1F1F4"|"\uD83C\uDDF3\uD83C\uDDF4"|🇳🇴
+FLAGS_FOR_NEPAL|"\u1F1F3\u1F1F5"|"\uD83C\uDDF3\uD83C\uDDF5"|🇳🇵
+FLAGS_FOR_NAURU|"\u1F1F3\u1F1F7"|"\uD83C\uDDF3\uD83C\uDDF7"|🇳🇷
+FLAGS_FOR_NIUE|"\u1F1F3\u1F1FA"|"\uD83C\uDDF3\uD83C\uDDFA"|🇳🇺
+FLAGS_FOR_NEW_ZEALAND|"\u1F1F3\u1F1FF"|"\uD83C\uDDF3\uD83C\uDDFF"|🇳🇿
+FLAGS_FOR_OMAN|"\u1F1F4\u1F1F2"|"\uD83C\uDDF4\uD83C\uDDF2"|🇴🇲
+FLAGS_FOR_PANAMA|"\u1F1F5\u1F1E6"|"\uD83C\uDDF5\uD83C\uDDE6"|🇵🇦
+FLAGS_FOR_PERU|"\u1F1F5\u1F1EA"|"\uD83C\uDDF5\uD83C\uDDEA"|🇵🇪
+FLAGS_FOR_FRENCH_POLYNESIA|"\u1F1F5\u1F1EB"|"\uD83C\uDDF5\uD83C\uDDEB"|🇵🇫
+FLAGS_FOR_PAPUA_NEW_GUINEA|"\u1F1F5\u1F1EC"|"\uD83C\uDDF5\uD83C\uDDEC"|🇵🇬
+FLAGS_FOR_PHILIPPINES|"\u1F1F5\u1F1ED"|"\uD83C\uDDF5\uD83C\uDDED"|🇵🇭
+FLAGS_FOR_PAKISTAN|"\u1F1F5\u1F1F0"|"\uD83C\uDDF5\uD83C\uDDF0"|🇵🇰
+FLAGS_FOR_POLAND|"\u1F1F5\u1F1F1"|"\uD83C\uDDF5\uD83C\uDDF1"|🇵🇱
+FLAGS_FOR_ST_PIERRE_AND_MIQUELON|"\u1F1F5\u1F1F2"|"\uD83C\uDDF5\uD83C\uDDF2"|🇵🇲
+FLAGS_FOR_PITCAIRN_ISLANDS|"\u1F1F5\u1F1F3"|"\uD83C\uDDF5\uD83C\uDDF3"|🇵🇳
+FLAGS_FOR_PUERTO_RICO|"\u1F1F5\u1F1F7"|"\uD83C\uDDF5\uD83C\uDDF7"|🇵🇷
+FLAGS_FOR_PALESTINIAN_TERRITORIES|"\u1F1F5\u1F1F8"|"\uD83C\uDDF5\uD83C\uDDF8"|🇵🇸
+FLAGS_FOR_PORTUGAL|"\u1F1F5\u1F1F9"|"\uD83C\uDDF5\uD83C\uDDF9"|🇵🇹
+FLAGS_FOR_PALAU|"\u1F1F5\u1F1FC"|"\uD83C\uDDF5\uD83C\uDDFC"|🇵🇼
+FLAGS_FOR_PARAGUAY|"\u1F1F5\u1F1FE"|"\uD83C\uDDF5\uD83C\uDDFE"|🇵🇾
+FLAGS_FOR_QATAR|"\u1F1F6\u1F1E6"|"\uD83C\uDDF6\uD83C\uDDE6"|🇶🇦
+FLAGS_FOR_REUNION|"\u1F1F7\u1F1EA"|"\uD83C\uDDF7\uD83C\uDDEA"|🇷🇪
+FLAGS_FOR_ROMANIA|"\u1F1F7\u1F1F4"|"\uD83C\uDDF7\uD83C\uDDF4"|🇷🇴
+FLAGS_FOR_SERBIA|"\u1F1F7\u1F1F8"|"\uD83C\uDDF7\uD83C\uDDF8"|🇷🇸
+FLAGS_FOR_RUSSIA|"\u1F1F7\u1F1FA"|"\uD83C\uDDF7\uD83C\uDDFA"|🇷🇺
+FLAGS_FOR_RWANDA|"\u1F1F7\u1F1FC"|"\uD83C\uDDF7\uD83C\uDDFC"|🇷🇼
+FLAGS_FOR_SAUDI_ARABIA|"\u1F1F8\u1F1E6"|"\uD83C\uDDF8\uD83C\uDDE6"|🇸🇦
+FLAGS_FOR_SOLOMON_ISLANDS|"\u1F1F8\u1F1E7"|"\uD83C\uDDF8\uD83C\uDDE7"|🇸🇧
+FLAGS_FOR_SEYCHELLES|"\u1F1F8\u1F1E8"|"\uD83C\uDDF8\uD83C\uDDE8"|🇸🇨
+FLAGS_FOR_SUDAN|"\u1F1F8\u1F1E9"|"\uD83C\uDDF8\uD83C\uDDE9"|🇸🇩
+FLAGS_FOR_SWEDEN|"\u1F1F8\u1F1EA"|"\uD83C\uDDF8\uD83C\uDDEA"|🇸🇪
+FLAGS_FOR_SINGAPORE|"\u1F1F8\u1F1EC"|"\uD83C\uDDF8\uD83C\uDDEC"|🇸🇬
+FLAGS_FOR_ST_HELENA|"\u1F1F8\u1F1ED"|"\uD83C\uDDF8\uD83C\uDDED"|🇸🇭
+FLAGS_FOR_SLOVENIA|"\u1F1F8\u1F1EE"|"\uD83C\uDDF8\uD83C\uDDEE"|🇸🇮
+FLAGS_FOR_SVALBARD_AND_JAN_MAYEN|"\u1F1F8\u1F1EF"|"\uD83C\uDDF8\uD83C\uDDEF"|🇸🇯
+FLAGS_FOR_SLOVAKIA|"\u1F1F8\u1F1F0"|"\uD83C\uDDF8\uD83C\uDDF0"|🇸🇰
+FLAGS_FOR_SIERRA_LEONE|"\u1F1F8\u1F1F1"|"\uD83C\uDDF8\uD83C\uDDF1"|🇸🇱
+FLAGS_FOR_SAN_MARINO|"\u1F1F8\u1F1F2"|"\uD83C\uDDF8\uD83C\uDDF2"|🇸🇲
+FLAGS_FOR_SENEGAL|"\u1F1F8\u1F1F3"|"\uD83C\uDDF8\uD83C\uDDF3"|🇸🇳
+FLAGS_FOR_SOMALIA|"\u1F1F8\u1F1F4"|"\uD83C\uDDF8\uD83C\uDDF4"|🇸🇴
+FLAGS_FOR_SURINAME|"\u1F1F8\u1F1F7"|"\uD83C\uDDF8\uD83C\uDDF7"|🇸🇷
+FLAGS_FOR_SOUTH_SUDAN|"\u1F1F8\u1F1F8"|"\uD83C\uDDF8\uD83C\uDDF8"|🇸🇸
+FLAGS_FOR_SAO_TOME_AND_PRINCIPE|"\u1F1F8\u1F1F9"|"\uD83C\uDDF8\uD83C\uDDF9"|🇸🇹
+FLAGS_FOR_EL_SALVADOR|"\u1F1F8\u1F1FB"|"\uD83C\uDDF8\uD83C\uDDFB"|🇸🇻
+FLAGS_FOR_SINT_MAARTEN|"\u1F1F8\u1F1FD"|"\uD83C\uDDF8\uD83C\uDDFD"|🇸🇽
+FLAGS_FOR_SYRIA|"\u1F1F8\u1F1FE"|"\uD83C\uDDF8\uD83C\uDDFE"|🇸🇾
+FLAGS_FOR_SWAZILAND|"\u1F1F8\u1F1FF"|"\uD83C\uDDF8\uD83C\uDDFF"|🇸🇿
+FLAGS_FOR_TRISTAN_DA_CUNHA|"\u1F1F9\u1F1E6"|"\uD83C\uDDF9\uD83C\uDDE6"|🇹🇦
+FLAGS_FOR_TURKS_AND_CAICOS_ISLANDS|"\u1F1F9\u1F1E8"|"\uD83C\uDDF9\uD83C\uDDE8"|🇹🇨
+FLAGS_FOR_CHAD|"\u1F1F9\u1F1E9"|"\uD83C\uDDF9\uD83C\uDDE9"|🇹🇩
+FLAGS_FOR_FRENCH_SOUTHERN_TERRITORIES|"\u1F1F9\u1F1EB"|"\uD83C\uDDF9\uD83C\uDDEB"|🇹🇫
+FLAGS_FOR_TOGO|"\u1F1F9\u1F1EC"|"\uD83C\uDDF9\uD83C\uDDEC"|🇹🇬
+FLAGS_FOR_THAILAND|"\u1F1F9\u1F1ED"|"\uD83C\uDDF9\uD83C\uDDED"|🇹🇭
+FLAGS_FOR_TAJIKISTAN|"\u1F1F9\u1F1EF"|"\uD83C\uDDF9\uD83C\uDDEF"|🇹🇯
+FLAGS_FOR_TOKELAU|"\u1F1F9\u1F1F0"|"\uD83C\uDDF9\uD83C\uDDF0"|🇹🇰
+FLAGS_FOR_TIMOR_LESTE|"\u1F1F9\u1F1F1"|"\uD83C\uDDF9\uD83C\uDDF1"|🇹🇱
+FLAGS_FOR_TURKMENISTAN|"\u1F1F9\u1F1F2"|"\uD83C\uDDF9\uD83C\uDDF2"|🇹🇲
+FLAGS_FOR_TUNISIA|"\u1F1F9\u1F1F3"|"\uD83C\uDDF9\uD83C\uDDF3"|🇹🇳
+FLAGS_FOR_TONGA|"\u1F1F9\u1F1F4"|"\uD83C\uDDF9\uD83C\uDDF4"|🇹🇴
+FLAGS_FOR_TURKEY|"\u1F1F9\u1F1F7"|"\uD83C\uDDF9\uD83C\uDDF7"|🇹🇷
+FLAGS_FOR_TRINIDAD_AND_TOBAGO|"\u1F1F9\u1F1F9"|"\uD83C\uDDF9\uD83C\uDDF9"|🇹🇹
+FLAGS_FOR_TUVALU|"\u1F1F9\u1F1FB"|"\uD83C\uDDF9\uD83C\uDDFB"|🇹🇻
+FLAGS_FOR_TAIWAN|"\u1F1F9\u1F1FC"|"\uD83C\uDDF9\uD83C\uDDFC"|🇹🇼
+FLAGS_FOR_TANZANIA|"\u1F1F9\u1F1FF"|"\uD83C\uDDF9\uD83C\uDDFF"|🇹🇿
+FLAGS_FOR_UKRAINE|"\u1F1FA\u1F1E6"|"\uD83C\uDDFA\uD83C\uDDE6"|🇺🇦
+FLAGS_FOR_UGANDA|"\u1F1FA\u1F1EC"|"\uD83C\uDDFA\uD83C\uDDEC"|🇺🇬
+FLAGS_FOR_US_OUTLYING_ISLANDS|"\u1F1FA\u1F1F2"|"\uD83C\uDDFA\uD83C\uDDF2"|🇺🇲
+FLAGS_FOR_UNITED_NATIONS|"\u1F1FA\u1F1F3"|"\uD83C\uDDFA\uD83C\uDDF3"|🇺🇳
+FLAGS_FOR_UNITED_STATES|"\u1F1FA\u1F1F8"|"\uD83C\uDDFA\uD83C\uDDF8"|🇺🇸
+FLAGS_FOR_URUGUAY|"\u1F1FA\u1F1FE"|"\uD83C\uDDFA\uD83C\uDDFE"|🇺🇾
+FLAGS_FOR_UZBEKISTAN|"\u1F1FA\u1F1FF"|"\uD83C\uDDFA\uD83C\uDDFF"|🇺🇿
+FLAGS_FOR_VATICAN_CITY|"\u1F1FB\u1F1E6"|"\uD83C\uDDFB\uD83C\uDDE6"|🇻🇦
+FLAGS_FOR_ST_VINCENT_AND_GRENADINES|"\u1F1FB\u1F1E8"|"\uD83C\uDDFB\uD83C\uDDE8"|🇻🇨
+FLAGS_FOR_VENEZUELA|"\u1F1FB\u1F1EA"|"\uD83C\uDDFB\uD83C\uDDEA"|🇻🇪
+FLAGS_FOR_BRITISH_VIRGIN_ISLANDS|"\u1F1FB\u1F1EC"|"\uD83C\uDDFB\uD83C\uDDEC"|🇻🇬
+FLAGS_FOR_US_VIRGIN_ISLANDS|"\u1F1FB\u1F1EE"|"\uD83C\uDDFB\uD83C\uDDEE"|🇻🇮
+FLAGS_FOR_VIETNAM|"\u1F1FB\u1F1F3"|"\uD83C\uDDFB\uD83C\uDDF3"|🇻🇳
+FLAGS_FOR_VANUATU|"\u1F1FB\u1F1FA"|"\uD83C\uDDFB\uD83C\uDDFA"|🇻🇺
+FLAGS_FOR_WALLIS_AND_FUTUNA|"\u1F1FC\u1F1EB"|"\uD83C\uDDFC\uD83C\uDDEB"|🇼🇫
+FLAGS_FOR_SAMOA|"\u1F1FC\u1F1F8"|"\uD83C\uDDFC\uD83C\uDDF8"|🇼🇸
+FLAGS_FOR_KOSOVO|"\u1F1FD\u1F1F0"|"\uD83C\uDDFD\uD83C\uDDF0"|🇽🇰
+FLAGS_FOR_YEMEN|"\u1F1FE\u1F1EA"|"\uD83C\uDDFE\uD83C\uDDEA"|🇾🇪
+FLAGS_FOR_MAYOTTE|"\u1F1FE\u1F1F9"|"\uD83C\uDDFE\uD83C\uDDF9"|🇾🇹
+FLAGS_FOR_SOUTH_AFRICA|"\u1F1FF\u1F1E6"|"\uD83C\uDDFF\uD83C\uDDE6"|🇿🇦
+FLAGS_FOR_ZAMBIA|"\u1F1FF\u1F1F2"|"\uD83C\uDDFF\uD83C\uDDF2"|🇿🇲
+FLAGS_FOR_ZIMBABWE|"\u1F1FF\u1F1FC"|"\uD83C\uDDFF\uD83C\uDDFC"|🇿🇼
+FLAGS_FOR_ENGLAND|"\u1F3F4\uE0067\uE0062\uE0065\uE006E\uE0067\uE007F"|"\uD83C\uDFF4\uDB40\uDC67\uDB40\uDC62\uDB40\uDC65\uDB40\uDC6E\uDB40\uDC67\uDB40\uDC7F"|🏴󠁧󠁢󠁥󠁮󠁧󠁿
+FLAGS_FOR_SCOTLAND|"\u1F3F4\uE0067\uE0062\uE0073\uE0063\uE0074\uE007F"|"\uD83C\uDFF4\uDB40\uDC67\uDB40\uDC62\uDB40\uDC73\uDB40\uDC63\uDB40\uDC74\uDB40\uDC7F"|🏴󠁧󠁢󠁳󠁣󠁴󠁿
+FLAGS_FOR_WALES|"\u1F3F4\uE0067\uE0062\uE0077\uE006C\uE0073\uE007F"|"\uD83C\uDFF4\uDB40\uDC67\uDB40\uDC62\uDB40\uDC77\uDB40\uDC6C\uDB40\uDC73\uDB40\uDC7F"|🏴󠁧󠁢󠁷󠁬󠁳󠁿
+
 
 <!--support end-->
