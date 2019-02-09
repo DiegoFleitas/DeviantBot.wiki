@@ -5,7 +5,7 @@ JSON's \u can only handle one UTF-16 code unit at a time, so you need to write t
 echo json_decode('"\uD83D\uDE00"');
 😀
 
-| Emoji | Name(s) | Tags | Escaped Unicode |
+| Name | Unicode | Escaped Unicode | Emoji |
 | ----- | ------- | ---- | --------------- |
 GRINNING_FACE|"\u1F600"|"\uD83D\uDE00"|😀
 BEAMING_FACE_WITH_SMILING_EYES|"\u1F601"|"\uD83D\uDE01"|😁
