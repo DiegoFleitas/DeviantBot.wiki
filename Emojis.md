@@ -5,6 +5,24 @@ JSON's \u can only handle one UTF-16 code unit at a time, so you need to write t
 echo json_decode('"\uD83D\uDE00"');
 😀
 
+```php
+/**
+*  @param string $hexadecimal_Unicode_scalar
+*  @return string
+*/
+public function surrogatePair($hexadecimal_Unicode_scalar){
+    $s = intval($hexadecimal_Unicode_scalar, 16);
+    if ($s >= 0x10000 && $s <= 0x10FFFF) {
+        $hi = floor(($s - 0x10000) / 0x400) + 0xD800;
+        $lo = (($s - 0x10000) % 0x400) + 0xDC00;
+        $surrogate_1 = strtoupper(dechex($hi));
+        $surrogate_2 = strtoupper(dechex($lo));
+        return '\\u' . $surrogate_1 . '\\u' . $surrogate_2;
+    }
+
+}
+```
+
 | Name | Unicode | Escaped Unicode | Emoji |
 | ----- | ------- | ---- | --------------- |
 GRINNING_FACE|"\u1F600"|"\uD83D\uDE00"|😀
