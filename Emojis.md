@@ -9,6 +9,7 @@ echo json_decode('"\uD83D\uDE00"');
 /**
 *  @param string $hexadecimal_Unicode_scalar
 *  @return string
+*  surrogatePair('1F600') => \uD83D\uDE00
 */
 public function surrogatePair($hexadecimal_Unicode_scalar){
     $s = intval($hexadecimal_Unicode_scalar, 16);
